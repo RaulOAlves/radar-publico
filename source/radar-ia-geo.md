@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-11-27 07:29 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-11-30 07:27 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,8 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-11-30 07:27 BRT — sem_novidade
 
 ### 2026-11-27 07:29 BRT — ESA entrega demonstradores para triagem de pressões sobre aquíferos amazônicos
 
