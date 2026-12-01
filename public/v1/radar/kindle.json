@@ -1,8 +1,136 @@
 {
-  "edition_date": "2026-11-27",
-  "edition_id": "radar-2026-11-27T07:29:00-03:00",
-  "generated_at": "2026-11-27T07:29:00-03:00",
+  "edition_date": "2026-12-01",
+  "edition_id": "radar-2026-12-01T07:28:00-03:00",
+  "generated_at": "2026-12-01T07:28:00-03:00",
   "items": [
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-01T07:28:00-03:00",
+      "edition_date": "2026-12-01",
+      "id": "radar-97174fffe966ea45",
+      "image": "https://opengraph.githubassets.com/8774c9f3dfc09aba6055837a61bda2df4254cc54092ca4c4d47b95932c28a27f/anthropics/claude-code/releases/tag/v2.1.333",
+      "published": "2026-11-30 22:30 (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — Claude Code v2.1.333",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "A Anthropic lançou a versão 2.1.333 do Claude Code. A atualização faz revisões locais em `/code-review` seguirem o arquivo `REVIEW.md` da branch padrão e permite interromper um agente de um fluxo sem parar os demais. Para extensões, acrescenta atributos de ferramentas como leitura, operação destrutiva e segurança para concorrência, além de escrita condicional por versão em arquivos e armazenamento.\n\nO release também corrige chamadas a servidores MCP por HTTP que podiam ficar suspensas quando o fluxo de resposta era encerrado sem conteúdo e um erro que atribuía descrições de ferramentas de um servidor MCP a outro com o mesmo nome.",
+      "tags": [
+        "anthropic",
+        "claude-code",
+        "agentes-ia",
+        "mcp",
+        "revisao-de-codigo",
+        "governanca",
+        "release"
+      ],
+      "title": "Claude Code amplia controles de agentes e corrige falhas MCP",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "why_it_matters": "Controles mais precisos para revisão, execução concorrente e extensões de agentes; correções MCP reduzem risco de automações travadas ou ferramentas descritas incorretamente. Aplicação nos projetos é possibilidade técnica, não implantação confirmada."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-01T07:28:00-03:00",
+      "edition_date": "2026-12-01",
+      "id": "radar-eb40ef0af45ce0a3",
+      "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Networking.max-2500x2500.jpg",
+      "published": "2026-11-30 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Google Cloud — Agent Gateway e governança de agentes no GKE",
+      "source_meta": {
+        "domain": "cloud.google.com"
+      },
+      "summary": "O Google Cloud disponibilizou governança de agentes no GKE. Agentes identificados por rótulos recebem identidade própria e registro automático; o Agent Gateway aplica políticas de acesso a agentes, servidores e ferramentas MCP, com suporte a inspeção de conteúdo pelo Model Armor e telemetria de requisições. O controle de entrada e de saída para destinos externos ao cluster está em *preview*; o tráfego entre agentes dentro do cluster permanece em *gated preview*.",
+      "tags": [
+        "google-cloud",
+        "gke",
+        "agent-gateway",
+        "mcp",
+        "agentes-ia",
+        "seguranca",
+        "identidade",
+        "preview"
+      ],
+      "title": "Google libera governança de agentes no GKE em prévia",
+      "url": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway",
+      "why_it_matters": "Permite restringir chamadas de ferramentas por identidade e nome da operação, em vez de depender apenas de regras de rede por IP. Relevante para agentes que consultam ou alteram dados geoespaciais sensíveis; requer avaliar maturidade das prévias antes de produção."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-01T07:28:00-03:00",
+      "edition_date": "2026-12-01",
+      "id": "radar-1cf4fe38db53dac2",
+      "published": "2026-11-30 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "AWS — relançamento do Amplify para aplicações web",
+      "source_meta": {
+        "domain": "aws.amazon.com"
+      },
+      "summary": "A AWS relançou o Amplify com hospedagem web, PostgreSQL, autenticação e Data API gerada no mesmo serviço. O fluxo aceita deploy conduzido por agentes de desenvolvimento, incluindo Codex e Claude Code, mantém bancos separados para ambientes de prévia e produção, e aplica mudanças do banco antes de publicar uma nova versão. A AWS lista disponibilidade inicial em nove regiões; aplicações existentes continuam sem exigência de mudança de código.",
+      "tags": [
+        "aws",
+        "amplify",
+        "postgresql",
+        "data-api",
+        "codex",
+        "claude-code",
+        "aplicacoes-web",
+        "release"
+      ],
+      "title": "AWS integra hospedagem, PostgreSQL, autenticação e API no novo Amplify",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+      "why_it_matters": "Pode reduzir integração e operação de portais ou interfaces geoespaciais com backend próprio. Avaliação depende de região, custo, requisitos de residência de dados e limites do serviço; não há adoção confirmada nos projetos."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-01T07:28:00-03:00",
+      "edition_date": "2026-12-01",
+      "id": "radar-fc29e6ac52dc5e63",
+      "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
+      "published": "2026-11-30 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Google Cloud — notas da versão 7.1.0 do Cortex Framework",
+      "source_meta": {
+        "domain": "docs.cloud.google.com"
+      },
+      "summary": "O Cortex Framework 7.1.0 adiciona skills para configurar e validar produtos de dados em linguagem natural, descoberta local de metadados e agentes conversacionais configuráveis no BigQuery. Entre os modelos prontos há análise de risco para logística de entrada. A versão inclui compartilhamento de conjuntos de dados, inclusive WeatherNext, e políticas declarativas de segurança por linha e coluna.\n\nA atualização também traz mudanças de migração para quem já usa a versão 7.0, incluindo reconstruções históricas ou atualizações de tabelas em determinados fluxos SAP. A fonte descreve capacidades da plataforma, não resultado operacional em cliente específico.",
+      "tags": [
+        "google-cloud",
+        "cortex-framework",
+        "bigquery",
+        "agentes-ia",
+        "logistica",
+        "weathernext",
+        "governanca-de-dados",
+        "release"
+      ],
+      "title": "Google Cortex 7.1 adiciona agentes analíticos e controles de dados",
+      "url": "https://docs.cloud.google.com/cortex/docs/release-notes#november_30_2026",
+      "why_it_matters": "Combinação de dados operacionais, risco meteorológico e agentes analíticos pode apoiar logística e planejamento setorial; migração exige revisão de modelos e permissões existentes."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-01T07:28:00-03:00",
+      "edition_date": "2026-12-01",
+      "id": "radar-7f4a6fcab690d318",
+      "image": "https://kiro.dev/images/blog/crew-for-teams.png",
+      "published": "2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Kiro — Shared Kiro Crew para equipes",
+      "source_meta": {
+        "domain": "kiro.dev"
+      },
+      "summary": "A Kiro lançou um ambiente compartilhado de agentes para equipes, com memória, skills, sessões, agendas e conexões a ferramentas comuns. O sistema registra quem solicitou, corrigiu ou aprovou cada ação, mantém trabalho pessoal separado e permite configurar identidade, permissões e orçamento do agente compartilhado. Segundo a documentação do produto, o ambiente pode executar Claude Code, Codex ou outros agentes suportados e conectar ferramentas por MCP ou API.",
+      "tags": [
+        "kiro",
+        "aws",
+        "agentes-ia",
+        "codex",
+        "claude-code",
+        "mcp",
+        "memoria",
+        "governanca"
+      ],
+      "title": "Kiro Crew passa a compartilhar memória, skills e tarefas entre equipes",
+      "url": "https://kiro.dev/blog/crew-for-teams/",
+      "why_it_matters": "Oferece modelo verificável de continuidade e governança para trabalho de agentes em equipe, com possível uso em revisão e manutenção de projetos GIS. Requer avaliar permissões e armazenamento de contexto antes de uso com dados sensíveis."
+    },
     {
       "confidence": "alta",
       "edition_at": "2026-11-27T07:29:00-03:00",
@@ -1115,130 +1243,6 @@
       "title": "Kodiak integra LiDAR IRIS à plataforma de caminhões autônomos",
       "url": "https://kodiakrobotics.gcs-web.com/news-releases/news-release-details/microvision-lidar-powers-commercial-driverless-trucking-scale",
       "why_it_matters": "Evidência de percepção de longo alcance integrada a frota logística real. Aplicação a transporte florestal ou de grãos é hipótese, não implantação anunciada."
-    },
-    {
-      "confidence": "média",
-      "edition_at": "2026-11-17T07:35:00-03:00",
-      "edition_date": "2026-11-17",
-      "id": "radar-093f502ff1f882b5",
-      "image": "https://framerusercontent.com/images/ou5fvOLnvhnnYyN4N4FzUCadxB0.png?width=1920&height=1080",
-      "published": "2026-11-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada)",
-      "source": "Augment — parceria com Mastery Logistics Systems e casos Werner/Schneider",
-      "source_meta": {
-        "domain": "www.goaugment.com"
-      },
-      "summary": "Mastery Logistics Systems e Augment anunciaram a conexão do agente Augie ao TMS MasterMind por APIs abertas. O agente reúne dados recebidos fora do TMS, como e-mails, e grava atualizações no sistema. Segundo as empresas, Werner utiliza Augie para construir cargas fora de fluxos automáticos e Schneider para confirmação de entrega e etapas de faturamento.",
-      "tags": [
-        "logistica",
-        "tms",
-        "agentes-ia",
-        "api",
-        "automacao",
-        "frete",
-        "implantacao"
-      ],
-      "title": "Agente Augie integra trabalho fora do TMS ao MasterMind",
-      "url": "https://www.goaugment.com/blog/mastery-and-augment-partner",
-      "why_it_matters": "Caso operacional de agente conectado a sistema transacional de frete, com clientes identificados. Pode orientar integração logística; não comprova roteirização geoespacial ou ganhos quantitativos independentes."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-17T07:35:00-03:00",
-      "edition_date": "2026-11-17",
-      "id": "radar-9a46a086430673fa",
-      "published": "aviso listado em 2026-11-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada)",
-      "source": "USGS EROS — manutenção programada de 23 de novembro",
-      "source_meta": {
-        "domain": "www.usgs.gov"
-      },
-      "summary": "O USGS EROS programou manutenção dos sistemas de acesso e geração de produtos para 23 de novembro, das 07:00 às 14:00 no horário Central dos EUA. EarthExplorer, M2M, GloVis e outras ferramentas serão afetadas. O acesso direto a dados existentes na nuvem permanecerá disponível, mas novos dados não serão adicionados nesse intervalo; processamento Landsat ficará pausado e aquisições Landsat 8/9 aguardarão retomada.",
-      "tags": [
-        "usgs",
-        "landsat",
-        "m2m",
-        "api",
-        "manutencao",
-        "disponibilidade",
-        "sensoriamento-remoto"
-      ],
-      "title": "USGS programa pausa de ferramentas e processamento Landsat em 23 de novembro",
-      "url": "https://www.usgs.gov/centers/eros/2026-11-23-planned-maintenance",
-      "why_it_matters": "Pipelines dependentes de M2M ou de novos produtos Landsat devem tolerar indisponibilidade e atraso. Relação com projetos é condicional ao uso desses serviços."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-17T07:35:00-03:00",
-      "edition_date": "2026-11-17",
-      "id": "radar-c7b6cd729c755d86",
-      "image": "https://dataspace.copernicus.eu/sites/default/files/styles/opengraph/public/media/images/2023-03/og_share.png?itok=zjtW85Fb",
-      "published": "2026-11-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada)",
-      "source": "Copernicus Data Space Ecosystem — aviso sobre QA após UPAS 3.0.1",
-      "source_meta": {
-        "domain": "dataspace.copernicus.eu"
-      },
-      "summary": "Após atualização dos processadores Sentinel-5P, o Copernicus identificou que, em casos raros de alta fração de nuvens, especialmente sobre América do Sul e África, os valores de qualidade (QA) dos produtos quase em tempo real de nuvens e ozônio (O3) podem ficar abaixo do esperado. O QA de O3 também é afetado por utilizar QA de nuvens como entrada. O problema não invalida os produtos; correção está em teste. Até lá, o operador recomenda limiar de QA 0,4 para O3 quase em tempo real.",
-      "tags": [
-        "copernicus",
-        "sentinel-5p",
-        "ozonio",
-        "nuvens",
-        "qualidade-de-dados",
-        "processamento",
-        "sensoriamento-remoto"
-      ],
-      "title": "Copernicus identifica erro de QA em produtos Sentinel-5P de ozônio e nuvens",
-      "url": "https://dataspace.copernicus.eu/news/2026-11-16-sentinel-5p-nrti-o3-and-cloud-products-qa-value-issue-following-upas-301-upgrade",
-      "why_it_matters": "Filtros automáticos podem descartar observações válidas nessas regiões. Revisar limiar em fluxos que usam O3; o aviso não indica impacto em produtos de metano."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-13T07:36:00-03:00",
-      "edition_date": "2026-11-13",
-      "id": "radar-42b3dd248bd458bd",
-      "published": "2026-11-12 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada)",
-      "source": "Esri — novidades do ArcGIS Experience Builder em novembro de 2026",
-      "source_meta": {
-        "domain": "www.esri.com"
-      },
-      "summary": "A atualização de novembro do ArcGIS Experience Builder no ArcGIS Online acrescenta AI Chat em beta. Em aplicativos configurados, usuários podem consultar, filtrar, agrupar e resumir dados; navegar no mapa; e acionar operações de widgets compatíveis, como tabela, gráfico, rotas e impressão. A resposta pode mostrar mapas, tabelas ou detalhes de feições, e algumas alterações feitas pela conversa oferecem opção de desfazer. O autor habilita o recurso no painel geral do aplicativo, sem reconstruí-lo.",
-      "tags": [
-        "esri",
-        "arcgis-online",
-        "experience-builder",
-        "agentes-ia",
-        "mapas",
-        "widgets",
-        "beta",
-        "release"
-      ],
-      "title": "Experience Builder incorpora AI Chat para operar mapas, dados e widgets",
-      "url": "https://www.esri.com/arcgis-blog/products/experience-builder/announcements/whats-new-in-arcgis-experience-builder-november-2026",
-      "why_it_matters": "Permite testar interfaces conversacionais sobre aplicativos GIS existentes. Uso exige usuário autenticado e agentes de IA habilitados na organização; a Esri prevê cobrança de créditos após o beta. Cada ação precisa de revisão de permissões e resultado."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-13T07:36:00-03:00",
-      "edition_date": "2026-11-13",
-      "id": "radar-8427d4fee9a7d1b9",
-      "image": "https://opengraph.githubassets.com/a7057a66b0fb85c1be2633a3200c824cb71fe02f96225ae71f9c803e7c7f8934/anthropics/claude-code/releases/tag/v2.1.323",
-      "published": "2026-11-12 22:12 UTC, conforme API de releases do GitHub (dentro da janela pesquisada)",
-      "source": "Anthropic — release Claude Code v2.1.323",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "A versão 2.1.323 introduz Code Mode experimental, opt-in, no qual Claude escreve JavaScript para chamar ferramentas. Plugins agora podem declarar em `engines[\"claude-code\"]` as versões compatíveis; versões fora do intervalo não são instaladas nem carregadas. O comando `claude plugin validate` passa a verificar tipos de hooks TypeScript, com falha em modo `--strict`. A versão também ajusta proteções de sandbox e aprovação de servidores MCP, além de corrigir falhas de reconexão e histórico de ferramentas.",
-      "tags": [
-        "anthropic",
-        "claude-code",
-        "code-mode",
-        "plugins",
-        "mcp",
-        "seguranca",
-        "release"
-      ],
-      "title": "Claude Code 2.1.323 adiciona Code Mode e valida compatibilidade de plugins",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
-      "why_it_matters": "Quem mantém automações com plugins ou MCP precisa testar compatibilidade e fluxo de autorização antes de atualizar. Code Mode pode mudar a forma de orquestrar ferramentas, mas ainda é experimental."
     }
   ],
   "methodology": {
@@ -1246,9 +1250,9 @@
     "version": "1"
   },
   "metrics": {
-    "high_confidence": 48,
+    "high_confidence": 49,
     "signals": 50,
-    "sources": 18
+    "sources": 17
   },
   "schema_version": "1.0",
   "scope": "ultimas_50_publicacoes",

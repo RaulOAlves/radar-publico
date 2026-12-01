@@ -2,6 +2,134 @@
   "items": [
     {
       "confidence": "alta",
+      "edition_at": "2026-12-01T07:28:00-03:00",
+      "edition_date": "2026-12-01",
+      "id": "radar-97174fffe966ea45",
+      "image": "https://opengraph.githubassets.com/8774c9f3dfc09aba6055837a61bda2df4254cc54092ca4c4d47b95932c28a27f/anthropics/claude-code/releases/tag/v2.1.333",
+      "published": "2026-11-30 22:30 (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — Claude Code v2.1.333",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "A Anthropic lançou a versão 2.1.333 do Claude Code. A atualização faz revisões locais em `/code-review` seguirem o arquivo `REVIEW.md` da branch padrão e permite interromper um agente de um fluxo sem parar os demais. Para extensões, acrescenta atributos de ferramentas como leitura, operação destrutiva e segurança para concorrência, além de escrita condicional por versão em arquivos e armazenamento.\n\nO release também corrige chamadas a servidores MCP por HTTP que podiam ficar suspensas quando o fluxo de resposta era encerrado sem conteúdo e um erro que atribuía descrições de ferramentas de um servidor MCP a outro com o mesmo nome.",
+      "tags": [
+        "anthropic",
+        "claude-code",
+        "agentes-ia",
+        "mcp",
+        "revisao-de-codigo",
+        "governanca",
+        "release"
+      ],
+      "title": "Claude Code amplia controles de agentes e corrige falhas MCP",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "why_it_matters": "Controles mais precisos para revisão, execução concorrente e extensões de agentes; correções MCP reduzem risco de automações travadas ou ferramentas descritas incorretamente. Aplicação nos projetos é possibilidade técnica, não implantação confirmada."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-01T07:28:00-03:00",
+      "edition_date": "2026-12-01",
+      "id": "radar-eb40ef0af45ce0a3",
+      "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Networking.max-2500x2500.jpg",
+      "published": "2026-11-30 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Google Cloud — Agent Gateway e governança de agentes no GKE",
+      "source_meta": {
+        "domain": "cloud.google.com"
+      },
+      "summary": "O Google Cloud disponibilizou governança de agentes no GKE. Agentes identificados por rótulos recebem identidade própria e registro automático; o Agent Gateway aplica políticas de acesso a agentes, servidores e ferramentas MCP, com suporte a inspeção de conteúdo pelo Model Armor e telemetria de requisições. O controle de entrada e de saída para destinos externos ao cluster está em *preview*; o tráfego entre agentes dentro do cluster permanece em *gated preview*.",
+      "tags": [
+        "google-cloud",
+        "gke",
+        "agent-gateway",
+        "mcp",
+        "agentes-ia",
+        "seguranca",
+        "identidade",
+        "preview"
+      ],
+      "title": "Google libera governança de agentes no GKE em prévia",
+      "url": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway",
+      "why_it_matters": "Permite restringir chamadas de ferramentas por identidade e nome da operação, em vez de depender apenas de regras de rede por IP. Relevante para agentes que consultam ou alteram dados geoespaciais sensíveis; requer avaliar maturidade das prévias antes de produção."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-01T07:28:00-03:00",
+      "edition_date": "2026-12-01",
+      "id": "radar-1cf4fe38db53dac2",
+      "published": "2026-11-30 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "AWS — relançamento do Amplify para aplicações web",
+      "source_meta": {
+        "domain": "aws.amazon.com"
+      },
+      "summary": "A AWS relançou o Amplify com hospedagem web, PostgreSQL, autenticação e Data API gerada no mesmo serviço. O fluxo aceita deploy conduzido por agentes de desenvolvimento, incluindo Codex e Claude Code, mantém bancos separados para ambientes de prévia e produção, e aplica mudanças do banco antes de publicar uma nova versão. A AWS lista disponibilidade inicial em nove regiões; aplicações existentes continuam sem exigência de mudança de código.",
+      "tags": [
+        "aws",
+        "amplify",
+        "postgresql",
+        "data-api",
+        "codex",
+        "claude-code",
+        "aplicacoes-web",
+        "release"
+      ],
+      "title": "AWS integra hospedagem, PostgreSQL, autenticação e API no novo Amplify",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+      "why_it_matters": "Pode reduzir integração e operação de portais ou interfaces geoespaciais com backend próprio. Avaliação depende de região, custo, requisitos de residência de dados e limites do serviço; não há adoção confirmada nos projetos."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-01T07:28:00-03:00",
+      "edition_date": "2026-12-01",
+      "id": "radar-fc29e6ac52dc5e63",
+      "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
+      "published": "2026-11-30 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Google Cloud — notas da versão 7.1.0 do Cortex Framework",
+      "source_meta": {
+        "domain": "docs.cloud.google.com"
+      },
+      "summary": "O Cortex Framework 7.1.0 adiciona skills para configurar e validar produtos de dados em linguagem natural, descoberta local de metadados e agentes conversacionais configuráveis no BigQuery. Entre os modelos prontos há análise de risco para logística de entrada. A versão inclui compartilhamento de conjuntos de dados, inclusive WeatherNext, e políticas declarativas de segurança por linha e coluna.\n\nA atualização também traz mudanças de migração para quem já usa a versão 7.0, incluindo reconstruções históricas ou atualizações de tabelas em determinados fluxos SAP. A fonte descreve capacidades da plataforma, não resultado operacional em cliente específico.",
+      "tags": [
+        "google-cloud",
+        "cortex-framework",
+        "bigquery",
+        "agentes-ia",
+        "logistica",
+        "weathernext",
+        "governanca-de-dados",
+        "release"
+      ],
+      "title": "Google Cortex 7.1 adiciona agentes analíticos e controles de dados",
+      "url": "https://docs.cloud.google.com/cortex/docs/release-notes#november_30_2026",
+      "why_it_matters": "Combinação de dados operacionais, risco meteorológico e agentes analíticos pode apoiar logística e planejamento setorial; migração exige revisão de modelos e permissões existentes."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-01T07:28:00-03:00",
+      "edition_date": "2026-12-01",
+      "id": "radar-7f4a6fcab690d318",
+      "image": "https://kiro.dev/images/blog/crew-for-teams.png",
+      "published": "2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Kiro — Shared Kiro Crew para equipes",
+      "source_meta": {
+        "domain": "kiro.dev"
+      },
+      "summary": "A Kiro lançou um ambiente compartilhado de agentes para equipes, com memória, skills, sessões, agendas e conexões a ferramentas comuns. O sistema registra quem solicitou, corrigiu ou aprovou cada ação, mantém trabalho pessoal separado e permite configurar identidade, permissões e orçamento do agente compartilhado. Segundo a documentação do produto, o ambiente pode executar Claude Code, Codex ou outros agentes suportados e conectar ferramentas por MCP ou API.",
+      "tags": [
+        "kiro",
+        "aws",
+        "agentes-ia",
+        "codex",
+        "claude-code",
+        "mcp",
+        "memoria",
+        "governanca"
+      ],
+      "title": "Kiro Crew passa a compartilhar memória, skills e tarefas entre equipes",
+      "url": "https://kiro.dev/blog/crew-for-teams/",
+      "why_it_matters": "Oferece modelo verificável de continuidade e governança para trabalho de agentes em equipe, com possível uso em revisão e manutenção de projetos GIS. Requer avaliar permissões e armazenamento de contexto antes de uso com dados sensíveis."
+    },
+    {
+      "confidence": "alta",
       "edition_at": "2026-11-27T07:29:00-03:00",
       "edition_date": "2026-11-27",
       "id": "radar-3baf8b2a1716b684",

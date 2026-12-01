@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-11-30 07:27 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-01 07:28 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,60 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-01 07:28 BRT — Claude Code amplia controles de agentes e corrige falhas MCP
+
+- Fonte: [Anthropic — Claude Code v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
+- Publicado: 2026-11-30 22:30 (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Anthropic lançou a versão 2.1.333 do Claude Code. A atualização faz revisões locais em `/code-review` seguirem o arquivo `REVIEW.md` da branch padrão e permite interromper um agente de um fluxo sem parar os demais. Para extensões, acrescenta atributos de ferramentas como leitura, operação destrutiva e segurança para concorrência, além de escrita condicional por versão em arquivos e armazenamento.
+
+  O release também corrige chamadas a servidores MCP por HTTP que podiam ficar suspensas quando o fluxo de resposta era encerrado sem conteúdo e um erro que atribuía descrições de ferramentas de um servidor MCP a outro com o mesmo nome.
+- Por que importa: Controles mais precisos para revisão, execução concorrente e extensões de agentes; correções MCP reduzem risco de automações travadas ou ferramentas descritas incorretamente. Aplicação nos projetos é possibilidade técnica, não implantação confirmada.
+- Tags: #anthropic #claude-code #agentes-ia #mcp #revisao-de-codigo #governanca #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-01 07:28 BRT — Google libera governança de agentes no GKE em prévia
+
+- Fonte: [Google Cloud — Agent Gateway e governança de agentes no GKE](https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway)
+- Publicado: 2026-11-30 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Google Cloud disponibilizou governança de agentes no GKE. Agentes identificados por rótulos recebem identidade própria e registro automático; o Agent Gateway aplica políticas de acesso a agentes, servidores e ferramentas MCP, com suporte a inspeção de conteúdo pelo Model Armor e telemetria de requisições. O controle de entrada e de saída para destinos externos ao cluster está em *preview*; o tráfego entre agentes dentro do cluster permanece em *gated preview*.
+- Por que importa: Permite restringir chamadas de ferramentas por identidade e nome da operação, em vez de depender apenas de regras de rede por IP. Relevante para agentes que consultam ou alteram dados geoespaciais sensíveis; requer avaliar maturidade das prévias antes de produção.
+- Tags: #google-cloud #gke #agent-gateway #mcp #agentes-ia #seguranca #identidade #preview
+- Relações: [[NAVIS / GeoFramework]], [[Vale — GeoIA SAB.IA]]
+- Confiança: alta
+
+### 2026-12-01 07:28 BRT — AWS integra hospedagem, PostgreSQL, autenticação e API no novo Amplify
+
+- Fonte: [AWS — relançamento do Amplify para aplicações web](https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/)
+- Publicado: 2026-11-30 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A AWS relançou o Amplify com hospedagem web, PostgreSQL, autenticação e Data API gerada no mesmo serviço. O fluxo aceita deploy conduzido por agentes de desenvolvimento, incluindo Codex e Claude Code, mantém bancos separados para ambientes de prévia e produção, e aplica mudanças do banco antes de publicar uma nova versão. A AWS lista disponibilidade inicial em nove regiões; aplicações existentes continuam sem exigência de mudança de código.
+- Por que importa: Pode reduzir integração e operação de portais ou interfaces geoespaciais com backend próprio. Avaliação depende de região, custo, requisitos de residência de dados e limites do serviço; não há adoção confirmada nos projetos.
+- Tags: #aws #amplify #postgresql #data-api #codex #claude-code #aplicacoes-web #release
+- Relações: [[NAVIS / GeoFramework]], [[IMAC — Plataforma GIS]]
+- Confiança: alta
+
+### 2026-12-01 07:28 BRT — Google Cortex 7.1 adiciona agentes analíticos e controles de dados
+
+- Fonte: [Google Cloud — notas da versão 7.1.0 do Cortex Framework](https://docs.cloud.google.com/cortex/docs/release-notes#november_30_2026)
+- Publicado: 2026-11-30 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Cortex Framework 7.1.0 adiciona skills para configurar e validar produtos de dados em linguagem natural, descoberta local de metadados e agentes conversacionais configuráveis no BigQuery. Entre os modelos prontos há análise de risco para logística de entrada. A versão inclui compartilhamento de conjuntos de dados, inclusive WeatherNext, e políticas declarativas de segurança por linha e coluna.
+
+  A atualização também traz mudanças de migração para quem já usa a versão 7.0, incluindo reconstruções históricas ou atualizações de tabelas em determinados fluxos SAP. A fonte descreve capacidades da plataforma, não resultado operacional em cliente específico.
+- Por que importa: Combinação de dados operacionais, risco meteorológico e agentes analíticos pode apoiar logística e planejamento setorial; migração exige revisão de modelos e permissões existentes.
+- Tags: #google-cloud #cortex-framework #bigquery #agentes-ia #logistica #weathernext #governanca-de-dados #release
+- Relações: [[Suzano — Rotas e logística]], [[NAVIS / GeoFramework]]
+- Confiança: alta
+
+### 2026-12-01 07:28 BRT — Kiro Crew passa a compartilhar memória, skills e tarefas entre equipes
+
+- Fonte: [Kiro — Shared Kiro Crew para equipes](https://kiro.dev/blog/crew-for-teams/)
+- Publicado: 2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Kiro lançou um ambiente compartilhado de agentes para equipes, com memória, skills, sessões, agendas e conexões a ferramentas comuns. O sistema registra quem solicitou, corrigiu ou aprovou cada ação, mantém trabalho pessoal separado e permite configurar identidade, permissões e orçamento do agente compartilhado. Segundo a documentação do produto, o ambiente pode executar Claude Code, Codex ou outros agentes suportados e conectar ferramentas por MCP ou API.
+- Por que importa: Oferece modelo verificável de continuidade e governança para trabalho de agentes em equipe, com possível uso em revisão e manutenção de projetos GIS. Requer avaliar permissões e armazenamento de contexto antes de uso com dados sensíveis.
+- Tags: #kiro #aws #agentes-ia #codex #claude-code #mcp #memoria #governanca
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
 
 ### 2026-11-30 07:27 BRT — sem_novidade
 
