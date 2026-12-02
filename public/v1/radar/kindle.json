@@ -1,8 +1,214 @@
 {
-  "edition_date": "2026-12-01",
-  "edition_id": "radar-2026-12-01T07:28:00-03:00",
-  "generated_at": "2026-12-01T07:28:00-03:00",
+  "edition_date": "2026-12-02",
+  "edition_id": "radar-2026-12-02T07:32:00-03:00",
+  "generated_at": "2026-12-02T07:32:00-03:00",
   "items": [
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-02T07:32:00-03:00",
+      "edition_date": "2026-12-02",
+      "id": "radar-403eb1f0e712c8a6",
+      "published": "2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "AWS — identidade de agentes e workloads no IAM",
+      "source_meta": {
+        "domain": "aws.amazon.com"
+      },
+      "summary": "Em prévia, o AWS IAM permite atribuir identidade própria a cada agente ou workload, associada aos papéis IAM existentes. A identidade pode ser usada nas políticas de acesso e auditada no CloudTrail, distinguindo qual agente fez cada requisição. O recurso adota SPIFFE e emite credenciais de curta duração, como tokens JWT e certificados X.509, após verificação do serviço que executa o workload. A AWS informa integração com EKS e Bedrock AgentCore Runtime e Gateway nas regiões comerciais.",
+      "tags": [
+        "aws",
+        "iam",
+        "identidade-de-agentes",
+        "spiffe",
+        "cloudtrail",
+        "agentcore",
+        "seguranca",
+        "preview"
+      ],
+      "title": "AWS IAM cria identidade verificável para agentes e workloads",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+      "why_it_matters": "Identidade individual e trilha de auditoria ajudam a limitar e rastrear automações que acessam dados e ferramentas. Por estar em prévia, a aplicação a fluxos GIS exige teste de políticas e integração."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-02T07:32:00-03:00",
+      "edition_date": "2026-12-02",
+      "id": "radar-b6b696f15133d869",
+      "image": "https://opengraph.githubassets.com/7c5017bbeccd16962d74fb50fe471e59c5574f35f3381ec1f1f78f5b113498b4/openai/codex/releases/tag/rust-v0.173.0",
+      "published": "2026-12-02 02:16 (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "OpenAI — Codex 0.173.0",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "O Codex passou a compartilhar conexões MCP por padrão e a aceitar servidores locais antigos que exigem `initialize` como primeira requisição. Hooks síncronos de comando e ferramenta MCP podem definir `onFailure=block`, impedindo a execução quando uma verificação `PreToolUse` falha. A versão também permite que administradores desativem atualizações manuais e agendadas do daemon por política gerenciada.",
+      "tags": [
+        "openai",
+        "codex",
+        "mcp",
+        "hooks",
+        "pretooluse",
+        "seguranca",
+        "agentes-ia",
+        "release"
+      ],
+      "title": "Codex 0.173.0 reforça integração MCP e bloqueio pré-execução",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+      "why_it_matters": "Melhora compatibilidade de servidores MCP e permite impor controles verificáveis antes de ferramentas que alteram projetos ou dados serem executadas."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-02T07:32:00-03:00",
+      "edition_date": "2026-12-02",
+      "id": "radar-9a218bb1562c9590",
+      "image": "https://opengraph.githubassets.com/042c634aedb3b79b87a554f1c5a41349ea04b39106f7925a307a745f7b888f58/anthropics/claude-code/releases/tag/v2.1.334",
+      "published": "2026-12-01 22:12 (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — Claude Code v2.1.334",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "A versão 2.1.334 faz `/code-review` aplicar também arquivos `REVIEW.md` das pastas acima de cada alteração registrada, além das regras da raiz adicionadas na versão anterior. Acrescenta `claude gateway --config <file> --check config` para validar configuração sem iniciar o serviço e passa a sinalizar políticas gerenciadas inválidas antes da conexão ao banco. O release inclui ainda correções em execução de agentes e worktrees.",
+      "tags": [
+        "anthropic",
+        "claude-code",
+        "code-review",
+        "gateway",
+        "agentes-ia",
+        "governanca",
+        "release"
+      ],
+      "title": "Claude Code 2.1.334 amplia revisão por pasta e validação de Gateway",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "why_it_matters": "Regras de revisão mais específicas por área do repositório e checagem antecipada de configuração ajudam equipes a operar agentes com menos falhas silenciosas."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-02T07:32:00-03:00",
+      "edition_date": "2026-12-02",
+      "id": "radar-81ff1631c83f428e",
+      "published": "2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "AWS — disponibilidade geral do AWS Context",
+      "source_meta": {
+        "domain": "aws.amazon.com"
+      },
+      "summary": "A AWS disponibilizou o AWS Context em caráter geral nas regiões US East (N. Virginia), US West (Oregon) e Europe (Ireland). O serviço conecta catálogos, bancos, armazenamento e documentos de fontes como Glue, S3, Redshift, RDS, SharePoint e Google Drive para construir um grafo de definições, cálculos e regras de negócio. Agentes acessam esse contexto por ferramentas MCP. A AWS descreve políticas de curadoria com revisão humana, avaliações, respeito às permissões do usuário e indicação das fontes em respostas. Ontologias e algumas integrações adicionais seguem em prévia.",
+      "tags": [
+        "aws",
+        "aws-context",
+        "mcp",
+        "grafo-de-conhecimento",
+        "agentes-ia",
+        "governanca-de-dados",
+        "ga"
+      ],
+      "title": "AWS Context chega à disponibilidade geral com grafo consultável por MCP",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+      "why_it_matters": "Pode oferecer camada de contexto auditável para agentes que relacionam documentos, dados operacionais e projetos geoespaciais; adoção depende de conectores, permissões e residência de dados."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-02T07:32:00-03:00",
+      "edition_date": "2026-12-02",
+      "id": "radar-895c3a99947412ec",
+      "published": "2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "AWS — prévia do Greenlight",
+      "source_meta": {
+        "domain": "aws.amazon.com"
+      },
+      "summary": "A AWS anunciou o Greenlight em *preview* como serviço de raciocínio automatizado para propor e revisar regras de agentes, identificar lacunas ou conflitos e aplicar verificações determinísticas antes de ações. As políticas aprovadas são impostas fora do código do agente, via AgentCore Gateway e Strands Box. A prévia é oferecida como recurso do Kiro e plugin para Claude Code e Codex em regiões selecionadas.",
+      "tags": [
+        "aws",
+        "greenlight",
+        "codex",
+        "claude-code",
+        "agentcore",
+        "politicas",
+        "seguranca",
+        "preview"
+      ],
+      "title": "AWS Greenlight testa políticas determinísticas para Codex e Claude Code",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+      "why_it_matters": "Arquitetura promissora para limitar ações de agentes que acessam ferramentas e dados sensíveis. Por estar em prévia, eficácia, cobertura e integração precisam de testes antes de uso operacional."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-02T07:32:00-03:00",
+      "edition_date": "2026-12-02",
+      "id": "radar-57fa81eabeb05306",
+      "published": "2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "AWS — Strands Box no Amazon Bedrock AgentCore Runtime",
+      "source_meta": {
+        "domain": "aws.amazon.com"
+      },
+      "summary": "O AgentCore Runtime passou a aceitar Strands Box, sandbox de código aberto com políticas na linguagem Dogwood. Cada sessão roda em uma microVM; dentro dela, o Box verifica caminhos de arquivos, comandos, requisições HTTP e chamadas de ferramentas MCP antes de permitir a ação. A CLI permite testar localmente a política usada na implantação; o Gateway injeta credenciais de ferramentas em requisições permitidas, sem entregá-las ao agente. Decisões de permissão ou bloqueio são registradas no CloudWatch Logs.",
+      "tags": [
+        "aws",
+        "agentcore",
+        "strands-box",
+        "sandbox",
+        "microvm",
+        "mcp",
+        "seguranca",
+        "agentes-ia",
+        "release"
+      ],
+      "title": "AgentCore passa a executar Strands Box com isolamento e política por ação",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+      "why_it_matters": "Oferece execução isolada e controles explícitos para agentes que geram código ou acionam ferramentas. Uso em produção requer validar regras, custos e limites na região escolhida."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-02T07:32:00-03:00",
+      "edition_date": "2026-12-02",
+      "id": "radar-e7b7327f9f7c1e47",
+      "image": "https://www.gov.br/anm/pt-br/assuntos/noticias/fiscalizacao-arrecadacao-e-geoinformacao-unem-forcas-contra-2018esquentamento2019/esquentamento-1.jpeg/@@images/c7946b8a-ad0a-4c9d-8696-fb36fb5f34e1.jpeg",
+      "published": "2026-12-01 10h18 (horário exibido no portal gov.br; fuso não informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "ANM — fiscalização, arrecadação e geoinformação contra o “esquentamento” de ouro",
+      "source_meta": {
+        "domain": "www.gov.br"
+      },
+      "summary": "A Agência Nacional de Mineração informou que passou a usar, nas últimas semanas, o Sistema de Análise Remota da Mineração (SARM), desenvolvido por sua área de economia mineral e geoinformação. A ferramenta combina catálogo de imagens de satélite de alta resolução e imagens diárias da plataforma Brasil Mais, da Polícia Federal, com dados georreferenciados de títulos minerários e arrecadação da CFEM para apontar inconsistências na origem declarada do ouro.\n\nUm exemplo apresentado pela ANM é o recolhimento de CFEM sem alteração observável da vegetação na poligonal declarada. Isso é indício para investigação, não prova automática de extração ilegal; a própria agência ressalta a necessidade de confrontar outras bases e verificar os casos.",
+      "tags": [
+        "anm",
+        "mineracao",
+        "ouro",
+        "sarm",
+        "cfem",
+        "sensoriamento-remoto",
+        "geoinformacao",
+        "fiscalizacao",
+        "implantacao"
+      ],
+      "title": "ANM usa imagens e dados de CFEM para triagem de lavra irregular",
+      "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/fiscalizacao-arrecadacao-e-geoinformacao-unem-forcas-contra-2018esquentamento2019",
+      "why_it_matters": "Implantação pública de triagem geoespacial que cruza observação da Terra e dados administrativos para priorizar fiscalização mineral. O método pode inspirar projetos de GeoIA e fiscalização; não indica uso por clientes cadastrados."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-02T07:32:00-03:00",
+      "edition_date": "2026-12-02",
+      "id": "radar-36985811c3f4b57c",
+      "image": "https://agencia.petrobras.com.br/o/adaptive-media/image/14205233/Thumbnail-300x300/image",
+      "published": "2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Agência Petrobras — cooperação com IIS para restauração ecológica",
+      "source_meta": {
+        "domain": "agencia.petrobras.com.br"
+      },
+      "summary": "A Petrobras assinou termo de cooperação com o Instituto Internacional para Sustentabilidade (IIS) e destinou R$ 59,7 milhões ao Programa de Inteligência Natural para pesquisa em restauração ecológica. A iniciativa prevê experimentos em até 5 mil hectares de Mata Atlântica e Amazônia, dos quais cerca de mil hectares estarão associados à parceria Petrobras–IIS. Entre as tecnologias que poderão ser testadas estão imagens de satélite e drones para caracterização e monitoramento, drones para semeadura e robôs para apoiar o plantio.\n\nO plano inclui base padronizada de dados ecológicos, ambientais e operacionais, mapas de vulnerabilidade climática e conectividade ecológica, priorização espacial da restauração e um sistema de monitoramento com gêmeo digital. São entregas e testes previstos; a fonte não apresenta resultados de desempenho ou implantação concluída dessas ferramentas.",
+      "tags": [
+        "petrobras",
+        "restauracao-ecologica",
+        "florestal",
+        "amazonia",
+        "mata-atlantica",
+        "sensoriamento-remoto",
+        "drones",
+        "gemeo-digital",
+        "priorizacao-espacial",
+        "pdi"
+      ],
+      "title": "Petrobras e IIS firmam P&D de restauração com monitoramento geoespacial",
+      "url": "https://agencia.petrobras.com.br/w/inovacao/petrobras-investe-cerca-de-r-60-milh%C3%B5es-em-ci%C3%AAncia-e-tecnologia-para-avan%C3%A7ar-na-restaura%C3%A7%C3%A3o-ecol%C3%B3gica-no-brasil",
+      "why_it_matters": "Parceria financiada para testar integração de sensoriamento remoto, dados de campo e modelagem espacial em restauração florestal. Pode orientar projetos de monitoramento ambiental, mas uso nos projetos cadastrados é inferência, não fato anunciado."
+    },
     {
       "confidence": "alta",
       "edition_at": "2026-12-01T07:28:00-03:00",
@@ -1047,202 +1253,6 @@
       "title": "Claude Code 2.1.327 protege arquivos ignorados e configuração MCP",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327",
       "why_it_matters": "A atualização reduz risco de perda de configuração e arquivos locais em automações de desenvolvimento. Convém validar plugins e worktrees antes de uso amplo."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-18T07:36:00-03:00",
-      "edition_date": "2026-11-18",
-      "id": "radar-3979026e5e76d6fc",
-      "published": "2026-11-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada)",
-      "source": "Esri — suporte a MCP no ArcGIS Monitor 2026.1",
-      "source_meta": {
-        "domain": "www.esri.com"
-      },
-      "summary": "A Esri anunciou suporte a MCP em beta público no ArcGIS Monitor 2026.1. Clientes de IA podem consultar métricas de saúde, desempenho e uso de ambientes GIS para apoiar investigação de incidentes, análise de impacto e planejamento de capacidade. A Esri distingue esse conector de observabilidade do MCP disponibilizado para o ArcGIS Enterprise.",
-      "tags": [
-        "esri",
-        "arcgis-monitor",
-        "mcp",
-        "observabilidade",
-        "agentes-ia",
-        "beta"
-      ],
-      "title": "ArcGIS Monitor 2026.1 abre MCP de observabilidade em beta",
-      "url": "https://www.esri.com/arcgis-blog/products/monitor/administration/arcgis-monitor-2026-1-support-for-ai-with-model-context-protocol-mcp",
-      "why_it_matters": "Permite avaliar diagnóstico operacional assistido por agentes em plataformas ArcGIS. Por ser beta, requer teste de acesso, confiabilidade das respostas e limites de uso antes de produção."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-18T07:36:00-03:00",
-      "edition_date": "2026-11-18",
-      "id": "radar-8747a1e2132fedd1",
-      "image": "https://assets.science.nasa.gov/content/dam/science/esd/blogs/2026/KSC-99pp1412~orig.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "published": "2026-11-17 12:50 (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada)",
-      "source": "NASA Science — encerramento da missão Terra",
-      "source_meta": {
-        "domain": "science.nasa.gov"
-      },
-      "summary": "A NASA anunciou que o satélite Terra deixará de coletar dados científicos em 1º de dezembro de 2026, após 27 anos de operação, por envelhecimento dos sistemas e deriva orbital. A missão inclui MODIS, ASTER, MISR e CERES; alguns componentes já haviam sido desligados. A equipe planeja baixar a órbita com o combustível restante e desligar os sistemas em janeiro de 2027. O acervo histórico continuará disponível gratuitamente.",
-      "tags": [
-        "nasa",
-        "terra",
-        "modis",
-        "aster",
-        "sensoriamento-remoto",
-        "ciclo-de-vida",
-        "agro",
-        "florestal"
-      ],
-      "title": "NASA encerrará coleta científica do satélite Terra em 1º de dezembro",
-      "url": "https://science.nasa.gov/blogs/science-news/2026/11/17/nasas-terra-mission-to-end/",
-      "why_it_matters": "Pipelines agrícolas e florestais dependentes de novas observações da plataforma Terra precisam planejar continuidade. O encerramento não retira o acervo nem implica fim de todas as observações MODIS."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-18T07:36:00-03:00",
-      "edition_date": "2026-11-18",
-      "id": "radar-0ee1040a1fd38315",
-      "image": "https://dataspace.copernicus.eu/sites/default/files/styles/opengraph/public/media/images/2023-03/og_share.png?itok=zjtW85Fb",
-      "published": "2026-11-17 (horário/fuso do aviso não informados; inclusão na janela exata de 24 horas não confirmada)",
-      "source": "Copernicus Data Space Ecosystem — indisponibilidade de dados Sentinel-2C",
-      "source_meta": {
-        "domain": "dataspace.copernicus.eu"
-      },
-      "summary": "O Copernicus informou que uma anomalia a bordo do Sentinel-2C causou perda irrecuperável de todos os dados adquiridos desde 17 de novembro às 08:25 UTC. Novas aquisições podem ser afetadas enquanto a falha persistir. O operador investiga o problema e prevê informar as aquisições afetadas no painel de eventos da missão.",
-      "tags": [
-        "copernicus",
-        "sentinel-2c",
-        "indisponibilidade",
-        "qualidade-de-dados",
-        "sensoriamento-remoto",
-        "agro",
-        "florestal"
-      ],
-      "title": "Anomalia no Sentinel-2C causa perda irrecuperável de aquisições",
-      "url": "https://dataspace.copernicus.eu/news/2026-11-17-copernicus-sentinel-2c-data-unavailability-17-november-2026",
-      "why_it_matters": "Lacunas podem afetar séries de monitoramento de lavouras, florestas e desmatamento. Pipelines devem detectar ausências e avaliar alternativas; o aviso não quantifica impacto em áreas específicas dos projetos."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-17T07:35:00-03:00",
-      "edition_date": "2026-11-17",
-      "id": "radar-8a9a7b795f3ed91f",
-      "published": "2026-11-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada)",
-      "source": "Esri — ArcGIS agentic developer toolkit",
-      "source_meta": {
-        "domain": "www.esri.com"
-      },
-      "summary": "A Esri apresentou o ArcGIS agentic developer toolkit como combinação de servidor MCP público de documentação e skills para agentes de desenvolvimento. O servidor permite buscar e recuperar guias, referências de APIs e SDKs e exemplos oficiais; as skills orientam padrões de implementação, autenticação e tratamento de erros em aplicações ArcGIS. A Esri entrega as skills também por plugin. O anúncio de 16 de novembro descreve componentes já disponíveis, sem comprovar que todos foram lançados naquele dia.",
-      "tags": [
-        "esri",
-        "arcgis",
-        "mcp",
-        "skills",
-        "agentes-ia",
-        "desenvolvimento",
-        "documentacao"
-      ],
-      "title": "Esri detalha toolkit agêntico para desenvolver aplicações ArcGIS",
-      "url": "https://www.esri.com/arcgis-blog/products/developers/developers/improving-ai-assisted-workflows-with-the-arcgis-agentic-developer-toolkit",
-      "why_it_matters": "Dá a Codex e Claude Code contexto técnico oficial para implementar aplicações geoespaciais. O MCP descrito consulta documentação; não é acesso automático a dados ou operações de uma organização ArcGIS."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-17T07:35:00-03:00",
-      "edition_date": "2026-11-17",
-      "id": "radar-3e7ba11098925814",
-      "published": "ciclo de vida oficial marca lançamento em 2026-11-17; horário de disponibilidade não informado, portanto inclusão na janela exata de 24 horas não confirmada",
-      "source": "Esri — novidades do ArcGIS Enterprise 12.2",
-      "source_meta": {
-        "domain": "doc.esri.com"
-      },
-      "summary": "A documentação da versão 12.2 descreve configuração centralizada de recursos de IA, acesso de clientes externos à organização por MCP e catálogos MCP personalizados para agrupar ferramentas por fluxo de trabalho. Também lista o módulo `arcgis.ai` na API for Python para tarefas com conteúdo não estruturado e novos recursos para imagens orientadas, incluindo referência a imagens em armazenamento de nuvem. A página de ciclo de vida da Esri marca 17 de novembro de 2026 como data de lançamento; não há hora comprovada de disponibilização.",
-      "tags": [
-        "esri",
-        "arcgis-enterprise",
-        "mcp",
-        "agentes-ia",
-        "arcgis-python",
-        "imagens-orientadas",
-        "release"
-      ],
-      "title": "Esri marca ArcGIS Enterprise 12.2 e documenta acesso MCP externo",
-      "url": "https://doc.esri.com/en/arcgis-enterprise/latest/introduction/what-s-new-in-arcgis-enterprise.html",
-      "why_it_matters": "Relevante para desenho de agentes com governança no ArcGIS Enterprise e para pipelines de imagens. Antes de planejar migração, verificar disponibilidade efetiva, licenças, beta/GA por recurso e compatibilidade dos ambientes."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-17T07:35:00-03:00",
-      "edition_date": "2026-11-17",
-      "id": "radar-4e2b4f1543d14800",
-      "image": "https://opengraph.githubassets.com/3040c3eaaedb0b2acd5bd42cdca9f7589df49c04f85cc0eeac6e357c6c6e8013/anthropics/claude-code/releases/tag/v2.1.326",
-      "published": "2026-11-16 22:11 UTC, conforme release oficial do GitHub (dentro da janela pesquisada)",
-      "source": "Anthropic — release Claude Code v2.1.326",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "A versão 2.1.326 permite usar Code Mode com equipes de agentes. Corrige casos em que duas chamadas MCP paralelas com resultados longos, concluídas no mesmo milissegundo, podiam ler o resultado salvo uma da outra; a busca de ferramentas também podia carregar ferramenta de outro servidor MCP com o mesmo nome. A versão ajusta avisos de permissões e sandbox, inclusive o resumo incorreto de comandos que apagam ou sobrescrevem arquivos como se fossem leitura.",
-      "tags": [
-        "anthropic",
-        "claude-code",
-        "mcp",
-        "agentes-ia",
-        "code-mode",
-        "seguranca",
-        "release"
-      ],
-      "title": "Claude Code 2.1.326 corrige isolamento de ferramentas MCP paralelas",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
-      "why_it_matters": "Corrige riscos de atribuição errada de resultados e de interpretação de ações destrutivas em automações multiagente. Testar fluxos com MCP e hooks ao atualizar."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-17T07:35:00-03:00",
-      "edition_date": "2026-11-17",
-      "id": "radar-66acb3c91887b765",
-      "published": "2026-11-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada)",
-      "source": "AWS — novas capacidades de Amazon WorkSpaces para agentes",
-      "source_meta": {
-        "domain": "aws.amazon.com"
-      },
-      "summary": "A AWS anunciou que WorkSpaces para agentes passa a aceitar provedores de identidade OIDC além de SAML e oferece entrada em nome do usuário, preservando sua identidade, permissões e políticas de diretório no desktop. A nova reprodução de sessão combina capturas de tela em vídeo com transcrição das ações; os registros ficam em bucket S3 do cliente, criptografados com suas chaves. A AWS também descreve configuração guiada por skills MCP a partir de assistentes de código e conexão direta de agentes Bedrock AgentCore.",
-      "tags": [
-        "aws",
-        "workspaces",
-        "agentes-ia",
-        "mcp",
-        "oidc",
-        "identidade",
-        "auditoria",
-        "seguranca"
-      ],
-      "title": "AWS amplia identidade e auditoria em WorkSpaces para agentes",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-AI-agents-connect-govern/",
-      "why_it_matters": "Oferece controles de identidade e trilha de auditoria para agentes que operam aplicativos corporativos. Avaliar privacidade das gravações, custo e políticas antes de uso em dados de projetos."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-17T07:35:00-03:00",
-      "edition_date": "2026-11-17",
-      "id": "radar-5588ae29a251c1ae",
-      "published": "2026-11-16 08:00 EST (13:00 UTC; dentro da janela pesquisada)",
-      "source": "Kodiak AI e MicroVision — integração do LiDAR IRIS",
-      "source_meta": {
-        "domain": "kodiakrobotics.gcs-web.com"
-      },
-      "summary": "A Kodiak AI e a MicroVision anunciaram que o LiDAR IRIS de longo alcance já integra a sexta geração da plataforma autônoma da Kodiak, que combina LiDAR, câmeras e radar. Segundo as empresas, o sensor detecta objetos a mais de 250 metros e foi validado sob vibração, poeira, clima e iluminação de operações comerciais. A Kodiak informa 37 caminhões com sua tecnologia em frota operada por cliente em 3 de novembro. O serviço comercial de longa distância sem motorista está previsto, mas não concluído, para o fim de 2026.",
-      "tags": [
-        "logistica",
-        "caminhoes-autonomos",
-        "lidar",
-        "percepcao",
-        "sensores",
-        "integracao",
-        "implantacao"
-      ],
-      "title": "Kodiak integra LiDAR IRIS à plataforma de caminhões autônomos",
-      "url": "https://kodiakrobotics.gcs-web.com/news-releases/news-release-details/microvision-lidar-powers-commercial-driverless-trucking-scale",
-      "why_it_matters": "Evidência de percepção de longo alcance integrada a frota logística real. Aplicação a transporte florestal ou de grãos é hipótese, não implantação anunciada."
     }
   ],
   "methodology": {

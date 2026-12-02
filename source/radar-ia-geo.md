@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-01 07:28 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-02 07:32 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,90 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-02 07:32 BRT — AWS IAM cria identidade verificável para agentes e workloads
+
+- Fonte: [AWS — identidade de agentes e workloads no IAM](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/)
+- Publicado: 2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: Em prévia, o AWS IAM permite atribuir identidade própria a cada agente ou workload, associada aos papéis IAM existentes. A identidade pode ser usada nas políticas de acesso e auditada no CloudTrail, distinguindo qual agente fez cada requisição. O recurso adota SPIFFE e emite credenciais de curta duração, como tokens JWT e certificados X.509, após verificação do serviço que executa o workload. A AWS informa integração com EKS e Bedrock AgentCore Runtime e Gateway nas regiões comerciais.
+- Por que importa: Identidade individual e trilha de auditoria ajudam a limitar e rastrear automações que acessam dados e ferramentas. Por estar em prévia, a aplicação a fluxos GIS exige teste de políticas e integração.
+- Tags: #aws #iam #identidade-de-agentes #spiffe #cloudtrail #agentcore #seguranca #preview
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-02 07:32 BRT — Codex 0.173.0 reforça integração MCP e bloqueio pré-execução
+
+- Fonte: [OpenAI — Codex 0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0)
+- Publicado: 2026-12-02 02:16 (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Codex passou a compartilhar conexões MCP por padrão e a aceitar servidores locais antigos que exigem `initialize` como primeira requisição. Hooks síncronos de comando e ferramenta MCP podem definir `onFailure=block`, impedindo a execução quando uma verificação `PreToolUse` falha. A versão também permite que administradores desativem atualizações manuais e agendadas do daemon por política gerenciada.
+- Por que importa: Melhora compatibilidade de servidores MCP e permite impor controles verificáveis antes de ferramentas que alteram projetos ou dados serem executadas.
+- Tags: #openai #codex #mcp #hooks #pretooluse #seguranca #agentes-ia #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-02 07:32 BRT — Claude Code 2.1.334 amplia revisão por pasta e validação de Gateway
+
+- Fonte: [Anthropic — Claude Code v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)
+- Publicado: 2026-12-01 22:12 (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A versão 2.1.334 faz `/code-review` aplicar também arquivos `REVIEW.md` das pastas acima de cada alteração registrada, além das regras da raiz adicionadas na versão anterior. Acrescenta `claude gateway --config <file> --check config` para validar configuração sem iniciar o serviço e passa a sinalizar políticas gerenciadas inválidas antes da conexão ao banco. O release inclui ainda correções em execução de agentes e worktrees.
+- Por que importa: Regras de revisão mais específicas por área do repositório e checagem antecipada de configuração ajudam equipes a operar agentes com menos falhas silenciosas.
+- Tags: #anthropic #claude-code #code-review #gateway #agentes-ia #governanca #release
+- Relações: [[NAVIS / GeoFramework]], [[Vale — GeoIA SAB.IA]]
+- Confiança: alta
+
+### 2026-12-02 07:32 BRT — AWS Context chega à disponibilidade geral com grafo consultável por MCP
+
+- Fonte: [AWS — disponibilidade geral do AWS Context](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/)
+- Publicado: 2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A AWS disponibilizou o AWS Context em caráter geral nas regiões US East (N. Virginia), US West (Oregon) e Europe (Ireland). O serviço conecta catálogos, bancos, armazenamento e documentos de fontes como Glue, S3, Redshift, RDS, SharePoint e Google Drive para construir um grafo de definições, cálculos e regras de negócio. Agentes acessam esse contexto por ferramentas MCP. A AWS descreve políticas de curadoria com revisão humana, avaliações, respeito às permissões do usuário e indicação das fontes em respostas. Ontologias e algumas integrações adicionais seguem em prévia.
+- Por que importa: Pode oferecer camada de contexto auditável para agentes que relacionam documentos, dados operacionais e projetos geoespaciais; adoção depende de conectores, permissões e residência de dados.
+- Tags: #aws #aws-context #mcp #grafo-de-conhecimento #agentes-ia #governanca-de-dados #ga
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]], [[Vale — GeoIA SAB.IA]]
+- Confiança: alta
+
+### 2026-12-02 07:32 BRT — AWS Greenlight testa políticas determinísticas para Codex e Claude Code
+
+- Fonte: [AWS — prévia do Greenlight](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/)
+- Publicado: 2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A AWS anunciou o Greenlight em *preview* como serviço de raciocínio automatizado para propor e revisar regras de agentes, identificar lacunas ou conflitos e aplicar verificações determinísticas antes de ações. As políticas aprovadas são impostas fora do código do agente, via AgentCore Gateway e Strands Box. A prévia é oferecida como recurso do Kiro e plugin para Claude Code e Codex em regiões selecionadas.
+- Por que importa: Arquitetura promissora para limitar ações de agentes que acessam ferramentas e dados sensíveis. Por estar em prévia, eficácia, cobertura e integração precisam de testes antes de uso operacional.
+- Tags: #aws #greenlight #codex #claude-code #agentcore #politicas #seguranca #preview
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-02 07:32 BRT — AgentCore passa a executar Strands Box com isolamento e política por ação
+
+- Fonte: [AWS — Strands Box no Amazon Bedrock AgentCore Runtime](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/)
+- Publicado: 2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O AgentCore Runtime passou a aceitar Strands Box, sandbox de código aberto com políticas na linguagem Dogwood. Cada sessão roda em uma microVM; dentro dela, o Box verifica caminhos de arquivos, comandos, requisições HTTP e chamadas de ferramentas MCP antes de permitir a ação. A CLI permite testar localmente a política usada na implantação; o Gateway injeta credenciais de ferramentas em requisições permitidas, sem entregá-las ao agente. Decisões de permissão ou bloqueio são registradas no CloudWatch Logs.
+- Por que importa: Oferece execução isolada e controles explícitos para agentes que geram código ou acionam ferramentas. Uso em produção requer validar regras, custos e limites na região escolhida.
+- Tags: #aws #agentcore #strands-box #sandbox #microvm #mcp #seguranca #agentes-ia #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-02 07:32 BRT — ANM usa imagens e dados de CFEM para triagem de lavra irregular
+
+- Fonte: [ANM — fiscalização, arrecadação e geoinformação contra o “esquentamento” de ouro](https://www.gov.br/anm/pt-br/assuntos/noticias/fiscalizacao-arrecadacao-e-geoinformacao-unem-forcas-contra-2018esquentamento2019)
+- Publicado: 2026-12-01 10h18 (horário exibido no portal gov.br; fuso não informado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Agência Nacional de Mineração informou que passou a usar, nas últimas semanas, o Sistema de Análise Remota da Mineração (SARM), desenvolvido por sua área de economia mineral e geoinformação. A ferramenta combina catálogo de imagens de satélite de alta resolução e imagens diárias da plataforma Brasil Mais, da Polícia Federal, com dados georreferenciados de títulos minerários e arrecadação da CFEM para apontar inconsistências na origem declarada do ouro.
+
+  Um exemplo apresentado pela ANM é o recolhimento de CFEM sem alteração observável da vegetação na poligonal declarada. Isso é indício para investigação, não prova automática de extração ilegal; a própria agência ressalta a necessidade de confrontar outras bases e verificar os casos.
+- Por que importa: Implantação pública de triagem geoespacial que cruza observação da Terra e dados administrativos para priorizar fiscalização mineral. O método pode inspirar projetos de GeoIA e fiscalização; não indica uso por clientes cadastrados.
+- Tags: #anm #mineracao #ouro #sarm #cfem #sensoriamento-remoto #geoinformacao #fiscalizacao #implantacao
+- Relações: [[GeoFiscal-Sinter]], [[Vale — GeoIA SAB.IA]]
+- Confiança: alta
+
+### 2026-12-02 07:32 BRT — Petrobras e IIS firmam P&D de restauração com monitoramento geoespacial
+
+- Fonte: [Agência Petrobras — cooperação com IIS para restauração ecológica](https://agencia.petrobras.com.br/w/inovacao/petrobras-investe-cerca-de-r-60-milh%C3%B5es-em-ci%C3%AAncia-e-tecnologia-para-avan%C3%A7ar-na-restaura%C3%A7%C3%A3o-ecol%C3%B3gica-no-brasil)
+- Publicado: 2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Petrobras assinou termo de cooperação com o Instituto Internacional para Sustentabilidade (IIS) e destinou R$ 59,7 milhões ao Programa de Inteligência Natural para pesquisa em restauração ecológica. A iniciativa prevê experimentos em até 5 mil hectares de Mata Atlântica e Amazônia, dos quais cerca de mil hectares estarão associados à parceria Petrobras–IIS. Entre as tecnologias que poderão ser testadas estão imagens de satélite e drones para caracterização e monitoramento, drones para semeadura e robôs para apoiar o plantio.
+
+  O plano inclui base padronizada de dados ecológicos, ambientais e operacionais, mapas de vulnerabilidade climática e conectividade ecológica, priorização espacial da restauração e um sistema de monitoramento com gêmeo digital. São entregas e testes previstos; a fonte não apresenta resultados de desempenho ou implantação concluída dessas ferramentas.
+- Por que importa: Parceria financiada para testar integração de sensoriamento remoto, dados de campo e modelagem espacial em restauração florestal. Pode orientar projetos de monitoramento ambiental, mas uso nos projetos cadastrados é inferência, não fato anunciado.
+- Tags: #petrobras #restauracao-ecologica #florestal #amazonia #mata-atlantica #sensoriamento-remoto #drones #gemeo-digital #priorizacao-espacial #pdi
+- Relações: [[IMAC — Plataforma GIS]], [[Amaggi — Monitoramento de desmatamento]]
+- Confiança: alta
 
 ### 2026-12-01 07:28 BRT — Claude Code amplia controles de agentes e corrige falhas MCP
 
