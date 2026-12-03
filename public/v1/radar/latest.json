@@ -1,213 +1,186 @@
 {
-  "edition_date": "2026-12-02",
-  "edition_id": "radar-2026-12-02T07:32:00-03:00",
-  "generated_at": "2026-12-02T07:32:00-03:00",
+  "edition_date": "2026-12-03",
+  "edition_id": "radar-2026-12-03T07:36:00-03:00",
+  "generated_at": "2026-12-03T07:36:00-03:00",
   "items": [
     {
       "confidence": "alta",
-      "edition_at": "2026-12-02T07:32:00-03:00",
-      "edition_date": "2026-12-02",
-      "id": "radar-403eb1f0e712c8a6",
-      "published": "2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "AWS — identidade de agentes e workloads no IAM",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-cd4adb1931059b13",
+      "image": "https://developers.arcgis.com/net/_astro/thumbnail.wJqCwc03.png",
+      "published": "versão 300.2.0 lançada em 2026-12-02, conforme [página oficial de downloads](https://developers.arcgis.com/net/downloads/); horário/fuso não informados, portanto inclusão na janela exata de 24 horas não confirmada.",
+      "source": "Esri — notas da versão 300.2 do ArcGIS Maps SDK for .NET",
       "source_meta": {
-        "domain": "aws.amazon.com"
+        "domain": "developers.arcgis.com"
       },
-      "summary": "Em prévia, o AWS IAM permite atribuir identidade própria a cada agente ou workload, associada aos papéis IAM existentes. A identidade pode ser usada nas políticas de acesso e auditada no CloudTrail, distinguindo qual agente fez cada requisição. O recurso adota SPIFFE e emite credenciais de curta duração, como tokens JWT e certificados X.509, após verificação do serviço que executa o workload. A AWS informa integração com EKS e Bedrock AgentCore Runtime e Gateway nas regiões comerciais.",
+      "summary": "A Esri lançou a versão 300.2.0 dos ArcGIS Maps SDKs para aplicativos nativos. No SDK .NET, a versão permite consultar imagens orientadas por local ou feição, gerar a área coberta pela câmera, percorrer sequências e converter posições entre pixels e coordenadas geográficas 3D. Um novo controle `OrientedImageryViewer` reúne navegação, inspeção e sincronização das imagens com o mapa. A API de análise também aceita entradas dinâmicas sem reconstruir todo o grafo de cálculo.\n\nAs notas indicam suporte a fotos oblíquas, imagens de inspeção, cenas de rua e panoramas 360°. Para imagens orientadas, a réplica offline funciona atualmente apenas com serviços hospedados no ArcGIS Online; fluxos offline hospedados no ArcGIS Enterprise ainda não são suportados.",
       "tags": [
-        "aws",
-        "iam",
-        "identidade-de-agentes",
-        "spiffe",
-        "cloudtrail",
-        "agentcore",
-        "seguranca",
-        "preview"
-      ],
-      "title": "AWS IAM cria identidade verificável para agentes e workloads",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
-      "why_it_matters": "Identidade individual e trilha de auditoria ajudam a limitar e rastrear automações que acessam dados e ferramentas. Por estar em prévia, a aplicação a fluxos GIS exige teste de políticas e integração."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-02T07:32:00-03:00",
-      "edition_date": "2026-12-02",
-      "id": "radar-b6b696f15133d869",
-      "image": "https://opengraph.githubassets.com/7c5017bbeccd16962d74fb50fe471e59c5574f35f3381ec1f1f78f5b113498b4/openai/codex/releases/tag/rust-v0.173.0",
-      "published": "2026-12-02 02:16 (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "OpenAI — Codex 0.173.0",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "O Codex passou a compartilhar conexões MCP por padrão e a aceitar servidores locais antigos que exigem `initialize` como primeira requisição. Hooks síncronos de comando e ferramenta MCP podem definir `onFailure=block`, impedindo a execução quando uma verificação `PreToolUse` falha. A versão também permite que administradores desativem atualizações manuais e agendadas do daemon por política gerenciada.",
-      "tags": [
-        "openai",
-        "codex",
-        "mcp",
-        "hooks",
-        "pretooluse",
-        "seguranca",
-        "agentes-ia",
+        "esri",
+        "arcgis",
+        "maps-sdk",
+        "dotnet",
+        "imagens-orientadas",
+        "inspecao-de-ativos",
+        "analise-espacial",
         "release"
       ],
-      "title": "Codex 0.173.0 reforça integração MCP e bloqueio pré-execução",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
-      "why_it_matters": "Melhora compatibilidade de servidores MCP e permite impor controles verificáveis antes de ferramentas que alteram projetos ou dados serem executadas."
+      "title": "ArcGIS Maps SDKs 300.2 ampliam imagens orientadas e análise em apps nativos",
+      "url": "https://developers.arcgis.com/net/release-notes/release-notes-for-300-2/",
+      "why_it_matters": "Abre caminho para inspeção móvel de ativos, estradas e imagens RGB georreferenciadas com vínculo ao mapa. Projetos citados são oportunidades de avaliação, não implantações anunciadas."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-02T07:32:00-03:00",
-      "edition_date": "2026-12-02",
-      "id": "radar-9a218bb1562c9590",
-      "image": "https://opengraph.githubassets.com/042c634aedb3b79b87a554f1c5a41349ea04b39106f7925a307a745f7b888f58/anthropics/claude-code/releases/tag/v2.1.334",
-      "published": "2026-12-01 22:12 (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Anthropic — Claude Code v2.1.334",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-97276f5c115fb4da",
+      "image": "https://opengraph.githubassets.com/fa4e0d67fda24d45819616170b6d0b95e26fd73c18220c93383074407332cbae/anthropics/claude-code/releases/tag/v2.1.335",
+      "published": "2026-12-03 00:17 (horário exibido no GitHub sem fuso; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — Claude Code v2.1.335",
       "source_meta": {
         "domain": "github.com"
       },
-      "summary": "A versão 2.1.334 faz `/code-review` aplicar também arquivos `REVIEW.md` das pastas acima de cada alteração registrada, além das regras da raiz adicionadas na versão anterior. Acrescenta `claude gateway --config <file> --check config` para validar configuração sem iniciar o serviço e passa a sinalizar políticas gerenciadas inválidas antes da conexão ao banco. O release inclui ainda correções em execução de agentes e worktrees.",
+      "summary": "A versão 2.1.335 acrescenta `claude mcp add --web` para registrar, pelo terminal, um servidor MCP remoto como conector do claude.ai em planos pagos. Sessões na nuvem passam a carregar plugins e modificações presentes em `.claude/skills` do repositório. O release também adiciona `/claude-api harness-audit` para localizar padrões de *harness* feitos para modelos antigos e propor ajustes em diff, além de um evento de hook `Interrupt` para registrar interrupções de turnos.",
       "tags": [
         "anthropic",
         "claude-code",
-        "code-review",
-        "gateway",
+        "mcp",
         "agentes-ia",
-        "governanca",
+        "skills",
+        "cloud-sessions",
+        "harness",
         "release"
       ],
-      "title": "Claude Code 2.1.334 amplia revisão por pasta e validação de Gateway",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-      "why_it_matters": "Regras de revisão mais específicas por área do repositório e checagem antecipada de configuração ajudam equipes a operar agentes com menos falhas silenciosas."
+      "title": "Claude Code 2.1.335 conecta MCP remoto e carrega extensões em sessões na nuvem",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "why_it_matters": "Facilita levar integrações MCP e instruções versionadas aos ambientes de agentes em nuvem; a auditoria ajuda a revisar automações antigas antes de migrá-las."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-02T07:32:00-03:00",
-      "edition_date": "2026-12-02",
-      "id": "radar-81ff1631c83f428e",
-      "published": "2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "AWS — disponibilidade geral do AWS Context",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-d4f2624e8a254391",
+      "published": "2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "AWS — Code Change Risk Analysis em disponibilidade geral",
       "source_meta": {
         "domain": "aws.amazon.com"
       },
-      "summary": "A AWS disponibilizou o AWS Context em caráter geral nas regiões US East (N. Virginia), US West (Oregon) e Europe (Ireland). O serviço conecta catálogos, bancos, armazenamento e documentos de fontes como Glue, S3, Redshift, RDS, SharePoint e Google Drive para construir um grafo de definições, cálculos e regras de negócio. Agentes acessam esse contexto por ferramentas MCP. A AWS descreve políticas de curadoria com revisão humana, avaliações, respeito às permissões do usuário e indicação das fontes em respostas. Ontologias e algumas integrações adicionais seguem em prévia.",
+      "summary": "A AWS colocou em disponibilidade geral a análise de risco de mudanças de código do Ops Agent. O recurso usa dependências e topologia de aplicações conectadas para revisar alterações antes do deploy, incluindo possíveis falhas em métricas e alarmes, políticas IAM e fluxos de dados no ambiente-alvo. A análise pode ser solicitada em chat, por agentes, webhooks ou automaticamente em pull requests; a profundidade da revisão é configurável por branch no arquivo `.aws-code-review.yaml`, com análise estática ou testes de verificação.\n\nO antigo *release testing* deixa de estar disponível em 2 de dezembro. O novo recurso não tem cobrança adicional até 2 de fevereiro de 2027; depois, análise estática e verificação serão cobradas separadamente, segundo a AWS.",
       "tags": [
         "aws",
-        "aws-context",
-        "mcp",
-        "grafo-de-conhecimento",
+        "ops-agent",
+        "code-review",
         "agentes-ia",
-        "governanca-de-dados",
+        "deploy",
+        "seguranca",
+        "mcp",
+        "ciclo-de-vida",
         "ga"
       ],
-      "title": "AWS Context chega à disponibilidade geral com grafo consultável por MCP",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
-      "why_it_matters": "Pode oferecer camada de contexto auditável para agentes que relacionam documentos, dados operacionais e projetos geoespaciais; adoção depende de conectores, permissões e residência de dados."
+      "title": "AWS Ops Agent libera revisão de risco de código antes do deploy",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+      "why_it_matters": "Dá aos agentes de desenvolvimento uma checagem de risco ligada ao ambiente real de produção, além da revisão estática convencional. A migração do recurso antigo e o custo futuro exigem atenção."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-02T07:32:00-03:00",
-      "edition_date": "2026-12-02",
-      "id": "radar-895c3a99947412ec",
-      "published": "2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "AWS — prévia do Greenlight",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-afd22b50c30869f5",
+      "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
+      "published": "2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Google Cloud — notas de lançamento do API Gateway em 2 de dezembro",
       "source_meta": {
-        "domain": "aws.amazon.com"
+        "domain": "docs.cloud.google.com"
       },
-      "summary": "A AWS anunciou o Greenlight em *preview* como serviço de raciocínio automatizado para propor e revisar regras de agentes, identificar lacunas ou conflitos e aplicar verificações determinísticas antes de ações. As políticas aprovadas são impostas fora do código do agente, via AgentCore Gateway e Strands Box. A prévia é oferecida como recurso do Kiro e plugin para Claude Code e Codex em regiões selecionadas.",
+      "summary": "O Google Cloud disponibilizou quatro skills públicas para agentes de desenvolvimento do API Gateway: autoria de OpenAPI, segurança e limites de requisição, publicação de APIs REST como ferramentas MCP e diagnóstico de falhas. A [documentação técnica](https://docs.cloud.google.com/api-gateway/docs/agent-skills-overview) descreve scripts e referências para validar especificações, configurar chaves de API ou JWT, cotas e controle de acesso. O suporte do API Gateway como servidor MCP permanece em *preview*.",
       "tags": [
-        "aws",
-        "greenlight",
-        "codex",
-        "claude-code",
-        "agentcore",
-        "politicas",
-        "seguranca",
-        "preview"
-      ],
-      "title": "AWS Greenlight testa políticas determinísticas para Codex e Claude Code",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
-      "why_it_matters": "Arquitetura promissora para limitar ações de agentes que acessam ferramentas e dados sensíveis. Por estar em prévia, eficácia, cobertura e integração precisam de testes antes de uso operacional."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-02T07:32:00-03:00",
-      "edition_date": "2026-12-02",
-      "id": "radar-57fa81eabeb05306",
-      "published": "2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "AWS — Strands Box no Amazon Bedrock AgentCore Runtime",
-      "source_meta": {
-        "domain": "aws.amazon.com"
-      },
-      "summary": "O AgentCore Runtime passou a aceitar Strands Box, sandbox de código aberto com políticas na linguagem Dogwood. Cada sessão roda em uma microVM; dentro dela, o Box verifica caminhos de arquivos, comandos, requisições HTTP e chamadas de ferramentas MCP antes de permitir a ação. A CLI permite testar localmente a política usada na implantação; o Gateway injeta credenciais de ferramentas em requisições permitidas, sem entregá-las ao agente. Decisões de permissão ou bloqueio são registradas no CloudWatch Logs.",
-      "tags": [
-        "aws",
-        "agentcore",
-        "strands-box",
-        "sandbox",
-        "microvm",
+        "google-cloud",
+        "api-gateway",
         "mcp",
+        "skills",
+        "openapi",
         "seguranca",
         "agentes-ia",
         "release"
       ],
-      "title": "AgentCore passa a executar Strands Box com isolamento e política por ação",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
-      "why_it_matters": "Oferece execução isolada e controles explícitos para agentes que geram código ou acionam ferramentas. Uso em produção requer validar regras, custos e limites na região escolhida."
+      "title": "Google publica skills para criar e proteger ferramentas MCP no API Gateway",
+      "url": "https://docs.cloud.google.com/release-notes#december_02_2026",
+      "why_it_matters": "Material executável e documentado pode padronizar a exposição de serviços GIS como ferramentas de agentes, com autenticação e limites explícitos. Requer revisão antes de uso com dados sensíveis."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-02T07:32:00-03:00",
-      "edition_date": "2026-12-02",
-      "id": "radar-e7b7327f9f7c1e47",
-      "image": "https://www.gov.br/anm/pt-br/assuntos/noticias/fiscalizacao-arrecadacao-e-geoinformacao-unem-forcas-contra-2018esquentamento2019/esquentamento-1.jpeg/@@images/c7946b8a-ad0a-4c9d-8696-fb36fb5f34e1.jpeg",
-      "published": "2026-12-01 10h18 (horário exibido no portal gov.br; fuso não informado; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "ANM — fiscalização, arrecadação e geoinformação contra o “esquentamento” de ouro",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-3f9b7eede4827f5a",
+      "published": "2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "AWS — database branching do Aurora PostgreSQL em prévia",
       "source_meta": {
-        "domain": "www.gov.br"
+        "domain": "aws.amazon.com"
       },
-      "summary": "A Agência Nacional de Mineração informou que passou a usar, nas últimas semanas, o Sistema de Análise Remota da Mineração (SARM), desenvolvido por sua área de economia mineral e geoinformação. A ferramenta combina catálogo de imagens de satélite de alta resolução e imagens diárias da plataforma Brasil Mais, da Polícia Federal, com dados georreferenciados de títulos minerários e arrecadação da CFEM para apontar inconsistências na origem declarada do ouro.\n\nUm exemplo apresentado pela ANM é o recolhimento de CFEM sem alteração observável da vegetação na poligonal declarada. Isso é indício para investigação, não prova automática de extração ilegal; a própria agência ressalta a necessidade de confrontar outras bases e verificar os casos.",
+      "summary": "A AWS anunciou, em *preview*, branches isoladas do Aurora PostgreSQL para desenvolvedores, agentes e pull requests testarem migrações sobre uma cópia lógica de dados de produção, sem alterar o banco original. Cada branch usa armazenamento *copy-on-write*, computação serverless que pode reduzir a zero e exclusão por prazo de vida. As branches herdam criptografia, controles IAM, usuários, papéis e políticas de mascaramento dinâmico do cluster de origem. Podem ser criadas por console, CLI, SDK ou servidor MCP da AWS.\n\nA prévia exige PostgreSQL 17 ou superior e está disponível inicialmente em Ohio, Frankfurt e Mumbai. Não há taxa extra pelo branching, mas computação e dados alterados são cobrados pelas tarifas Aurora Serverless existentes.",
       "tags": [
-        "anm",
+        "aws",
+        "aurora",
+        "postgresql",
+        "database-branching",
+        "mcp",
+        "agentes-ia",
+        "desenvolvimento-assistido",
+        "preview"
+      ],
+      "title": "Aurora PostgreSQL testa branches isoladas para mudanças feitas por agentes",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "why_it_matters": "Pode permitir testes paralelos de schema e dados para agentes que mantêm aplicações GIS, preservando isolamento da produção. Antes de adotar, validar privacidade dos dados, custo e disponibilidade regional."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-8c4a3702eeb0e652",
+      "image": "https://help.openai.com/og-image.png",
+      "published": "2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "OpenAI — notas do ChatGPT de 2 de dezembro",
+      "source_meta": {
+        "domain": "help.openai.com"
+      },
+      "summary": "A OpenAI passou a disponibilizar Dots a usuários Plus adultos em regiões suportadas e a usuários Pro adultos no Espaço Econômico Europeu, Reino Unido e Suíça. Dots são agentes proativos que podem continuar responsabilidades entre conversas. A atualização também inicia a distribuição da visualização de atividades, que mostra tarefas em andamento, concluídas e monitoradas; quando o agente usa seu computador em nuvem, o usuário pode acompanhar a execução na conversa. A disponibilidade depende de plano e região.",
+      "tags": [
+        "openai",
+        "dots",
+        "agentes-ia",
+        "automacao-recorrente",
+        "observabilidade",
+        "release"
+      ],
+      "title": "OpenAI amplia Dots para Plus e adiciona visualização da atividade do agente",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "why_it_matters": "Expande acesso a agentes persistentes e aumenta visibilidade de suas ações, útil para avaliar automações recorrentes. Não implica adoção ou disponibilidade nos projetos cadastrados."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-e1fd2d85930e869b",
+      "published": "2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "MapBiomas Brasil — Coleção 11 e nova aba de alertas do Monitor da Mineração",
+      "source_meta": {
+        "domain": "brasil.mapbiomas.org"
+      },
+      "summary": "O MapBiomas lançou a Coleção 11 de cobertura e uso da terra e uma nova versão do Monitor da Mineração. A plataforma ganhou, em versão beta, uma aba de alertas de garimpo terrestre e de balsas em rios. A cobertura inicial inclui sete terras indígenas, quatro unidades de conservação e entorno de 10 km dessas áreas. Cada alerta é cruzado com processos minerários da ANM e bases territoriais; um relatório PDF apresenta imagens Sentinel-2 de antes e depois da abertura da área.\n\nSegundo o MapBiomas, a detecção combina modelo de IA com revisão de especialistas; os alertas validados são publicados semanalmente. No piloto de 1º de agosto a 4 de novembro de 2026, a equipe identificou 4.931 alertas, somando 8.536 hectares. A fonte informa que a detecção de vegetação em áreas já mapeadas como mineração não comprova recuperação ambiental.",
+      "tags": [
+        "mapbiomas",
         "mineracao",
-        "ouro",
-        "sarm",
-        "cfem",
+        "garimpo",
+        "geoia",
+        "sentinel-2",
+        "alertas",
         "sensoriamento-remoto",
-        "geoinformacao",
         "fiscalizacao",
-        "implantacao"
+        "lancamento"
       ],
-      "title": "ANM usa imagens e dados de CFEM para triagem de lavra irregular",
-      "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/fiscalizacao-arrecadacao-e-geoinformacao-unem-forcas-contra-2018esquentamento2019",
-      "why_it_matters": "Implantação pública de triagem geoespacial que cruza observação da Terra e dados administrativos para priorizar fiscalização mineral. O método pode inspirar projetos de GeoIA e fiscalização; não indica uso por clientes cadastrados."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-02T07:32:00-03:00",
-      "edition_date": "2026-12-02",
-      "id": "radar-36985811c3f4b57c",
-      "image": "https://agencia.petrobras.com.br/o/adaptive-media/image/14205233/Thumbnail-300x300/image",
-      "published": "2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Agência Petrobras — cooperação com IIS para restauração ecológica",
-      "source_meta": {
-        "domain": "agencia.petrobras.com.br"
-      },
-      "summary": "A Petrobras assinou termo de cooperação com o Instituto Internacional para Sustentabilidade (IIS) e destinou R$ 59,7 milhões ao Programa de Inteligência Natural para pesquisa em restauração ecológica. A iniciativa prevê experimentos em até 5 mil hectares de Mata Atlântica e Amazônia, dos quais cerca de mil hectares estarão associados à parceria Petrobras–IIS. Entre as tecnologias que poderão ser testadas estão imagens de satélite e drones para caracterização e monitoramento, drones para semeadura e robôs para apoiar o plantio.\n\nO plano inclui base padronizada de dados ecológicos, ambientais e operacionais, mapas de vulnerabilidade climática e conectividade ecológica, priorização espacial da restauração e um sistema de monitoramento com gêmeo digital. São entregas e testes previstos; a fonte não apresenta resultados de desempenho ou implantação concluída dessas ferramentas.",
-      "tags": [
-        "petrobras",
-        "restauracao-ecologica",
-        "florestal",
-        "amazonia",
-        "mata-atlantica",
-        "sensoriamento-remoto",
-        "drones",
-        "gemeo-digital",
-        "priorizacao-espacial",
-        "pdi"
-      ],
-      "title": "Petrobras e IIS firmam P&D de restauração com monitoramento geoespacial",
-      "url": "https://agencia.petrobras.com.br/w/inovacao/petrobras-investe-cerca-de-r-60-milh%C3%B5es-em-ci%C3%AAncia-e-tecnologia-para-avan%C3%A7ar-na-restaura%C3%A7%C3%A3o-ecol%C3%B3gica-no-brasil",
-      "why_it_matters": "Parceria financiada para testar integração de sensoriamento remoto, dados de campo e modelagem espacial em restauração florestal. Pode orientar projetos de monitoramento ambiental, mas uso nos projetos cadastrados é inferência, não fato anunciado."
+      "title": "MapBiomas lança alertas semanais de garimpo no Monitor da Mineração",
+      "url": "https://brasil.mapbiomas.org/garimpo-ocupa-quase-o-dobro-da-area-de-mineracao-industrial-no-pais/",
+      "why_it_matters": "Nova fonte operacional de alertas geoespaciais para triagem de garimpo e cruzamento com direitos minerários, com validação humana e evidência visual. Pode apoiar desenho de fluxos de fiscalização; uso nos projetos relacionados é inferência técnica, não implantação anunciada."
     }
   ],
   "methodology": {
@@ -215,9 +188,9 @@
     "version": "1"
   },
   "metrics": {
-    "high_confidence": 8,
-    "signals": 8,
-    "sources": 4
+    "high_confidence": 7,
+    "signals": 7,
+    "sources": 6
   },
   "schema_version": "1.0",
   "status": "publicado"

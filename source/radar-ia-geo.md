@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-02 07:32 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-03 07:36 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,84 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-03 07:36 BRT — ArcGIS Maps SDKs 300.2 ampliam imagens orientadas e análise em apps nativos
+
+- Fonte: [Esri — notas da versão 300.2 do ArcGIS Maps SDK for .NET](https://developers.arcgis.com/net/release-notes/release-notes-for-300-2/)
+- Publicado: versão 300.2.0 lançada em 2026-12-02, conforme [página oficial de downloads](https://developers.arcgis.com/net/downloads/); horário/fuso não informados, portanto inclusão na janela exata de 24 horas não confirmada.
+- Resumo: A Esri lançou a versão 300.2.0 dos ArcGIS Maps SDKs para aplicativos nativos. No SDK .NET, a versão permite consultar imagens orientadas por local ou feição, gerar a área coberta pela câmera, percorrer sequências e converter posições entre pixels e coordenadas geográficas 3D. Um novo controle `OrientedImageryViewer` reúne navegação, inspeção e sincronização das imagens com o mapa. A API de análise também aceita entradas dinâmicas sem reconstruir todo o grafo de cálculo.
+
+  As notas indicam suporte a fotos oblíquas, imagens de inspeção, cenas de rua e panoramas 360°. Para imagens orientadas, a réplica offline funciona atualmente apenas com serviços hospedados no ArcGIS Online; fluxos offline hospedados no ArcGIS Enterprise ainda não são suportados.
+- Por que importa: Abre caminho para inspeção móvel de ativos, estradas e imagens RGB georreferenciadas com vínculo ao mapa. Projetos citados são oportunidades de avaliação, não implantações anunciadas.
+- Tags: #esri #arcgis #maps-sdk #dotnet #imagens-orientadas #inspecao-de-ativos #analise-espacial #release
+- Relações: [[GeoNext — LiDAR e rodovias]], [[Bracell — POC RGB + LiDAR]], [[TAG / TBG / NTS]]
+- Confiança: alta
+
+### 2026-12-03 07:36 BRT — Claude Code 2.1.335 conecta MCP remoto e carrega extensões em sessões na nuvem
+
+- Fonte: [Anthropic — Claude Code v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
+- Publicado: 2026-12-03 00:17 (horário exibido no GitHub sem fuso; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A versão 2.1.335 acrescenta `claude mcp add --web` para registrar, pelo terminal, um servidor MCP remoto como conector do claude.ai em planos pagos. Sessões na nuvem passam a carregar plugins e modificações presentes em `.claude/skills` do repositório. O release também adiciona `/claude-api harness-audit` para localizar padrões de *harness* feitos para modelos antigos e propor ajustes em diff, além de um evento de hook `Interrupt` para registrar interrupções de turnos.
+- Por que importa: Facilita levar integrações MCP e instruções versionadas aos ambientes de agentes em nuvem; a auditoria ajuda a revisar automações antigas antes de migrá-las.
+- Tags: #anthropic #claude-code #mcp #agentes-ia #skills #cloud-sessions #harness #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-03 07:36 BRT — AWS Ops Agent libera revisão de risco de código antes do deploy
+
+- Fonte: [AWS — Code Change Risk Analysis em disponibilidade geral](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/)
+- Publicado: 2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A AWS colocou em disponibilidade geral a análise de risco de mudanças de código do Ops Agent. O recurso usa dependências e topologia de aplicações conectadas para revisar alterações antes do deploy, incluindo possíveis falhas em métricas e alarmes, políticas IAM e fluxos de dados no ambiente-alvo. A análise pode ser solicitada em chat, por agentes, webhooks ou automaticamente em pull requests; a profundidade da revisão é configurável por branch no arquivo `.aws-code-review.yaml`, com análise estática ou testes de verificação.
+
+  O antigo *release testing* deixa de estar disponível em 2 de dezembro. O novo recurso não tem cobrança adicional até 2 de fevereiro de 2027; depois, análise estática e verificação serão cobradas separadamente, segundo a AWS.
+- Por que importa: Dá aos agentes de desenvolvimento uma checagem de risco ligada ao ambiente real de produção, além da revisão estática convencional. A migração do recurso antigo e o custo futuro exigem atenção.
+- Tags: #aws #ops-agent #code-review #agentes-ia #deploy #seguranca #mcp #ciclo-de-vida #ga
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-03 07:36 BRT — Google publica skills para criar e proteger ferramentas MCP no API Gateway
+
+- Fonte: [Google Cloud — notas de lançamento do API Gateway em 2 de dezembro](https://docs.cloud.google.com/release-notes#december_02_2026)
+- Publicado: 2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Google Cloud disponibilizou quatro skills públicas para agentes de desenvolvimento do API Gateway: autoria de OpenAPI, segurança e limites de requisição, publicação de APIs REST como ferramentas MCP e diagnóstico de falhas. A [documentação técnica](https://docs.cloud.google.com/api-gateway/docs/agent-skills-overview) descreve scripts e referências para validar especificações, configurar chaves de API ou JWT, cotas e controle de acesso. O suporte do API Gateway como servidor MCP permanece em *preview*.
+- Por que importa: Material executável e documentado pode padronizar a exposição de serviços GIS como ferramentas de agentes, com autenticação e limites explícitos. Requer revisão antes de uso com dados sensíveis.
+- Tags: #google-cloud #api-gateway #mcp #skills #openapi #seguranca #agentes-ia #release
+- Relações: [[NAVIS / GeoFramework]], [[IMAC — Plataforma GIS]]
+- Confiança: alta
+
+### 2026-12-03 07:36 BRT — Aurora PostgreSQL testa branches isoladas para mudanças feitas por agentes
+
+- Fonte: [AWS — database branching do Aurora PostgreSQL em prévia](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/)
+- Publicado: 2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A AWS anunciou, em *preview*, branches isoladas do Aurora PostgreSQL para desenvolvedores, agentes e pull requests testarem migrações sobre uma cópia lógica de dados de produção, sem alterar o banco original. Cada branch usa armazenamento *copy-on-write*, computação serverless que pode reduzir a zero e exclusão por prazo de vida. As branches herdam criptografia, controles IAM, usuários, papéis e políticas de mascaramento dinâmico do cluster de origem. Podem ser criadas por console, CLI, SDK ou servidor MCP da AWS.
+
+  A prévia exige PostgreSQL 17 ou superior e está disponível inicialmente em Ohio, Frankfurt e Mumbai. Não há taxa extra pelo branching, mas computação e dados alterados são cobrados pelas tarifas Aurora Serverless existentes.
+- Por que importa: Pode permitir testes paralelos de schema e dados para agentes que mantêm aplicações GIS, preservando isolamento da produção. Antes de adotar, validar privacidade dos dados, custo e disponibilidade regional.
+- Tags: #aws #aurora #postgresql #database-branching #mcp #agentes-ia #desenvolvimento-assistido #preview
+- Relações: [[NAVIS / GeoFramework]], [[IMAC — Plataforma GIS]]
+- Confiança: alta
+
+### 2026-12-03 07:36 BRT — OpenAI amplia Dots para Plus e adiciona visualização da atividade do agente
+
+- Fonte: [OpenAI — notas do ChatGPT de 2 de dezembro](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+- Publicado: 2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A OpenAI passou a disponibilizar Dots a usuários Plus adultos em regiões suportadas e a usuários Pro adultos no Espaço Econômico Europeu, Reino Unido e Suíça. Dots são agentes proativos que podem continuar responsabilidades entre conversas. A atualização também inicia a distribuição da visualização de atividades, que mostra tarefas em andamento, concluídas e monitoradas; quando o agente usa seu computador em nuvem, o usuário pode acompanhar a execução na conversa. A disponibilidade depende de plano e região.
+- Por que importa: Expande acesso a agentes persistentes e aumenta visibilidade de suas ações, útil para avaliar automações recorrentes. Não implica adoção ou disponibilidade nos projetos cadastrados.
+- Tags: #openai #dots #agentes-ia #automacao-recorrente #observabilidade #release
+- Relações: [[NAVIS / GeoFramework]]
+- Confiança: alta
+
+### 2026-12-03 07:36 BRT — MapBiomas lança alertas semanais de garimpo no Monitor da Mineração
+
+- Fonte: [MapBiomas Brasil — Coleção 11 e nova aba de alertas do Monitor da Mineração](https://brasil.mapbiomas.org/garimpo-ocupa-quase-o-dobro-da-area-de-mineracao-industrial-no-pais/)
+- Publicado: 2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O MapBiomas lançou a Coleção 11 de cobertura e uso da terra e uma nova versão do Monitor da Mineração. A plataforma ganhou, em versão beta, uma aba de alertas de garimpo terrestre e de balsas em rios. A cobertura inicial inclui sete terras indígenas, quatro unidades de conservação e entorno de 10 km dessas áreas. Cada alerta é cruzado com processos minerários da ANM e bases territoriais; um relatório PDF apresenta imagens Sentinel-2 de antes e depois da abertura da área.
+
+  Segundo o MapBiomas, a detecção combina modelo de IA com revisão de especialistas; os alertas validados são publicados semanalmente. No piloto de 1º de agosto a 4 de novembro de 2026, a equipe identificou 4.931 alertas, somando 8.536 hectares. A fonte informa que a detecção de vegetação em áreas já mapeadas como mineração não comprova recuperação ambiental.
+- Por que importa: Nova fonte operacional de alertas geoespaciais para triagem de garimpo e cruzamento com direitos minerários, com validação humana e evidência visual. Pode apoiar desenho de fluxos de fiscalização; uso nos projetos relacionados é inferência técnica, não implantação anunciada.
+- Tags: #mapbiomas #mineracao #garimpo #geoia #sentinel-2 #alertas #sensoriamento-remoto #fiscalizacao #lancamento
+- Relações: [[GeoFiscal-Sinter]], [[Vale — GeoIA SAB.IA]], [[IMAC — Plataforma GIS]]
+- Confiança: alta
 
 ### 2026-12-02 07:32 BRT — AWS IAM cria identidade verificável para agentes e workloads
 

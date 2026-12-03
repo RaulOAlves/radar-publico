@@ -1,8 +1,187 @@
 {
-  "edition_date": "2026-12-02",
-  "edition_id": "radar-2026-12-02T07:32:00-03:00",
-  "generated_at": "2026-12-02T07:32:00-03:00",
+  "edition_date": "2026-12-03",
+  "edition_id": "radar-2026-12-03T07:36:00-03:00",
+  "generated_at": "2026-12-03T07:36:00-03:00",
   "items": [
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-cd4adb1931059b13",
+      "image": "https://developers.arcgis.com/net/_astro/thumbnail.wJqCwc03.png",
+      "published": "versão 300.2.0 lançada em 2026-12-02, conforme [página oficial de downloads](https://developers.arcgis.com/net/downloads/); horário/fuso não informados, portanto inclusão na janela exata de 24 horas não confirmada.",
+      "source": "Esri — notas da versão 300.2 do ArcGIS Maps SDK for .NET",
+      "source_meta": {
+        "domain": "developers.arcgis.com"
+      },
+      "summary": "A Esri lançou a versão 300.2.0 dos ArcGIS Maps SDKs para aplicativos nativos. No SDK .NET, a versão permite consultar imagens orientadas por local ou feição, gerar a área coberta pela câmera, percorrer sequências e converter posições entre pixels e coordenadas geográficas 3D. Um novo controle `OrientedImageryViewer` reúne navegação, inspeção e sincronização das imagens com o mapa. A API de análise também aceita entradas dinâmicas sem reconstruir todo o grafo de cálculo.\n\nAs notas indicam suporte a fotos oblíquas, imagens de inspeção, cenas de rua e panoramas 360°. Para imagens orientadas, a réplica offline funciona atualmente apenas com serviços hospedados no ArcGIS Online; fluxos offline hospedados no ArcGIS Enterprise ainda não são suportados.",
+      "tags": [
+        "esri",
+        "arcgis",
+        "maps-sdk",
+        "dotnet",
+        "imagens-orientadas",
+        "inspecao-de-ativos",
+        "analise-espacial",
+        "release"
+      ],
+      "title": "ArcGIS Maps SDKs 300.2 ampliam imagens orientadas e análise em apps nativos",
+      "url": "https://developers.arcgis.com/net/release-notes/release-notes-for-300-2/",
+      "why_it_matters": "Abre caminho para inspeção móvel de ativos, estradas e imagens RGB georreferenciadas com vínculo ao mapa. Projetos citados são oportunidades de avaliação, não implantações anunciadas."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-97276f5c115fb4da",
+      "image": "https://opengraph.githubassets.com/fa4e0d67fda24d45819616170b6d0b95e26fd73c18220c93383074407332cbae/anthropics/claude-code/releases/tag/v2.1.335",
+      "published": "2026-12-03 00:17 (horário exibido no GitHub sem fuso; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — Claude Code v2.1.335",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "A versão 2.1.335 acrescenta `claude mcp add --web` para registrar, pelo terminal, um servidor MCP remoto como conector do claude.ai em planos pagos. Sessões na nuvem passam a carregar plugins e modificações presentes em `.claude/skills` do repositório. O release também adiciona `/claude-api harness-audit` para localizar padrões de *harness* feitos para modelos antigos e propor ajustes em diff, além de um evento de hook `Interrupt` para registrar interrupções de turnos.",
+      "tags": [
+        "anthropic",
+        "claude-code",
+        "mcp",
+        "agentes-ia",
+        "skills",
+        "cloud-sessions",
+        "harness",
+        "release"
+      ],
+      "title": "Claude Code 2.1.335 conecta MCP remoto e carrega extensões em sessões na nuvem",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "why_it_matters": "Facilita levar integrações MCP e instruções versionadas aos ambientes de agentes em nuvem; a auditoria ajuda a revisar automações antigas antes de migrá-las."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-d4f2624e8a254391",
+      "published": "2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "AWS — Code Change Risk Analysis em disponibilidade geral",
+      "source_meta": {
+        "domain": "aws.amazon.com"
+      },
+      "summary": "A AWS colocou em disponibilidade geral a análise de risco de mudanças de código do Ops Agent. O recurso usa dependências e topologia de aplicações conectadas para revisar alterações antes do deploy, incluindo possíveis falhas em métricas e alarmes, políticas IAM e fluxos de dados no ambiente-alvo. A análise pode ser solicitada em chat, por agentes, webhooks ou automaticamente em pull requests; a profundidade da revisão é configurável por branch no arquivo `.aws-code-review.yaml`, com análise estática ou testes de verificação.\n\nO antigo *release testing* deixa de estar disponível em 2 de dezembro. O novo recurso não tem cobrança adicional até 2 de fevereiro de 2027; depois, análise estática e verificação serão cobradas separadamente, segundo a AWS.",
+      "tags": [
+        "aws",
+        "ops-agent",
+        "code-review",
+        "agentes-ia",
+        "deploy",
+        "seguranca",
+        "mcp",
+        "ciclo-de-vida",
+        "ga"
+      ],
+      "title": "AWS Ops Agent libera revisão de risco de código antes do deploy",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+      "why_it_matters": "Dá aos agentes de desenvolvimento uma checagem de risco ligada ao ambiente real de produção, além da revisão estática convencional. A migração do recurso antigo e o custo futuro exigem atenção."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-afd22b50c30869f5",
+      "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
+      "published": "2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Google Cloud — notas de lançamento do API Gateway em 2 de dezembro",
+      "source_meta": {
+        "domain": "docs.cloud.google.com"
+      },
+      "summary": "O Google Cloud disponibilizou quatro skills públicas para agentes de desenvolvimento do API Gateway: autoria de OpenAPI, segurança e limites de requisição, publicação de APIs REST como ferramentas MCP e diagnóstico de falhas. A [documentação técnica](https://docs.cloud.google.com/api-gateway/docs/agent-skills-overview) descreve scripts e referências para validar especificações, configurar chaves de API ou JWT, cotas e controle de acesso. O suporte do API Gateway como servidor MCP permanece em *preview*.",
+      "tags": [
+        "google-cloud",
+        "api-gateway",
+        "mcp",
+        "skills",
+        "openapi",
+        "seguranca",
+        "agentes-ia",
+        "release"
+      ],
+      "title": "Google publica skills para criar e proteger ferramentas MCP no API Gateway",
+      "url": "https://docs.cloud.google.com/release-notes#december_02_2026",
+      "why_it_matters": "Material executável e documentado pode padronizar a exposição de serviços GIS como ferramentas de agentes, com autenticação e limites explícitos. Requer revisão antes de uso com dados sensíveis."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-3f9b7eede4827f5a",
+      "published": "2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "AWS — database branching do Aurora PostgreSQL em prévia",
+      "source_meta": {
+        "domain": "aws.amazon.com"
+      },
+      "summary": "A AWS anunciou, em *preview*, branches isoladas do Aurora PostgreSQL para desenvolvedores, agentes e pull requests testarem migrações sobre uma cópia lógica de dados de produção, sem alterar o banco original. Cada branch usa armazenamento *copy-on-write*, computação serverless que pode reduzir a zero e exclusão por prazo de vida. As branches herdam criptografia, controles IAM, usuários, papéis e políticas de mascaramento dinâmico do cluster de origem. Podem ser criadas por console, CLI, SDK ou servidor MCP da AWS.\n\nA prévia exige PostgreSQL 17 ou superior e está disponível inicialmente em Ohio, Frankfurt e Mumbai. Não há taxa extra pelo branching, mas computação e dados alterados são cobrados pelas tarifas Aurora Serverless existentes.",
+      "tags": [
+        "aws",
+        "aurora",
+        "postgresql",
+        "database-branching",
+        "mcp",
+        "agentes-ia",
+        "desenvolvimento-assistido",
+        "preview"
+      ],
+      "title": "Aurora PostgreSQL testa branches isoladas para mudanças feitas por agentes",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "why_it_matters": "Pode permitir testes paralelos de schema e dados para agentes que mantêm aplicações GIS, preservando isolamento da produção. Antes de adotar, validar privacidade dos dados, custo e disponibilidade regional."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-8c4a3702eeb0e652",
+      "image": "https://help.openai.com/og-image.png",
+      "published": "2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "OpenAI — notas do ChatGPT de 2 de dezembro",
+      "source_meta": {
+        "domain": "help.openai.com"
+      },
+      "summary": "A OpenAI passou a disponibilizar Dots a usuários Plus adultos em regiões suportadas e a usuários Pro adultos no Espaço Econômico Europeu, Reino Unido e Suíça. Dots são agentes proativos que podem continuar responsabilidades entre conversas. A atualização também inicia a distribuição da visualização de atividades, que mostra tarefas em andamento, concluídas e monitoradas; quando o agente usa seu computador em nuvem, o usuário pode acompanhar a execução na conversa. A disponibilidade depende de plano e região.",
+      "tags": [
+        "openai",
+        "dots",
+        "agentes-ia",
+        "automacao-recorrente",
+        "observabilidade",
+        "release"
+      ],
+      "title": "OpenAI amplia Dots para Plus e adiciona visualização da atividade do agente",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "why_it_matters": "Expande acesso a agentes persistentes e aumenta visibilidade de suas ações, útil para avaliar automações recorrentes. Não implica adoção ou disponibilidade nos projetos cadastrados."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-03T07:36:00-03:00",
+      "edition_date": "2026-12-03",
+      "id": "radar-e1fd2d85930e869b",
+      "published": "2026-12-02 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "MapBiomas Brasil — Coleção 11 e nova aba de alertas do Monitor da Mineração",
+      "source_meta": {
+        "domain": "brasil.mapbiomas.org"
+      },
+      "summary": "O MapBiomas lançou a Coleção 11 de cobertura e uso da terra e uma nova versão do Monitor da Mineração. A plataforma ganhou, em versão beta, uma aba de alertas de garimpo terrestre e de balsas em rios. A cobertura inicial inclui sete terras indígenas, quatro unidades de conservação e entorno de 10 km dessas áreas. Cada alerta é cruzado com processos minerários da ANM e bases territoriais; um relatório PDF apresenta imagens Sentinel-2 de antes e depois da abertura da área.\n\nSegundo o MapBiomas, a detecção combina modelo de IA com revisão de especialistas; os alertas validados são publicados semanalmente. No piloto de 1º de agosto a 4 de novembro de 2026, a equipe identificou 4.931 alertas, somando 8.536 hectares. A fonte informa que a detecção de vegetação em áreas já mapeadas como mineração não comprova recuperação ambiental.",
+      "tags": [
+        "mapbiomas",
+        "mineracao",
+        "garimpo",
+        "geoia",
+        "sentinel-2",
+        "alertas",
+        "sensoriamento-remoto",
+        "fiscalizacao",
+        "lancamento"
+      ],
+      "title": "MapBiomas lança alertas semanais de garimpo no Monitor da Mineração",
+      "url": "https://brasil.mapbiomas.org/garimpo-ocupa-quase-o-dobro-da-area-de-mineracao-industrial-no-pais/",
+      "why_it_matters": "Nova fonte operacional de alertas geoespaciais para triagem de garimpo e cruzamento com direitos minerários, com validação humana e evidência visual. Pode apoiar desenho de fluxos de fiscalização; uso nos projetos relacionados é inferência técnica, não implantação anunciada."
+    },
     {
       "confidence": "alta",
       "edition_at": "2026-12-02T07:32:00-03:00",
@@ -1083,176 +1262,6 @@
       "title": "Microsoft Foundry libera observação de agentes externos sem migração",
       "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/external-agents-in-microsoft-foundry-are-now-generally-available/4572630",
       "why_it_matters": "Dá caminho para governar e avaliar agentes já implantados sem reconstruí-los no Foundry. Em projetos com dados corporativos, configurar privacidade dos traces antes de habilitar captura de conteúdo."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-19T07:31:00-03:00",
-      "edition_date": "2026-11-19",
-      "id": "radar-1de95ca0b37599bb",
-      "published": "2026-11-18 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada)",
-      "source": "AWS — Apache Spark Optimization Agent para Glue ETL",
-      "source_meta": {
-        "domain": "aws.amazon.com"
-      },
-      "summary": "O AWS Glue ETL passou a oferecer um agente que analisa execuções Spark concluídas e recomenda mudanças de configuração para custo ou desempenho, apoiadas em logs, configuração e telemetria do job. O acesso ocorre no console Glue ou por ferramentas externas via servidor MCP do SageMaker Unified Studio. A AWS informa disponibilidade sem custo adicional para jobs Glue 4.0 ou posterior nas regiões Glue, exceto GovCloud dos EUA e China; permanecem os custos normais do serviço.",
-      "tags": [
-        "aws",
-        "glue",
-        "spark",
-        "etl",
-        "mcp",
-        "agentes-ia",
-        "otimizacao",
-        "release"
-      ],
-      "title": "AWS Glue libera agente de otimização Spark acessível por MCP",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/apache-spark-aws-glue-etl/",
-      "why_it_matters": "Pode acelerar diagnóstico de ETL geoespacial pesado quando esse processamento usa Glue. Recomendações precisam ser testadas com cargas próprias; o anúncio não prova redução de custo em projetos específicos."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-19T07:31:00-03:00",
-      "edition_date": "2026-11-19",
-      "id": "radar-95c0262b30d9ce45",
-      "image": "https://dataspace.copernicus.eu/sites/default/files/styles/opengraph/public/media/images/2023-03/og_share.png?itok=zjtW85Fb",
-      "published": "2026-11-18 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada)",
-      "source": "Copernicus Data Space Ecosystem — nova interface do catálogo CSV",
-      "source_meta": {
-        "domain": "dataspace.copernicus.eu"
-      },
-      "summary": "O Copernicus anunciou que a interface antiga do catálogo CSV será substituída em 20 de janeiro de 2027. Até lá, as interfaces antiga e nova funcionarão em paralelo. O acesso direto ao bucket `s3.waw3-1.cloudferro.com/swift/v1/CatalogueCSV/` será encerrado, e o operador orienta migrar automações desse acesso para a API documentada. O endereço `api.csv.dataspace.copernicus.eu` não será alterado pela troca de interface.",
-      "tags": [
-        "copernicus",
-        "catalogo-csv",
-        "api",
-        "sentinel",
-        "automacao",
-        "migracao",
-        "ciclo-de-vida"
-      ],
-      "title": "Copernicus anuncia migração do catálogo CSV e fim do acesso direto ao bucket",
-      "url": "https://dataspace.copernicus.eu/news/2026-11-17-new-copernicus-catalogue-csv-interface",
-      "why_it_matters": "Pipelines de inventário de imagens Sentinel que leem o bucket diretamente precisam testar a migração. Relação com projetos depende de usarem esse acesso; a API CSV atual não tem mudança de endereço anunciada."
-    },
-    {
-      "confidence": "média",
-      "edition_at": "2026-11-19T07:31:00-03:00",
-      "edition_date": "2026-11-19",
-      "id": "radar-9f961c8d9a57b558",
-      "published": "2026-11-18 05:00 ET (10:00 UTC). Capturado na rotina setorial das 06:47 BRT; 28 minutos anterior ao início da janela exata desta consolidação.",
-      "source": "ICMM — lançamento da Global Mining and Metals Biodiversity Dataset",
-      "source_meta": {
-        "domain": "www.prnewswire.com"
-      },
-      "summary": "O ICMM publicou um conjunto de dados que cruza cerca de 12 mil instalações de mineração e metalurgia com indicadores de condição de ecossistemas, áreas-chave para biodiversidade e áreas protegidas ou conservadas. Segundo a entidade, 22% das instalações ficam em paisagens de condição ecológica alta ou muito alta; 5% intersectam áreas-chave para biodiversidade e 4% áreas protegidas ou conservadas. São resultados divulgados pelo ICMM, não validados independentemente neste radar.",
-      "tags": [
-        "mineracao",
-        "biodiversidade",
-        "dados-geoespaciais",
-        "ecossistemas",
-        "areas-protegidas",
-        "fechamento-de-minas"
-      ],
-      "title": "ICMM publica base global de mineração e biodiversidade",
-      "url": "https://www.prnewswire.com/news-releases/new-global-dataset-maps-where-mining-and-metals-intersect-with-biodiversity-302940342.html",
-      "why_it_matters": "A base serve para triagem geoespacial e planejamento de recuperação ou fechamento de minas. Instalações são representadas por pontos, não limites operacionais; a análise não mede impacto de cada ativo nem substitui dados locais."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-18T07:36:00-03:00",
-      "edition_date": "2026-11-18",
-      "id": "radar-10f900db09319f67",
-      "image": "https://opengraph.githubassets.com/296244b0dacaed810d75ec310bf223facef47789757e108d7248c89aa17f8830/modelcontextprotocol/servers/releases/tag/v2.5.0",
-      "published": "2026-11-18 09:13 UTC, conforme release oficial do GitHub (dentro da janela pesquisada)",
-      "source": "Model Context Protocol — release dos servidores v2.5.0",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "A versão 2.5.0 do repositório oficial de servidores MCP corrige oito vulnerabilidades em três servidores. As versões indicadas são `mcp-server-git 2026.11.18`, `@modelcontextprotocol/server-filesystem 2.4.0` e `@modelcontextprotocol/server-everything 2.3.1`. As correções do servidor Git tratam caminhos em que configurações de repositórios podiam disparar comandos durante operações ou até leituras; a versão também reforça limites do servidor de arquivos.",
-      "tags": [
-        "mcp",
-        "agentes-ia",
-        "seguranca",
-        "git",
-        "filesystem",
-        "release"
-      ],
-      "title": "Servidores MCP de referência corrigem oito vulnerabilidades",
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0",
-      "why_it_matters": "Projetos que expõem repositórios ou arquivos a agentes via esses servidores devem inventariar instalações e atualizar os componentes afetados. O risco depende dos servidores e versões efetivamente usados."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-18T07:36:00-03:00",
-      "edition_date": "2026-11-18",
-      "id": "radar-cdd80ca8d2b5dc4b",
-      "published": "aviso inicial de 2026-10-28, atualizado em 2026-11-17 (horário/fuso não informados; inclusão da atualização na janela exata de 24 horas não confirmada)",
-      "source": "Esri — aviso Brotli/Node.js atualizado em 17 de novembro",
-      "source_meta": {
-        "domain": "www.esri.com"
-      },
-      "summary": "A Esri atualizou o estado da vulnerabilidade Brotli/Node.js no ArcGIS Enterprise, classificada como crítica (CVSS 9,4), e informa patch cumulativo Security 2026 Update 4 para as versões 11.5, 12.0, 12.1 e 12.2. Há patch para ArcGIS Mission Server nas versões afetadas; para ArcGIS Pro 3.5 ou posterior, o patch ainda está pendente. A Esri também orienta atualizar versões de Node.js gerenciadas pelo cliente quando aplicável.",
-      "tags": [
-        "esri",
-        "arcgis-enterprise",
-        "arcgis-pro",
-        "seguranca",
-        "vulnerabilidade",
-        "patch",
-        "nodejs"
-      ],
-      "title": "Esri disponibiliza patch crítico para ArcGIS Enterprise 11.5–12.2",
-      "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/brotli-vulnerabilities-broccoli2shell",
-      "why_it_matters": "É uma ação de segurança diretamente relevante a ambientes ArcGIS corporativos. Verificar versão, componentes instalados e pré-requisitos do patch antes de aplicá-lo; não presumir que toda implantação usa a superfície afetada."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-18T07:36:00-03:00",
-      "edition_date": "2026-11-18",
-      "id": "radar-ad076a99b8923baf",
-      "image": "https://opengraph.githubassets.com/f558a5f554fe1b077a534f82044fd2a5d202f2eeb0f5121d88192f6a94c5eda5/openai/codex/releases/tag/rust-v0.170.0",
-      "published": "2026-11-18 03:40 UTC, conforme release oficial do GitHub (dentro da janela pesquisada)",
-      "source": "OpenAI — release Codex 0.170.0",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "O Codex 0.170.0 adiciona suporte experimental a servidores MCP com o mesmo nome em ambientes diferentes. Corrige condições de corrida nas credenciais OAuth do MCP durante cancelamento, login e logout. Também corrige atualizações de permissões e threads filhas que podiam perder restrições existentes de sandbox, além de melhorar reconexão de conversas na nuvem.",
-      "tags": [
-        "openai",
-        "codex",
-        "mcp",
-        "oauth",
-        "sandbox",
-        "agentes-ia",
-        "release"
-      ],
-      "title": "Codex 0.170.0 corrige autenticação MCP e preservação de sandbox",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0",
-      "why_it_matters": "Equipes que operam agentes com MCP e permissões restritas devem testar a atualização, especialmente fluxos de autenticação e isolamento. O suporte a nomes homônimos ainda é experimental."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-18T07:36:00-03:00",
-      "edition_date": "2026-11-18",
-      "id": "radar-8f7a055a1b360233",
-      "image": "https://opengraph.githubassets.com/e467c19d450f45943c4d319e53b510cb01287ebdee8b1040cccc0ee10f915458/anthropics/claude-code/releases/tag/v2.1.327",
-      "published": "2026-11-17 23:17 UTC, conforme release oficial do GitHub (dentro da janela pesquisada)",
-      "source": "Anthropic — release Claude Code v2.1.327",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "A versão acrescenta `claude mcp add-json <name> -` para ler a configuração JSON pela entrada padrão, evitando expor tokens na linha de comando. Corrige comandos de adicionar/remover servidores MCP no escopo do projeto que apagavam outras chaves de `.mcp.json`. Corrige ainda um caso em que parar Remote Control em modo worktree apagava arquivos ignorados de uma sessão ativa, como `.env`.",
-      "tags": [
-        "anthropic",
-        "claude-code",
-        "mcp",
-        "worktree",
-        "seguranca",
-        "release"
-      ],
-      "title": "Claude Code 2.1.327 protege arquivos ignorados e configuração MCP",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327",
-      "why_it_matters": "A atualização reduz risco de perda de configuração e arquivos locais em automações de desenvolvimento. Convém validar plugins e worktrees antes de uso amplo."
     }
   ],
   "methodology": {
@@ -1260,9 +1269,9 @@
     "version": "1"
   },
   "metrics": {
-    "high_confidence": 49,
+    "high_confidence": 50,
     "signals": 50,
-    "sources": 17
+    "sources": 18
   },
   "schema_version": "1.0",
   "scope": "ultimas_50_publicacoes",
