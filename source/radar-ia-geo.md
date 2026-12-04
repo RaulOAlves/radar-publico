@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-03 07:36 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-04 07:30 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,48 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-04 07:30 BRT — Codex 0.174.0 une tarefas locais e na nuvem e reforça controles de execução
+
+- Fonte: [OpenAI — release Codex CLI 0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0)
+- Publicado: 2026-12-04 02:05 (hora exibida no GitHub sem fuso; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Codex CLI 0.174.0 passa a iniciar conversas na nuvem com `codex --cloud`, retomá-las com `codex resume --cloud` e selecionar o ambiente com `--env`. O Agent Command Center reúne tarefas locais e conectadas à nuvem. A versão também corrige a persistência das restrições de leitura após retomadas, a aplicação da política de aprovação em `codex exec` e o tratamento de caminhos equivalentes por symlink ou junction nos sandboxes Linux e Windows. Instalações remotas de plugins agora verificam digest e assinatura de arquivos assinados antes da extração.
+- Por que importa: Facilita operar agentes entre máquina e nuvem, com correções relevantes para isolamento e aprovações. Para projetos GIS, o uso é oportunidade técnica, não implantação anunciada.
+- Tags: #openai #codex #agentes-ia #cloud-tasks #sandbox #seguranca #plugins #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-04 07:30 BRT — Claude Code 2.1.336 amplia governança empresarial e corrige falhas em MCP e agendamentos
+
+- Fonte: [Anthropic — release Claude Code v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)
+- Publicado: 2026-12-03 20:16 (hora exibida no GitHub sem fuso; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Claude Code 2.1.336 incorpora hooks e linha de status das configurações gerenciadas no Enterprise Admin Console e aceita URLs-base para conexões via Amazon Bedrock, Google Cloud Agent Platform e Microsoft Foundry. O Remote Control passa a responder solicitações de permissão de agentes executados no mesmo processo. A versão corrige atraso de até 25 segundos para disponibilizar ferramentas de servidores HTTP MCP sem confirmação do fluxo de notificações, além de repetição de trabalho em sessões em segundo plano após reinício e um deslocamento de uma hora em tarefas `/schedule` durante mudanças de horário de verão.
+- Por que importa: Melhora controle centralizado e confiabilidade de integrações MCP e rotinas agendadas; vale testar os fluxos de agente antes de ampliar automações de projetos.
+- Tags: #anthropic #claude-code #mcp #agentes-ia #enterprise #agendamento #seguranca #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-04 07:30 BRT — Esri detalha cálculo geodésico por célula raster no ArcGIS Pro 3.8
+
+- Fonte: [Esri — Calculate Raster Cell Properties no ArcGIS Pro](https://www.esri.com/arcgis-blog/products/arcgis-pro/announcements/beyond-cell-values-exploring-raster-cell-properties)
+- Publicado: 2026-12-03 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada). A ferramenta pertence ao ArcGIS Pro 3.8, lançado anteriormente; este é um detalhamento técnico, não novo lançamento da versão.
+- Resumo: A Esri descreveu a ferramenta `Calculate Raster Cell Properties`, que gera rasters com área, perímetro, largura, altura e tamanho médio geodésicos de cada célula, além de coordenadas centrais e índices de linha e coluna. Essas medidas consideram a superfície elipsoidal da Terra, evitando tratar células em latitudes diferentes como se tivessem a mesma área. Em exemplo com batimetria global GEBCO 2026, a Esri calculou que a suposição de área planar constante superestimou áreas mapeadas em 16% a 18% ante o cálculo geodésico.
+- Por que importa: A capacidade pode melhorar estimativas raster ponderadas por área, como biomassa, carbono, habitat e hidrologia. A relação com projetos florestais é inferência técnica, não uso anunciado.
+- Tags: #esri #arcgis-pro #raster #analise-geodesica #biomassa #carbono #sensoriamento-remoto #capacidade
+- Relações: [[Eucatex — Monitoramento de vigor florestal]], [[Bracell — GeoIA Estradas]]
+- Confiança: alta
+
+### 2026-12-04 07:30 BRT — Samsara integra caminhões autônomos à gestão de frotas mistas
+
+- Fonte: [Samsara — expansão da camada de orquestração para ativos autônomos](https://www.samsara.com/company/news/press-releases/samsara-expands-orchestration-layer-to-autonomous-assets)
+- Publicado: 2026-12-03 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Samsara anunciou recursos para incluir caminhões autônomos na mesma plataforma usada para veículos conduzidos por pessoas. Para frotas suportadas, *Safety Scores* permite ajustar critérios de detecção por tipo de veículo e comparar resultados em um painel único. *ELD Mode Management* identifica trechos percorridos em modo autônomo, submetendo-os à equipe de segurança para revisão e registro em lote sem atribuir essas milhas às horas de serviço de um motorista.
+
+  A empresa informa que Atlas Energy Solutions e outra transportadora norte-americana já conectam veículos autônomos e convencionais à plataforma. O recurso ELD foi desenvolvido com a Kodiak AI e a Atlas, que opera caminhões equipados com a tecnologia Kodiak na bacia do Permiano. A fonte não apresenta métricas independentes de segurança ou produtividade; a extensão a escavadeiras, drones e outros ativos é visão futura, não implantação descrita.
+- Por que importa: Caso operacional de gestão de frota mista em logística ligada ao setor de óleo e gás. Pode orientar avaliação de telemetria, segurança e conformidade em transporte florestal ou mineral; relação com projetos cadastrados é inferência, não adoção anunciada.
+- Tags: #samsara #logistica #oleo-e-gas #caminhoes-autonomos #gestao-de-frotas #telematica #seguranca-operacional #implantacao
+- Relações: [[Suzano — Rotas e logística]], [[GeoNext — LiDAR e rodovias]]
+- Confiança: alta
 
 ### 2026-12-03 07:36 BRT — ArcGIS Maps SDKs 300.2 ampliam imagens orientadas e análise em apps nativos
 
