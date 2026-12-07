@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-04 07:30 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-07 07:34 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,42 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-07 07:34 BRT — Registry MCP exige opção de instalação e sinaliza pacotes PyPI indisponíveis
+
+- Fonte: [Model Context Protocol — Registry v1.8.23](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.23) e [v1.8.22](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.22)
+- Publicado: versões exibidas no GitHub em 2026-12-06 14:31 e 11:41, respectivamente (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: As versões 1.8.22 e 1.8.23 do Registry MCP reforçam validação de servidores publicados. A 1.8.22 rejeita `.` e `..` como identificador de pacote ou versão e unifica validação de submissões. A 1.8.23 passa a exigir, em cada versão publicada ou edição completa, ao menos um pacote, endpoint remoto ou site HTTPS com instruções de instalação; apenas link para repositório não basta. O endpoint de validação informa ausência dessa opção.
+
+  A varredura diária também passa a identificar versões PyPI fixadas sem arquivos de distribuição disponíveis. Casos confirmados vão para relatório de revisão ou correção; não há exclusão automática descrita. Listagens antigas continuam legíveis.
+- Por que importa: Quem publica servidores MCP para agentes precisa revisar metadados de instalação e versões de pacotes. As checagens ajudam a evitar entradas que não podem ser instaladas, sem substituir auditoria de segurança dos servidores.
+- Tags: #mcp #registry #agentes-ia #publicacao-de-servidores #pypi #validacao #seguranca #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-07 07:34 BRT — TGS anuncia levantamento sísmico 3D multicliente offshore da Nigéria
+
+- Fonte: [TGS — levantamento Ifeatu MC3D](https://www.tgs.com/press-releases/tgs-announces-ifeatu-multi-client-3d-survey-offshore-nigeria)
+- Publicado: 2026-12-07 01:00 ET (06:00 UTC, conforme [registro da distribuição do comunicado](https://www.globenewswire.com/news-release/2026/12/07/3416023/0/en/tgs-announces-ifeatu-multi-client-3d-survey-offshore-nigeria.html)); dentro da janela móvel de 24 horas.
+- Resumo: A TGS anunciou o levantamento sísmico 3D multicliente Ifeatu, de aproximadamente 4.426 km² no noroeste offshore da Nigéria, em colaboração com a SeaSeis Geophysical e a Nigerian Upstream Petroleum Regulatory Commission. A embarcação Ramform Atlas iniciou a aquisição em novembro, usando 12 cabos sísmicos de sensores duplos com cerca de 10 km cada, além de configuração de três fontes. O programa agrega dados gravimétricos e magnéticos para apoiar a interpretação da subsuperfície e decisões de exploração.
+
+  A TGS prevê um produto preliminar de migração pré-empilhamento em tempo (PSTM) cerca de oito semanas após receber os dados finais de campo e o conjunto processado em profundidade (PSDM) cerca de dez meses depois. São prazos planejados, não produtos entregues ou resultados de exploração medidos.
+- Por que importa: Nova base geofísica regional para avaliação de áreas de óleo e gás e planejamento exploratório. Ainda não há relação direta anunciada com os projetos cadastrados.
+- Tags: #tgs #oleo-e-gas #sismica-3d #geofisica #nigeria #aquisicao-de-dados #exploracao #lancamento
+- Relações: nenhuma
+- Confiança: alta
+
+### 2026-12-07 07:34 BRT — Transnet isola sistema de terminais após incidente cibernético
+
+- Fonte: [Transnet Port Terminals — declaração de força maior após incidente cibernético (PDF)](https://www.transnet.net/getFile.ashx?id=36220)
+- Publicado: 2026-12-06 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Transnet Port Terminals (TPT), da África do Sul, declarou força maior após detectar software malicioso e isolar preventivamente um de seus sistemas operacionais de terminais, o NAVIS. Segundo a empresa, o incidente afetou operações de cinco terminais de contêineres; o Durban Gateway Terminal, operado de modo independente, não foi afetado porque usa sistemas próprios. A TPT informou que a ameaça foi contida, iniciou a recuperação com especialistas externos e prioriza contêineres refrigerados.
+
+  A companhia afirma que suas avaliações até o comunicado indicavam ausência de comprometimento de dados. Não forneceu prazo de restabelecimento nem quantificou volumes de carga ou atrasos; medidas de continuidade de negócios estavam em uso.
+- Por que importa: Mostra dependência operacional de um sistema de gestão de terminais e risco de interrupção logística após incidente cibernético. A relação com logística florestal é inferência para avaliação de resiliência, não impacto anunciado em projeto cadastrado.
+- Tags: #transnet #logistica #portos #ciberseguranca #continuidade-operacional #gestao-de-terminais #incidente
+- Relações: [[Suzano — Rotas e logística]]
+- Confiança: alta
 
 ### 2026-12-04 07:30 BRT — Codex 0.174.0 une tarefas locais e na nuvem e reforça controles de execução
 

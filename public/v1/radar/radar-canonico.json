@@ -2,6 +2,82 @@
   "items": [
     {
       "confidence": "alta",
+      "edition_at": "2026-12-07T07:34:00-03:00",
+      "edition_date": "2026-12-07",
+      "id": "radar-5948930ec93d1f95",
+      "image": "https://opengraph.githubassets.com/a37b3debee4a03f6c698cf8b075f96ac105607afe798e0ed95b02cc3f834057f/modelcontextprotocol/registry/releases/tag/v1.8.23",
+      "published": "versões exibidas no GitHub em 2026-12-06 14:31 e 11:41, respectivamente (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Model Context Protocol — Registry v1.8.23",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "As versões 1.8.22 e 1.8.23 do Registry MCP reforçam validação de servidores publicados. A 1.8.22 rejeita `.` e `..` como identificador de pacote ou versão e unifica validação de submissões. A 1.8.23 passa a exigir, em cada versão publicada ou edição completa, ao menos um pacote, endpoint remoto ou site HTTPS com instruções de instalação; apenas link para repositório não basta. O endpoint de validação informa ausência dessa opção.\n\nA varredura diária também passa a identificar versões PyPI fixadas sem arquivos de distribuição disponíveis. Casos confirmados vão para relatório de revisão ou correção; não há exclusão automática descrita. Listagens antigas continuam legíveis.",
+      "tags": [
+        "mcp",
+        "registry",
+        "agentes-ia",
+        "publicacao-de-servidores",
+        "pypi",
+        "validacao",
+        "seguranca",
+        "release"
+      ],
+      "title": "Registry MCP exige opção de instalação e sinaliza pacotes PyPI indisponíveis",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.23",
+      "why_it_matters": "Quem publica servidores MCP para agentes precisa revisar metadados de instalação e versões de pacotes. As checagens ajudam a evitar entradas que não podem ser instaladas, sem substituir auditoria de segurança dos servidores."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-07T07:34:00-03:00",
+      "edition_date": "2026-12-07",
+      "id": "radar-c7201b4d1ad0d917",
+      "image": "https://www.tgs.com/hubfs/IFEATU%20Nigeria.png",
+      "published": "2026-12-07 01:00 ET (06:00 UTC, conforme [registro da distribuição do comunicado](https://www.globenewswire.com/news-release/2026/12/07/3416023/0/en/tgs-announces-ifeatu-multi-client-3d-survey-offshore-nigeria.html)); dentro da janela móvel de 24 horas.",
+      "source": "TGS — levantamento Ifeatu MC3D",
+      "source_meta": {
+        "domain": "www.tgs.com"
+      },
+      "summary": "A TGS anunciou o levantamento sísmico 3D multicliente Ifeatu, de aproximadamente 4.426 km² no noroeste offshore da Nigéria, em colaboração com a SeaSeis Geophysical e a Nigerian Upstream Petroleum Regulatory Commission. A embarcação Ramform Atlas iniciou a aquisição em novembro, usando 12 cabos sísmicos de sensores duplos com cerca de 10 km cada, além de configuração de três fontes. O programa agrega dados gravimétricos e magnéticos para apoiar a interpretação da subsuperfície e decisões de exploração.\n\nA TGS prevê um produto preliminar de migração pré-empilhamento em tempo (PSTM) cerca de oito semanas após receber os dados finais de campo e o conjunto processado em profundidade (PSDM) cerca de dez meses depois. São prazos planejados, não produtos entregues ou resultados de exploração medidos.",
+      "tags": [
+        "tgs",
+        "oleo-e-gas",
+        "sismica-3d",
+        "geofisica",
+        "nigeria",
+        "aquisicao-de-dados",
+        "exploracao",
+        "lancamento"
+      ],
+      "title": "TGS anuncia levantamento sísmico 3D multicliente offshore da Nigéria",
+      "url": "https://www.tgs.com/press-releases/tgs-announces-ifeatu-multi-client-3d-survey-offshore-nigeria",
+      "why_it_matters": "Nova base geofísica regional para avaliação de áreas de óleo e gás e planejamento exploratório. Ainda não há relação direta anunciada com os projetos cadastrados."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-07T07:34:00-03:00",
+      "edition_date": "2026-12-07",
+      "id": "radar-a741e7626ca72152",
+      "published": "2026-12-06 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Transnet Port Terminals — declaração de força maior após incidente cibernético (PDF)",
+      "source_meta": {
+        "domain": "www.transnet.net"
+      },
+      "summary": "A Transnet Port Terminals (TPT), da África do Sul, declarou força maior após detectar software malicioso e isolar preventivamente um de seus sistemas operacionais de terminais, o NAVIS. Segundo a empresa, o incidente afetou operações de cinco terminais de contêineres; o Durban Gateway Terminal, operado de modo independente, não foi afetado porque usa sistemas próprios. A TPT informou que a ameaça foi contida, iniciou a recuperação com especialistas externos e prioriza contêineres refrigerados.\n\nA companhia afirma que suas avaliações até o comunicado indicavam ausência de comprometimento de dados. Não forneceu prazo de restabelecimento nem quantificou volumes de carga ou atrasos; medidas de continuidade de negócios estavam em uso.",
+      "tags": [
+        "transnet",
+        "logistica",
+        "portos",
+        "ciberseguranca",
+        "continuidade-operacional",
+        "gestao-de-terminais",
+        "incidente"
+      ],
+      "title": "Transnet isola sistema de terminais após incidente cibernético",
+      "url": "https://www.transnet.net/getFile.ashx?id=36220",
+      "why_it_matters": "Mostra dependência operacional de um sistema de gestão de terminais e risco de interrupção logística após incidente cibernético. A relação com logística florestal é inferência para avaliação de resiliência, não impacto anunciado em projeto cadastrado."
+    },
+    {
+      "confidence": "alta",
       "edition_at": "2026-12-04T07:30:00-03:00",
       "edition_date": "2026-12-04",
       "id": "radar-50a7e58e42437096",
