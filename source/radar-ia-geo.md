@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-07 07:34 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-08 07:33 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,102 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-08 07:33 BRT — Agents SDK Python libera herança opcional do ambiente do executor
+
+- Fonte: [OpenAI — Agents SDK Python v1.0.0-alpha.5](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5)
+- Publicado: 2026-12-07 19:05 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A versão prévia 1.0.0-alpha.5 do OpenAI Agents SDK Python acrescenta `Sandbox(inherit_env="all")` para que comandos e hooks executados pelo agente recebam variáveis de ambiente do processo executor, como `DOCKER_HOST`. O padrão continua `"core"`, que restringe essa herança; servidores MCP stdio têm configuração de ambiente separada.
+
+  A própria OpenAI alerta que o modo `"all"` só deve ser usado se comandos controlados pelo modelo puderem ler credenciais de ferramentas do executor. A opção precisa ser reaplicada ao restaurar uma sessão. Outras capacidades listadas como destaques do v1 alpha — saídas tipadas, subagentes, guardrails e retomada de aprovações — não são apresentadas como mudanças exclusivas deste alpha.
+- Por que importa: Afeta desenho de sandbox e gestão de segredos em automações com agentes. Uso em projetos GIS é oportunidade técnica, não implantação anunciada.
+- Tags: #openai #agents-sdk #agentes-ia #python #sandbox #variaveis-de-ambiente #credenciais #seguranca #pre-release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-08 07:33 BRT — SDK TypeScript da Anthropic muda fallback de segurança do modo automático
+
+- Fonte: [Anthropic — Claude Agent SDK TypeScript v0.3.339](https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.339)
+- Publicado: 2026-12-07 21:23 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O SDK TypeScript da Anthropic adicionou a opção `askWhenAutoModeCannotCheck`. Quando a verificação de segurança do modo automático não está disponível, a opção encaminha a ação para `canUseTool` em vez de recusá-la automaticamente. A documentação do release orienta habilitá-la apenas quando uma pessoa responderá à solicitação.
+
+  A versão também preserva texto parcialmente transmitido quando a conexão é interrompida sem retomada, marcando a mensagem como `aborted: true`. O release declara paridade com Claude Code 2.1.339, mas esta mudança de API afeta especificamente aplicações construídas sobre o SDK.
+- Por que importa: Integrações que ativarem o fallback precisam garantir aprovação humana real; sem isso, muda-se o comportamento de recusa sem controle equivalente. Relação com projetos é inferência técnica.
+- Tags: #anthropic #claude-agent-sdk #typescript #agentes-ia #modo-automatico #aprovacao-humana #seguranca #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-08 07:33 BRT — MCP Go SDK corrige regressão em argumentos numéricos de ferramentas
+
+- Fonte: [Model Context Protocol — Go SDK v1.9.1](https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.1)
+- Publicado: 2026-12-07 17:04 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O release de correção v1.9.1 do SDK Go do MCP resolve regressão da versão 1.9.0: números JSON que representam inteiros, mas são escritos em forma decimal ou científica (`3.0`, `1e2`), passavam na validação `type: integer` e falhavam na conversão para campos Go como `int`, `int64` e `uint64`.
+
+  A versão normaliza valores inteiros exatos após validar o esquema, restabelecendo compatibilidade com clientes que enviam essas formas sem perder a precisão de inteiros acima de `2^53`. É correção do SDK, não nova versão da especificação MCP.
+- Por que importa: Evita falhas de chamadas de ferramentas em servidores MCP Go com parâmetros numéricos gerados por agentes. Projetos relacionados são candidatos a teste, não usuários anunciados.
+- Tags: #mcp #go-sdk #agentes-ia #argumentos-json #validacao #compatibilidade #correcao #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-08 07:33 BRT — Claude Code 2.1.339 amplia Code Mode e corrige agendamentos e MCP
+
+- Fonte: [Anthropic — release Claude Code v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)
+- Publicado: 2026-12-07 21:23 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Anthropic adicionou Remote Control, `/background` e `/fork` ao Code Mode, além de saída ao vivo de comandos em sessões Remote Control. A versão alerta usuários de conexões diretas ou via gateway sobre o fim futuro da verificação de segurança embutida do modo automático, quando não houver substituta no servidor. Para extensões Mods, `$.model.complete` e `$.model.stream` passam a aceitar mensagens, ferramentas e opção `from` para continuar uma conversa a partir de prefixo em cache.
+
+  O release corrige exclusão indevida de worktrees com trabalho salvo ou em execução, execuções recorrentes perdidas ou duplicadas após retomada, divisão incorreta de argumentos com aspas em comandos de prompt MCP e imagens ausentes em resultados de ferramentas MCP que falharam. Avisos sobre mudança futura de segurança não significam que a verificação já foi removida.
+- Por que importa: Equipes que automatizam agentes devem testar agendamentos, servidores MCP e fluxos em worktrees antes de atualizar. Projetos relacionados são oportunidades de aplicação, não implantações anunciadas.
+- Tags: #anthropic #claude-code #agentes-ia #mcp #code-mode #agendamento #worktrees #seguranca #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-08 07:33 BRT — Copernicus amplia dados de umidade do solo para cobertura global
+
+- Fonte: [Copernicus Data Space — novas versões de umidade superficial e índice hídrico do solo](https://dataspace.copernicus.eu/news/2026-12-7-surface-roots-copernicus-expands-soil-moisture-monitoring-worldwide)
+- Publicado: 2026-12-07 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Copernicus Land Monitoring Service lançou Surface Soil Moisture (SSM) v2 e Soil Water Index (SWI) 1 km v3 com cobertura global, antes limitada à Europa. Ambos oferecem resolução aproximada de 1 km e série histórica reprocessada desde janeiro de 2015, com dados diários disponibilizados em até 24 horas após as aquisições. O SSM estima umidade nos centímetros superficiais a partir do radar Sentinel-1; o SWI combina essa informação com observações ASCAT para estimar condições em camadas progressivamente mais profundas.
+
+  A atualização inclui melhorias de processamento para regiões secas e efeitos da vegetação, além de estimativas de incerteza e indicadores de qualidade por pixel. Os produtos são gratuitos e abertos no portal Copernicus; resolução de 1 km limita inferências em talhões pequenos ou heterogêneos.
+- Por que importa: Nova série global para avaliar seca, irrigação e estresse hídrico em culturas. Projetos cadastrados são oportunidades de teste, não usuários anunciados.
+- Tags: #copernicus #sentinel-1 #ascat #umidade-do-solo #agricultura #irrigacao #seca #dados-abertos #lancamento
+- Relações: [[BP — Nutrição de plantas]], [[São Martinho — Planejamento agrícola]], [[CTC — Centro de Tecnologia Canavieira]]
+- Confiança: alta
+
+### 2026-12-08 07:33 BRT — EarthDaily implanta estimativas de culturas e safra em escala nacional na Ucrânia
+
+- Fonte: [EarthDaily Analytics — implantação da Production Intelligence na Ucrânia](https://www.globenewswire.com/news-release/2026/12/08/3416913/0/en/earthdaily-deploys-satellite-based-production-intelligence-at-national-scale-in-ukraine.html)
+- Publicado: 2026-12-08 01:00 ET (06:00 UTC), dentro da janela móvel de 24 horas.
+- Resumo: A EarthDaily anunciou que sua Production Intelligence passou a fornecer ao Ministério de Política Agrária e Alimentação da Ucrânia estimativas independentes de área cultivada, produtividade e produção. A cobertura declarada inclui trigo de inverno, cevada de inverno e primavera, colza, milho e girassol em 24 oblasts e na Crimeia. O sistema combina imagens de satélite, meteorologia, identificação de culturas por IA, modelagem de rendimento e revisão por analistas, inclusive em áreas onde levantamentos de campo são inviáveis.
+
+  Segundo a empresa, a classificação de culturas em 2026 concordou com 92% de 1.115 verificações de campo em 20 oblasts; mapas de 2023–2025 alcançaram o mesmo índice em 3.688 verificações. O projeto tem apoio do programa francês FASEP. Maior frequência de monitoramento com a constelação própria é expectativa para 2027, não capacidade já comprovada nessa implantação.
+- Por que importa: Caso operacional de integração entre observação da Terra, IA e validação de campo para planejamento de grãos e logística agrícola. Aplicação em projetos brasileiros é inferência técnica.
+- Tags: #earthdaily #ucrania #graos #agricultura #sensoriamento-remoto #ia #estimativa-de-safra #validacao-de-campo #implantacao
+- Relações: [[Bom Jesus — GeoIA]], [[São Martinho — Planejamento agrícola]]
+- Confiança: alta
+
+### 2026-12-08 07:33 BRT — Boardwalk aprova primeira fase do gasoduto Borealis com contratos de longo prazo
+
+- Fonte: [Boardwalk Pipelines — decisão de investimento no Borealis e chamada de capacidade](https://bwpipelines.com/press/boardwalk-reaches-final-investment-decision-and-announces-open-seasons-on-borealis-and-midland-storage-projects-to-expand-energy-access-across-midwest-and-southeast)
+- Publicado: 2026-12-07 13:36 ET (18:36 UTC, conforme [distribuição do comunicado pela empresa](https://www.prnewswire.com/news/boardwalk-pipeline-partners%2C-lp/)); dentro da janela móvel de 24 horas.
+- Resumo: A Boardwalk Pipelines tomou a decisão final de investimento para a fase inicial Market Leg do projeto Borealis, da Texas Gas Transmission. A empresa informa contratos de 20 anos com vários carregadores para mais de 400 milhões de pés cúbicos por dia de capacidade firme. A fase conectaria o hub de Lebanon, Ohio, a mercados do Meio-Oeste e Sudeste dos EUA por novos trechos paralelos a dutos existentes, melhorias de compressão e pontos de entrega.
+
+  A entrada em serviço é meta para 1º de dezembro de 2029 e depende de aprovações regulatórias. A capacidade potencial de 1,75 bilhão de pés cúbicos por dia corresponde a expansão sujeita à demanda. Em separado, a Boardwalk abriu chamada vinculante para a expansão de armazenamento Midland, que poderia adicionar até 300 mil MMBtu/d de retirada, com meta de operação em 2030; essa expansão não está aprovada como capacidade já disponível.
+- Por que importa: Investimento contratado em transporte de gás fornece caso de planejamento de corredor, capacidade e armazenamento. Relação com dutos cadastrados é analogia setorial, não participação no projeto.
+- Tags: #boardwalk #oleo-e-gas #gas-natural #gasodutos #armazenamento #capacidade #investimento #parceria
+- Relações: [[TAG / TBG / NTS]]
+- Confiança: alta
+
+### 2026-12-08 07:33 BRT — Lindian produz primeiro concentrado de monazita no projeto Kangankunde
+
+- Fonte: [Lindian Resources — primeira produção de concentrado de monazita](https://www.prnewswire.com/news-releases/lindian-becomes-a-rare-earths-producer-with-first-monazite-concentrate-delivered-on-schedule-at-kangankunde-302959683.html)
+- Publicado: 2026-12-07 17:52 ET (22:52 UTC), dentro da janela móvel de 24 horas.
+- Resumo: A Lindian Resources informou ter produzido o primeiro concentrado de monazita da planta de beneficiamento do projeto de terras raras Kangankunde, no Malawi, em 7 de dezembro. O minério passou pelo circuito completo de britagem, moagem, separação gravítica e separação magnética. Trata-se de marco de produção inicial, não de operação estabilizada na capacidade nominal.
+
+  A empresa diz que a produção da primeira fase está alocada entre parceiros de compra e sua unidade de processamento SARECO, no Cazaquistão. O primeiro embarque comercial é planejado para janeiro de 2027; receita e aumento da produção permanecem expectativas, sem resultado realizado no anúncio.
+- Por que importa: Início verificável de beneficiamento de terras raras fora da China, relevante para acompanhar cadeias minerais. Não há vínculo direto anunciado com projetos cadastrados.
+- Tags: #lindian #mineracao #terras-raras #monazita #beneficiamento #malawi #producao-inicial #implantacao
+- Relações: nenhuma
+- Confiança: alta
 
 ### 2026-12-07 07:34 BRT — Registry MCP exige opção de instalação e sinaliza pacotes PyPI indisponíveis
 

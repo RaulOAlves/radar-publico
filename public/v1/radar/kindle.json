@@ -1,8 +1,217 @@
 {
-  "edition_date": "2026-12-07",
-  "edition_id": "radar-2026-12-07T07:34:00-03:00",
-  "generated_at": "2026-12-07T07:34:00-03:00",
+  "edition_date": "2026-12-08",
+  "edition_id": "radar-2026-12-08T07:33:00-03:00",
+  "generated_at": "2026-12-08T07:33:00-03:00",
   "items": [
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-08T07:33:00-03:00",
+      "edition_date": "2026-12-08",
+      "id": "radar-bbbe8319271c7511",
+      "image": "https://opengraph.githubassets.com/b5139c509a75d56ec9d660197a1607b4b7798bcf042cf6c9902f2d07cfcb7d76/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+      "published": "2026-12-07 19:05 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "OpenAI — Agents SDK Python v1.0.0-alpha.5",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "A versão prévia 1.0.0-alpha.5 do OpenAI Agents SDK Python acrescenta `Sandbox(inherit_env=\"all\")` para que comandos e hooks executados pelo agente recebam variáveis de ambiente do processo executor, como `DOCKER_HOST`. O padrão continua `\"core\"`, que restringe essa herança; servidores MCP stdio têm configuração de ambiente separada.\n\nA própria OpenAI alerta que o modo `\"all\"` só deve ser usado se comandos controlados pelo modelo puderem ler credenciais de ferramentas do executor. A opção precisa ser reaplicada ao restaurar uma sessão. Outras capacidades listadas como destaques do v1 alpha — saídas tipadas, subagentes, guardrails e retomada de aprovações — não são apresentadas como mudanças exclusivas deste alpha.",
+      "tags": [
+        "openai",
+        "agents-sdk",
+        "agentes-ia",
+        "python",
+        "sandbox",
+        "variaveis-de-ambiente",
+        "credenciais",
+        "seguranca",
+        "pre-release"
+      ],
+      "title": "Agents SDK Python libera herança opcional do ambiente do executor",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+      "why_it_matters": "Afeta desenho de sandbox e gestão de segredos em automações com agentes. Uso em projetos GIS é oportunidade técnica, não implantação anunciada."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-08T07:33:00-03:00",
+      "edition_date": "2026-12-08",
+      "id": "radar-f435aa5c58c2393e",
+      "image": "https://opengraph.githubassets.com/4de2e078ed9672738d6e71ffc3f8e69af676a5fc09f241791ef414a2c20f1e51/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.339",
+      "published": "2026-12-07 21:23 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — Claude Agent SDK TypeScript v0.3.339",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "O SDK TypeScript da Anthropic adicionou a opção `askWhenAutoModeCannotCheck`. Quando a verificação de segurança do modo automático não está disponível, a opção encaminha a ação para `canUseTool` em vez de recusá-la automaticamente. A documentação do release orienta habilitá-la apenas quando uma pessoa responderá à solicitação.\n\nA versão também preserva texto parcialmente transmitido quando a conexão é interrompida sem retomada, marcando a mensagem como `aborted: true`. O release declara paridade com Claude Code 2.1.339, mas esta mudança de API afeta especificamente aplicações construídas sobre o SDK.",
+      "tags": [
+        "anthropic",
+        "claude-agent-sdk",
+        "typescript",
+        "agentes-ia",
+        "modo-automatico",
+        "aprovacao-humana",
+        "seguranca",
+        "release"
+      ],
+      "title": "SDK TypeScript da Anthropic muda fallback de segurança do modo automático",
+      "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.339",
+      "why_it_matters": "Integrações que ativarem o fallback precisam garantir aprovação humana real; sem isso, muda-se o comportamento de recusa sem controle equivalente. Relação com projetos é inferência técnica."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-08T07:33:00-03:00",
+      "edition_date": "2026-12-08",
+      "id": "radar-2c524fe65404c3c5",
+      "image": "https://opengraph.githubassets.com/03b34ebcdf736bc9f9511bf38d8467bdff373e96f72558258353ac2ed948636b/modelcontextprotocol/go-sdk/releases/tag/v1.9.1",
+      "published": "2026-12-07 17:04 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Model Context Protocol — Go SDK v1.9.1",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "O release de correção v1.9.1 do SDK Go do MCP resolve regressão da versão 1.9.0: números JSON que representam inteiros, mas são escritos em forma decimal ou científica (`3.0`, `1e2`), passavam na validação `type: integer` e falhavam na conversão para campos Go como `int`, `int64` e `uint64`.\n\nA versão normaliza valores inteiros exatos após validar o esquema, restabelecendo compatibilidade com clientes que enviam essas formas sem perder a precisão de inteiros acima de `2^53`. É correção do SDK, não nova versão da especificação MCP.",
+      "tags": [
+        "mcp",
+        "go-sdk",
+        "agentes-ia",
+        "argumentos-json",
+        "validacao",
+        "compatibilidade",
+        "correcao",
+        "release"
+      ],
+      "title": "MCP Go SDK corrige regressão em argumentos numéricos de ferramentas",
+      "url": "https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.1",
+      "why_it_matters": "Evita falhas de chamadas de ferramentas em servidores MCP Go com parâmetros numéricos gerados por agentes. Projetos relacionados são candidatos a teste, não usuários anunciados."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-08T07:33:00-03:00",
+      "edition_date": "2026-12-08",
+      "id": "radar-03ca4b746f60414a",
+      "image": "https://opengraph.githubassets.com/3d021634f4ce7775d050717559e65cb1fa8d3a563abc9e113a28a3d4dc4d0e2f/anthropics/claude-code/releases/tag/v2.1.339",
+      "published": "2026-12-07 21:23 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — release Claude Code v2.1.339",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "A Anthropic adicionou Remote Control, `/background` e `/fork` ao Code Mode, além de saída ao vivo de comandos em sessões Remote Control. A versão alerta usuários de conexões diretas ou via gateway sobre o fim futuro da verificação de segurança embutida do modo automático, quando não houver substituta no servidor. Para extensões Mods, `$.model.complete` e `$.model.stream` passam a aceitar mensagens, ferramentas e opção `from` para continuar uma conversa a partir de prefixo em cache.\n\nO release corrige exclusão indevida de worktrees com trabalho salvo ou em execução, execuções recorrentes perdidas ou duplicadas após retomada, divisão incorreta de argumentos com aspas em comandos de prompt MCP e imagens ausentes em resultados de ferramentas MCP que falharam. Avisos sobre mudança futura de segurança não significam que a verificação já foi removida.",
+      "tags": [
+        "anthropic",
+        "claude-code",
+        "agentes-ia",
+        "mcp",
+        "code-mode",
+        "agendamento",
+        "worktrees",
+        "seguranca",
+        "release"
+      ],
+      "title": "Claude Code 2.1.339 amplia Code Mode e corrige agendamentos e MCP",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "why_it_matters": "Equipes que automatizam agentes devem testar agendamentos, servidores MCP e fluxos em worktrees antes de atualizar. Projetos relacionados são oportunidades de aplicação, não implantações anunciadas."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-08T07:33:00-03:00",
+      "edition_date": "2026-12-08",
+      "id": "radar-90b22aae35fccec0",
+      "image": "https://dataspace.copernicus.eu/sites/default/files/styles/opengraph/public/media/images/2023-03/og_share.png?itok=zjtW85Fb",
+      "published": "2026-12-07 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Copernicus Data Space — novas versões de umidade superficial e índice hídrico do solo",
+      "source_meta": {
+        "domain": "dataspace.copernicus.eu"
+      },
+      "summary": "O Copernicus Land Monitoring Service lançou Surface Soil Moisture (SSM) v2 e Soil Water Index (SWI) 1 km v3 com cobertura global, antes limitada à Europa. Ambos oferecem resolução aproximada de 1 km e série histórica reprocessada desde janeiro de 2015, com dados diários disponibilizados em até 24 horas após as aquisições. O SSM estima umidade nos centímetros superficiais a partir do radar Sentinel-1; o SWI combina essa informação com observações ASCAT para estimar condições em camadas progressivamente mais profundas.\n\nA atualização inclui melhorias de processamento para regiões secas e efeitos da vegetação, além de estimativas de incerteza e indicadores de qualidade por pixel. Os produtos são gratuitos e abertos no portal Copernicus; resolução de 1 km limita inferências em talhões pequenos ou heterogêneos.",
+      "tags": [
+        "copernicus",
+        "sentinel-1",
+        "ascat",
+        "umidade-do-solo",
+        "agricultura",
+        "irrigacao",
+        "seca",
+        "dados-abertos",
+        "lancamento"
+      ],
+      "title": "Copernicus amplia dados de umidade do solo para cobertura global",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-7-surface-roots-copernicus-expands-soil-moisture-monitoring-worldwide",
+      "why_it_matters": "Nova série global para avaliar seca, irrigação e estresse hídrico em culturas. Projetos cadastrados são oportunidades de teste, não usuários anunciados."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-08T07:33:00-03:00",
+      "edition_date": "2026-12-08",
+      "id": "radar-7379637ce7471e73",
+      "published": "2026-12-08 01:00 ET (06:00 UTC), dentro da janela móvel de 24 horas.",
+      "source": "EarthDaily Analytics — implantação da Production Intelligence na Ucrânia",
+      "source_meta": {
+        "domain": "www.globenewswire.com"
+      },
+      "summary": "A EarthDaily anunciou que sua Production Intelligence passou a fornecer ao Ministério de Política Agrária e Alimentação da Ucrânia estimativas independentes de área cultivada, produtividade e produção. A cobertura declarada inclui trigo de inverno, cevada de inverno e primavera, colza, milho e girassol em 24 oblasts e na Crimeia. O sistema combina imagens de satélite, meteorologia, identificação de culturas por IA, modelagem de rendimento e revisão por analistas, inclusive em áreas onde levantamentos de campo são inviáveis.\n\nSegundo a empresa, a classificação de culturas em 2026 concordou com 92% de 1.115 verificações de campo em 20 oblasts; mapas de 2023–2025 alcançaram o mesmo índice em 3.688 verificações. O projeto tem apoio do programa francês FASEP. Maior frequência de monitoramento com a constelação própria é expectativa para 2027, não capacidade já comprovada nessa implantação.",
+      "tags": [
+        "earthdaily",
+        "ucrania",
+        "graos",
+        "agricultura",
+        "sensoriamento-remoto",
+        "ia",
+        "estimativa-de-safra",
+        "validacao-de-campo",
+        "implantacao"
+      ],
+      "title": "EarthDaily implanta estimativas de culturas e safra em escala nacional na Ucrânia",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3416913/0/en/earthdaily-deploys-satellite-based-production-intelligence-at-national-scale-in-ukraine.html",
+      "why_it_matters": "Caso operacional de integração entre observação da Terra, IA e validação de campo para planejamento de grãos e logística agrícola. Aplicação em projetos brasileiros é inferência técnica."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-08T07:33:00-03:00",
+      "edition_date": "2026-12-08",
+      "id": "radar-649de7ac34651927",
+      "published": "2026-12-07 13:36 ET (18:36 UTC, conforme [distribuição do comunicado pela empresa](https://www.prnewswire.com/news/boardwalk-pipeline-partners%2C-lp/)); dentro da janela móvel de 24 horas.",
+      "source": "Boardwalk Pipelines — decisão de investimento no Borealis e chamada de capacidade",
+      "source_meta": {
+        "domain": "bwpipelines.com"
+      },
+      "summary": "A Boardwalk Pipelines tomou a decisão final de investimento para a fase inicial Market Leg do projeto Borealis, da Texas Gas Transmission. A empresa informa contratos de 20 anos com vários carregadores para mais de 400 milhões de pés cúbicos por dia de capacidade firme. A fase conectaria o hub de Lebanon, Ohio, a mercados do Meio-Oeste e Sudeste dos EUA por novos trechos paralelos a dutos existentes, melhorias de compressão e pontos de entrega.\n\nA entrada em serviço é meta para 1º de dezembro de 2029 e depende de aprovações regulatórias. A capacidade potencial de 1,75 bilhão de pés cúbicos por dia corresponde a expansão sujeita à demanda. Em separado, a Boardwalk abriu chamada vinculante para a expansão de armazenamento Midland, que poderia adicionar até 300 mil MMBtu/d de retirada, com meta de operação em 2030; essa expansão não está aprovada como capacidade já disponível.",
+      "tags": [
+        "boardwalk",
+        "oleo-e-gas",
+        "gas-natural",
+        "gasodutos",
+        "armazenamento",
+        "capacidade",
+        "investimento",
+        "parceria"
+      ],
+      "title": "Boardwalk aprova primeira fase do gasoduto Borealis com contratos de longo prazo",
+      "url": "https://bwpipelines.com/press/boardwalk-reaches-final-investment-decision-and-announces-open-seasons-on-borealis-and-midland-storage-projects-to-expand-energy-access-across-midwest-and-southeast",
+      "why_it_matters": "Investimento contratado em transporte de gás fornece caso de planejamento de corredor, capacidade e armazenamento. Relação com dutos cadastrados é analogia setorial, não participação no projeto."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-08T07:33:00-03:00",
+      "edition_date": "2026-12-08",
+      "id": "radar-d36bac5fbfe41f9b",
+      "published": "2026-12-07 17:52 ET (22:52 UTC), dentro da janela móvel de 24 horas.",
+      "source": "Lindian Resources — primeira produção de concentrado de monazita",
+      "source_meta": {
+        "domain": "www.prnewswire.com"
+      },
+      "summary": "A Lindian Resources informou ter produzido o primeiro concentrado de monazita da planta de beneficiamento do projeto de terras raras Kangankunde, no Malawi, em 7 de dezembro. O minério passou pelo circuito completo de britagem, moagem, separação gravítica e separação magnética. Trata-se de marco de produção inicial, não de operação estabilizada na capacidade nominal.\n\nA empresa diz que a produção da primeira fase está alocada entre parceiros de compra e sua unidade de processamento SARECO, no Cazaquistão. O primeiro embarque comercial é planejado para janeiro de 2027; receita e aumento da produção permanecem expectativas, sem resultado realizado no anúncio.",
+      "tags": [
+        "lindian",
+        "mineracao",
+        "terras-raras",
+        "monazita",
+        "beneficiamento",
+        "malawi",
+        "producao-inicial",
+        "implantacao"
+      ],
+      "title": "Lindian produz primeiro concentrado de monazita no projeto Kangankunde",
+      "url": "https://www.prnewswire.com/news-releases/lindian-becomes-a-rare-earths-producer-with-first-monazite-concentrate-delivered-on-schedule-at-kangankunde-302959683.html",
+      "why_it_matters": "Início verificável de beneficiamento de terras raras fora da China, relevante para acompanhar cadeias minerais. Não há vínculo direto anunciado com projetos cadastrados."
+    },
     {
       "confidence": "alta",
       "edition_at": "2026-12-07T07:34:00-03:00",
@@ -1069,204 +1278,6 @@
       "title": "ArcGIS Pro 3.8 migra esquema de datasets em geodatabase SQL Server",
       "url": "https://www.esri.com/arcgis-blog/products/arcgis-pro/announcements/introducing-the-change-dataset-schema-tool-in-arcgis-pro-3-8",
       "why_it_matters": "Ajuda a transferir responsabilidade por bases GIS sem copiar e recriar datasets, preservando histórico relevante para auditoria. Antes de usar, é preciso mapear dependências e testar a migração."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-24T07:31:00-03:00",
-      "edition_date": "2026-11-24",
-      "id": "radar-47d9616689820810",
-      "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/23/main-image-2x1-1-1260x630.jpg",
-      "published": "2026-11-23 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "AWS — lançamento de API Portal, API Security e AI Security",
-      "source_meta": {
-        "domain": "aws.amazon.com"
-      },
-      "summary": "A AWS anunciou disponibilidade geral do API Portal no Amazon API Gateway e de dois grupos de regras gerenciadas no AWS WAF: API Security e AI Security. O portal inventaria APIs e endpoints de inferência, MCP e A2A a partir de configurações e tráfego em CloudFront, Application Load Balancer e API Gateway. As regras de WAF cobrem abusos de API, validam solicitações MCP/A2A conforme protocolo e podem verificar prompts e respostas por meio de Bedrock Guardrails; precisam ser associadas aos recursos protegidos via web ACL.",
-      "tags": [
-        "aws",
-        "api-gateway",
-        "waf",
-        "mcp",
-        "a2a",
-        "agentes-ia",
-        "seguranca",
-        "lancamento"
-      ],
-      "title": "AWS lança descoberta e proteção de APIs, MCP e endpoints de IA",
-      "url": "https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection/",
-      "why_it_matters": "Dá visibilidade a servidores MCP e APIs expostos fora dos inventários formais e oferece controles na borda. Não substitui autenticação, autorização nem testes de segurança da aplicação."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-24T07:31:00-03:00",
-      "edition_date": "2026-11-24",
-      "id": "radar-16887342972fd3be",
-      "image": "https://developers.google.com/static/maps/images/google-maps-platform-1200x675.png",
-      "published": "2026-11-23 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Google Maps Platform — release notes do Navigation Connect",
-      "source_meta": {
-        "domain": "developers.google.com"
-      },
-      "summary": "A API Navigation Connect, ainda em preview, passou a aceitar viagens iniciadas no Google Maps para iOS, além de Waze, enviando dados de viagem em tempo real ao backend. O motorista precisa da versão 26.45 ou posterior do Maps; o mesmo URL de lançamento usado no Android pode ser aberto como Universal Link. No iOS, os relatos de rota restante e desvio de rota ainda não estão disponíveis.",
-      "tags": [
-        "google-maps",
-        "navigation-connect",
-        "ios",
-        "api",
-        "logistica",
-        "frotas",
-        "preview"
-      ],
-      "title": "Google Navigation Connect passa a receber viagens do Maps no iOS",
-      "url": "https://developers.google.com/maps/documentation/navigation/connect/release-notes",
-      "why_it_matters": "Pode simplificar integração de localização e ETA de frota com aplicativos de navegação já usados pelos motoristas. É preciso avaliar lacunas de telemetria no iOS antes de depender dessa API para operação logística."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-24T07:31:00-03:00",
-      "edition_date": "2026-11-24",
-      "id": "radar-56bfe577cbd39a87",
-      "image": "https://support.planet.com/hc/theming_assets/01K1D0VPZKEBJ5T3EYVVKM30Z2",
-      "published": "2026-11-23 22:35 (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Planet — continuidade dos produtos Surface Reflectance",
-      "source_meta": {
-        "domain": "support.planet.com"
-      },
-      "summary": "A Planet anunciou que, em 30 de novembro, passará a usar dados VIIRS no lugar de MODIS como entrada da correção atmosférica dos produtos de reflectância de superfície de PlanetScope, SkySat e Pelican. Novos GeoTIFFs indicarão a origem dos parâmetros atmosféricos nos campos `aot_source`, `water_vapor_source` e `ozone_source`, com valores `viirs` ou `viirs_nrt`. A empresa não planeja reprocessar o histórico produzido com MODIS.\n\nA Planet espera manter a latência de entrega, mas alerta que, em alguns casos, a diferença de horário entre passagens VIIRS e imagens PlanetScope pode causar pequena alteração ou escurecimento artificial dos valores de reflectância.",
-      "tags": [
-        "planet",
-        "viirs",
-        "modis",
-        "reflectancia-de-superficie",
-        "correcao-atmosferica",
-        "planet-scope",
-        "qualidade-de-dados",
-        "sensoriamento-remoto"
-      ],
-      "title": "Planet trocará MODIS por VIIRS na reflectância de superfície",
-      "url": "https://support.planet.com/hc/en-us/articles/40893230900253-Ensuring-Long-Term-Data-Continuity-for-Planet-s-Surface-Reflectance-Products",
-      "why_it_matters": "Séries de vegetação, vigor e desmatamento que misturam cenas anteriores e posteriores à mudança devem registrar a origem da correção e validar limiares e tendências. O impacto em projetos específicos depende do uso desses produtos Planet."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-20T07:37:00-03:00",
-      "edition_date": "2026-11-20",
-      "id": "radar-1e02ab9c34ce90d4",
-      "image": "https://opengraph.githubassets.com/073a65751744d9bcb748b6930fec8f225ffd3daef997fc2da7cc378b7fe32f3d/openai/codex/releases/tag/rust-v0.171.0",
-      "published": "2026-11-20 00:44, conforme página do GitHub (fuso não exibido; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "OpenAI — release Codex 0.171.0",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "A versão torna padrão o workspace da interface de terminal, com prévias pesquisáveis de documentos, imagens e transcrições de subagentes ao lado da conversa. Adiciona `codex exec --remote` para iniciar ou retomar sessões não interativas em um app server existente, além de comandos de controle remoto e linha de status MCP configurável. Corrige preservação de perfis de permissão ao mudar diretórios e login MCP com alguns provedores corporativos.",
-      "tags": [
-        "openai",
-        "codex",
-        "agentes-ia",
-        "mcp",
-        "execucao-remota",
-        "release"
-      ],
-      "title": "Codex CLI 0.171.0 amplia workspace e execução remota",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
-      "why_it_matters": "Facilita acompanhar trabalho paralelo e operar sessões remotas em fluxos de desenvolvimento com agentes. Quem depende de permissões por diretório ou MCP corporativo deve validar a atualização."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-20T07:37:00-03:00",
-      "edition_date": "2026-11-20",
-      "id": "radar-f3d370a5121afbf2",
-      "image": "https://opengraph.githubassets.com/5b42bee5d440f0e84ecda22947f89cf6c4fa8ccb21c7ee3aac2297099480c966/anthropics/claude-code/releases/tag/v2.1.329",
-      "published": "2026-11-19 22:14, conforme página do GitHub (fuso não exibido; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Anthropic — release Claude Code v2.1.329",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "O comando `/tasks` passa a mostrar tarefas agendadas da sessão, ativações de `/loop`, objetivo e forks da conversa. A tela `/mcp` mostra a mensagem de erro JSON-RPC quando um servidor HTTP remoto recusa conexão. A versão também alerta sobre a origem de hooks de uma pasta e corrige casos de perda de configurações locais, tarefas MCP paradas após reconexão e revisões de código feitas sobre o branch errado.",
-      "tags": [
-        "anthropic",
-        "claude-code",
-        "mcp",
-        "tarefas-agendadas",
-        "agentes-ia",
-        "release"
-      ],
-      "title": "Claude Code 2.1.329 reúne tarefas e reforça diagnóstico MCP",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
-      "why_it_matters": "Dá mais visibilidade à execução de agentes e reduz diagnósticos ambíguos em integrações MCP. É especialmente útil para rotinas agendadas e revisão assistida de código."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-20T07:37:00-03:00",
-      "edition_date": "2026-11-20",
-      "id": "radar-6c1778457adb08fd",
-      "published": "2026-11-19 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Esri — novidades de BIM e CAD no ArcGIS Pro",
-      "source_meta": {
-        "domain": "www.esri.com"
-      },
-      "summary": "A atualização de novembro do ArcGIS Pro permite acessar alinhamentos, perfis, equações de estaca e superfícies TIN do OpenRoads Designer e combiná-los com conteúdo de Revit, Civil 3D e outros formatos. Também permite propagar propriedades de camadas de edifícios e escolher níveis de detalhe Fine, Medium ou Coarse para modelos Revit.",
-      "tags": [
-        "esri",
-        "arcgis-pro",
-        "bim",
-        "cad",
-        "openroads",
-        "infraestrutura-linear",
-        "release"
-      ],
-      "title": "ArcGIS Pro amplia integração BIM/CAD para infraestrutura linear",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-pro/announcements/whats-new-for-bim-and-cad-in-arcgis-pro-november-2026",
-      "why_it_matters": "Pode reduzir conversão manual de dados de projeto viário para GIS e apoiar análise conjunta de traçado, terreno e ativos. A adoção depende dos formatos efetivamente usados nos projetos."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-20T07:37:00-03:00",
-      "edition_date": "2026-11-20",
-      "id": "radar-57e64292fd1254b4",
-      "published": "2026-11-19 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "AWS — anúncio da API GetScopedCredentials",
-      "source_meta": {
-        "domain": "aws.amazon.com"
-      },
-      "summary": "A nova API `GetScopedCredentials` deriva credenciais temporárias com permissões, duração ou ambas reduzidas em relação à sessão chamadora, preservando a identidade original. Seu uso depende de política IAM e cada chamada é registrada no CloudTrail. A AWS informa disponibilidade nas regiões comerciais, GovCloud, European Sovereign Cloud e China.",
-      "tags": [
-        "aws",
-        "sts",
-        "iam",
-        "agentes-ia",
-        "credenciais",
-        "seguranca",
-        "api"
-      ],
-      "title": "AWS STS permite credenciais temporárias com escopo reduzido para agentes",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sts-getscopedcredentials/",
-      "why_it_matters": "Permite atribuir privilégio mínimo a agentes e subagentes sem criar nova identidade para cada tarefa. Equipes devem definir políticas e testar a propagação de permissões antes de usar em produção."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-20T07:37:00-03:00",
-      "edition_date": "2026-11-20",
-      "id": "radar-44c6827e1f93012f",
-      "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/33_-_Storage__Data_Transfer_QsgjqZW.max-2600x2600.jpg",
-      "published": "2026-11-19 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Google Cloud — object enrichments no Cloud Storage",
-      "source_meta": {
-        "domain": "cloud.google.com"
-      },
-      "summary": "Em preview, `object enrichments` aplica modelos de IA a objetos no Cloud Storage e grava metadados contextuais junto aos próprios objetos. O anúncio cobre anotações de imagens, como detecção e rotulação, e classificação de PDFs, com configuração via console ou API. Funções mais amplas com Gemini para texto, áudio e vídeo são futuras e exigem solicitação de acesso; não fazem parte da disponibilidade geral deste preview.",
-      "tags": [
-        "google-cloud",
-        "cloud-storage",
-        "metadados",
-        "imagens",
-        "documentos",
-        "agentes-ia",
-        "preview"
-      ],
-      "title": "Google Cloud Storage lança enriquecimento de objetos para contexto de agentes",
-      "url": "https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data",
-      "why_it_matters": "Oferece uma forma gerenciada de indexar acervos de imagens e documentos usados por agentes, reduzindo infraestrutura própria de pré-processamento. Custo e adequação a imagens geoespaciais precisam ser testados em amostras reais."
     }
   ],
   "methodology": {
@@ -1276,7 +1287,7 @@
   "metrics": {
     "high_confidence": 50,
     "signals": 50,
-    "sources": 19
+    "sources": 21
   },
   "schema_version": "1.0",
   "scope": "ultimas_50_publicacoes",
