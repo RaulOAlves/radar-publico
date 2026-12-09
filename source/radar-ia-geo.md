@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-08 07:33 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-09 07:28 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,102 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-09 07:28 BRT — ArcGIS Drone2Map 2026.2 integra LiDAR, nuvem e calibração térmica
+
+- Fonte: [Esri — notas oficiais do ArcGIS Drone2Map 2026.2](https://doc.esri.com/en/arcgis-drone2map/latest/get-started/whats-new.html) e [anúncio da equipe do produto](https://community.esri.com/en/discussion/1722756/arcgis-drone2map-2026-2-is-now-available)
+- Publicado: anúncio em 2026-12-08 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Esri lançou o Drone2Map 2026.2 com calibração de imagens térmicas, suporte ampliado a sensores multiespectrais e uso de nuvem de pontos LiDAR com trajetória para melhorar reconstrução de superfícies. Conexões de armazenamento em nuvem via arquivos `.acs` permitem copiar produtos gerados, inclusive imagens orientadas, para provedores compatíveis com ArcGIS Pro. A criação de *Gaussian splats* ficou cerca de 30% mais rápida, segundo a empresa.
+
+  A versão também amplia o visualizador de imagens orientadas e adiciona ações beta ao assistente de IA, como navegação e seleção no mapa. A cópia para nuvem não remove o arquivo local; precisão de produtos e ganho de processamento dependem de dados e configuração de cada projeto.
+- Por que importa: Reúne RGB, LiDAR e inspeção orientada num fluxo próximo a projetos de estradas e ativos. Aplicação aos projetos relacionados é hipótese de avaliação, não uso anunciado.
+- Tags: #esri #arcgis-drone2map #lidar #drones #imagem-termica #multiespectral #imagens-orientadas #nuvem #geoia #release
+- Relações: [[Bracell — POC RGB + LiDAR]], [[Bracell — GeoIA Estradas]], [[GeoNext — LiDAR e rodovias]]
+- Confiança: alta
+
+### 2026-12-09 07:28 BRT — Codex 0.175.0 automatiza tarefas Cloud pela CLI e remove comandos legados
+
+- Fonte: [OpenAI — release Codex 0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0)
+- Publicado: 2026-12-09 01:53 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Codex 0.175.0 acrescenta `codex exec --cloud` para disparar tarefas remotas em scripts, retomar conversas Cloud e transmitir resultados em JSON. Plugins de agentes passam a declarar hooks em `plugin.json` usando o fluxo de aprovação existente. A versão também faz `/diff` considerar mudanças preparadas, não preparadas e arquivos novos de todo o worktree, mesmo quando o comando é chamado em subdiretório.
+
+  Os comandos legados `codex cloud` e `codex apply` foram removidos; scripts que dependiam deles precisam migrar. As opções `-c` e `--config` ficam restritas a chaves legadas; para outras configurações, a orientação é usar flags dedicadas ou `config.toml`.
+- Por que importa: Jobs geoespaciais automatizados podem executar e acompanhar agentes na nuvem; migração de CLI e revisão de hooks evitam quebra e execução não prevista. Relação com projetos é inferência técnica.
+- Tags: #openai #codex #agentes-ia #cloud-tasks #cli #hooks #automacao #release #breaking-change
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-09 07:28 BRT — Agents SDK Python alpha.6 remove limite padrão de chamadas e amplia Guardian no MCP
+
+- Fonte: [OpenAI — Agents SDK Python v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6)
+- Publicado: 2026-12-09 05:58 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A prévia 1.0.0-alpha.6 do OpenAI Agents SDK Python passa a usar `max_turns=None` por padrão no v1, em vez do teto de dez chamadas de modelo por execução do alpha.5. Um ciclo de ferramentas ou transferências entre agentes pode, portanto, continuar e aumentar custos; a OpenAI recomenda definir limite finito para prompts não confiáveis. A versão também permite escolher provedor de modelo por agente e autenticação local via conta ChatGPT.
+
+  Com `Agent(guardian=True)`, o Guardian agora revisa cada chamada de ferramenta descoberta por `mcp_tools()`, inclusive leituras, acrescentando uma solicitação ao modelo e podendo bloquear a chamada. Erros HTTP 401 com chave fixa encerram a execução sem evento de nova tentativa. São mudanças do v1 alpha; o comportamento da linha Classic permanece distinto.
+- Por que importa: Orquestrações GIS com muitas ferramentas precisam explicitar teto de chamadas, custo e política de revisão MCP antes de atualizar. Uso nos projetos é possibilidade técnica, não implantação anunciada.
+- Tags: #openai #agents-sdk #python #mcp #guardian #limite-de-chamadas #custos #agentes-ia #pre-release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-09 07:28 BRT — MCP TypeScript SDK 2.5.0 adiciona telemetria opcional e validação mais estrita
+
+- Fonte: [Model Context Protocol — TypeScript SDK v2.5.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0)
+- Publicado: 2026-12-08 15:44 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O SDK oficial TypeScript do MCP 2.5.0 adiciona OpenTelemetry opcional a clientes e servidores, com *spans*, métricas de duração e propagação de contexto pelo campo `_meta`. A propagação pode incluir `baggage` se o propagador configurado o enviar. O release também introduz API experimental de extensões para capacidades, métodos personalizados e middleware, além de opção de logger customizado.
+
+  Argumentos de cabeçalhos `x-mcp-header` passam por validação mais restrita, e resultados com `structuredContent` sem `content` ganham um bloco textual JSON automaticamente, salvo se o servidor retornar `content: []`. Essas mudanças podem alterar comportamento de integrações existentes; a telemetria continua desativada por padrão.
+- Por que importa: Facilita observar chamadas MCP em agentes geoespaciais, mas exige revisar dados potencialmente propagados a servidores externos e testar compatibilidade de ferramentas.
+- Tags: #mcp #typescript #sdk #opentelemetry #observabilidade #baggage #validacao #agentes-ia #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-09 07:28 BRT — Claude Code 2.1.340 reforça políticas de gateway e corrige ferramentas MCP lentas
+
+- Fonte: [Anthropic — release Claude Code v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)
+- Publicado: 2026-12-08 22:05 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Anthropic adicionou `managed.require_loaded_settings` ao gateway do Claude Code: se habilitada, a configuração recusa solicitações de clientes que não carregaram as políticas gerenciadas da organização. A versão também permite travar o nível de esforço por configurações administradas e inclui novos dados de login, IP e agente de usuário nos eventos de auditoria do gateway.
+
+  Entre as correções, ferramentas MCP remotas deixam de permanecer indisponíveis após respostas lentas; chamadas não devem mais travar após resposta inválida, e resultados com muitas imagens deixam de ser truncados. O release também corrige sessões que travavam quando Git não respondia.
+- Por que importa: Controles empresariais podem impedir agentes de operar sem política carregada; correções de MCP aumentam confiabilidade de integrações. Projetos relacionados são candidatos a teste, não implantações anunciadas.
+- Tags: #anthropic #claude-code #mcp #gateway #politicas-gerenciadas #auditoria #seguranca #agentes-ia #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-09 07:28 BRT — NASA identifica focos candidatos de incêndios sob a copa no oeste do Pará
+
+- Fonte: [NASA Earth Observatory — Hunting for Hidden Fires in the Amazon](https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/)
+- Publicado: 2026-12-09 (horário/fuso não informados na página oficial; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: Pesquisadores da NASA e da Universidade de Maryland reexaminaram dados de infravermelho médio do VIIRS para localizar sinais térmicos abaixo dos limiares conservadores dos algoritmos usuais. Na temporada de queimadas de 2026 no oeste do Pará, apontaram dezenas de milhares de focos *candidatos* menores ou menos quentes, inclusive sob copa, fumaça e nuvens. Análise em Uruará sugere que o total real de pontos quentes pode chegar ao dobro do indicado pela detecção automática convencional; não se trata de contagem confirmada de incêndios individuais.
+
+  A equipe também usa imagens Harmonized Landsat Sentinel-2 (HLS), de maior resolução espacial e menor frequência temporal, para localizar focos pequenos e contextualizar a passagem do fogo de pastagens para florestas. As localizações candidatas estão sendo compartilhadas com o MapBiomas. A fonte não anuncia a inclusão global desses dados experimentais no FIRMS; informa que detecções Landsat nele ainda se limitam à América do Norte.
+- Por que importa: Mostra limite operacional de alertas térmicos padrão em floresta tropical e caminho concreto para triagem complementar de fogo. Uso nos projetos relacionados é inferência, não adoção anunciada.
+- Tags: #nasa #amazonia #para #incendios-florestais #viirs #landsat #sentinel-2 #hls #mapbiomas #sensoriamento-remoto #monitoramento
+- Relações: [[Amaggi — Monitoramento de desmatamento]], [[IMAC — Plataforma GIS]], [[Eucatex — Monitoramento de vigor florestal]]
+- Confiança: alta
+
+### 2026-12-09 07:28 BRT — Lytx lança detecções de vídeo configuráveis por linguagem natural para frotas
+
+- Fonte: [Lytx — Intelligence Suite e Custom Detection Builder](https://www.lytx.com/news-events/press-release/2026/lytx-intelligence-suite)
+- Publicado: 2026-12-08 11:02 ET (16:02 UTC, conforme [comunicado distribuído pela empresa](https://www.prnewswire.com/news-releases/lytx-intelligence-suite-debuts-with-custom-detection-builder-letting-fleets-create-their-own-video-ai-detections-302960191.html)); dentro da janela móvel de 24 horas.
+- Resumo: A Lytx anunciou a Intelligence Suite para gestão de frotas. O Custom Detection Builder permite definir, em linguagem natural, perguntas binárias sobre o vídeo de câmeras embarcadas, associá-las a eventos como ignição e geofencing, escolher câmera, testar em um veículo e receber notificações. A empresa também apresentou um agente que recomenda prioridades de treinamento de motoristas, um assistente para consultas operacionais e um servidor MCP para conectar ferramentas de IA aos dados da frota.
+
+  A fonte descreve capacidades anunciadas, sem métricas independentes de precisão ou redução de acidentes para essas funções. A triagem proposta mantém revisão humana das recomendações de coaching; a nota não comprova implantação nos projetos cadastrados.
+- Por que importa: Abre padrão de detecções visuais específicas por operação e integração de telemetria com agentes. Pode orientar avaliação em logística florestal e rodoviária; aplicação local é inferência.
+- Tags: #lytx #logistica #frotas #visao-computacional #video-ia #agentes-ia #mcp #geofencing #seguranca-operacional #lancamento
+- Relações: [[Suzano — Rotas e logística]], [[GeoNext — LiDAR e rodovias]]
+- Confiança: alta
+
+### 2026-12-09 07:28 BRT — Weatherford firma acordo para adquirir tecnologia de controle autônomo de fluxo em poços
+
+- Fonte: [Weatherford — acordo definitivo de aquisição da InflowControl](https://www.weatherford.com/investor-relations/investor-news-and-events/news/news-article/?ItemID=19036)
+- Publicado: 2026-12-08 08:15 ET (13:15 UTC, conforme [distribuição do comunicado pela empresa](https://www.globenewswire.com/news-release/2026/12/08/3417190/0/en/weatherford-to-acquire-inflowcontrol-adding-highly-differentiated-capital-light-production-enhancement-technology.html)); dentro da janela móvel de 24 horas.
+- Resumo: A Weatherford anunciou acordo definitivo para adquirir a norueguesa InflowControl. Suas válvulas autônomas AICV são instaladas ao longo da seção produtora do poço e restringem água ou gás indesejados por zona, sem linhas de controle, energia externa ou intervenção, enquanto outras zonas continuam produzindo. Segundo as empresas, a tecnologia já foi implantada em poços novos e projetos de adaptação em mais de 20 países.
+
+  A transação ainda depende de condições de fechamento e aprovações; a previsão é concluí-la no primeiro trimestre de 2027. Os benefícios econômicos e a expansão global citados no comunicado são expectativas, não resultados da aquisição já realizados. Termos financeiros não foram divulgados.
+- Por que importa: Sinal de escala potencial para controle autônomo de água e gás em poços maduros. Relevante ao setor de óleo e gás, sem vínculo direto anunciado com projetos cadastrados.
+- Tags: #weatherford #inflowcontrol #oleo-e-gas #pocos #controle-de-fluxo #valvulas-autonomas #aquisicao #tecnologia-operacional
+- Relações: nenhuma
+- Confiança: alta
 
 ### 2026-12-08 07:33 BRT — Agents SDK Python libera herança opcional do ambiente do executor
 

@@ -2,6 +2,222 @@
   "items": [
     {
       "confidence": "alta",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-640c3c71574ded24",
+      "published": "anúncio em 2026-12-08 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Esri — notas oficiais do ArcGIS Drone2Map 2026.2",
+      "source_meta": {
+        "domain": "doc.esri.com"
+      },
+      "summary": "A Esri lançou o Drone2Map 2026.2 com calibração de imagens térmicas, suporte ampliado a sensores multiespectrais e uso de nuvem de pontos LiDAR com trajetória para melhorar reconstrução de superfícies. Conexões de armazenamento em nuvem via arquivos `.acs` permitem copiar produtos gerados, inclusive imagens orientadas, para provedores compatíveis com ArcGIS Pro. A criação de *Gaussian splats* ficou cerca de 30% mais rápida, segundo a empresa.\n\nA versão também amplia o visualizador de imagens orientadas e adiciona ações beta ao assistente de IA, como navegação e seleção no mapa. A cópia para nuvem não remove o arquivo local; precisão de produtos e ganho de processamento dependem de dados e configuração de cada projeto.",
+      "tags": [
+        "esri",
+        "arcgis-drone2map",
+        "lidar",
+        "drones",
+        "imagem-termica",
+        "multiespectral",
+        "imagens-orientadas",
+        "nuvem",
+        "geoia",
+        "release"
+      ],
+      "title": "ArcGIS Drone2Map 2026.2 integra LiDAR, nuvem e calibração térmica",
+      "url": "https://doc.esri.com/en/arcgis-drone2map/latest/get-started/whats-new.html",
+      "why_it_matters": "Reúne RGB, LiDAR e inspeção orientada num fluxo próximo a projetos de estradas e ativos. Aplicação aos projetos relacionados é hipótese de avaliação, não uso anunciado."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-ef941f27734bd4e9",
+      "image": "https://opengraph.githubassets.com/3e9652b7c793444d3376bb6f8a3fea187a3eb919f63673f69443186994580d49/openai/codex/releases/tag/rust-v0.175.0",
+      "published": "2026-12-09 01:53 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "OpenAI — release Codex 0.175.0",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "O Codex 0.175.0 acrescenta `codex exec --cloud` para disparar tarefas remotas em scripts, retomar conversas Cloud e transmitir resultados em JSON. Plugins de agentes passam a declarar hooks em `plugin.json` usando o fluxo de aprovação existente. A versão também faz `/diff` considerar mudanças preparadas, não preparadas e arquivos novos de todo o worktree, mesmo quando o comando é chamado em subdiretório.\n\nOs comandos legados `codex cloud` e `codex apply` foram removidos; scripts que dependiam deles precisam migrar. As opções `-c` e `--config` ficam restritas a chaves legadas; para outras configurações, a orientação é usar flags dedicadas ou `config.toml`.",
+      "tags": [
+        "openai",
+        "codex",
+        "agentes-ia",
+        "cloud-tasks",
+        "cli",
+        "hooks",
+        "automacao",
+        "release",
+        "breaking-change"
+      ],
+      "title": "Codex 0.175.0 automatiza tarefas Cloud pela CLI e remove comandos legados",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "why_it_matters": "Jobs geoespaciais automatizados podem executar e acompanhar agentes na nuvem; migração de CLI e revisão de hooks evitam quebra e execução não prevista. Relação com projetos é inferência técnica."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-cfc2143870a368b9",
+      "image": "https://opengraph.githubassets.com/d0ded4ce62c4e036855bf83c4d5d6d962df031210610300ca9be53f69188812b/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+      "published": "2026-12-09 05:58 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "OpenAI — Agents SDK Python v1.0.0-alpha.6",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "A prévia 1.0.0-alpha.6 do OpenAI Agents SDK Python passa a usar `max_turns=None` por padrão no v1, em vez do teto de dez chamadas de modelo por execução do alpha.5. Um ciclo de ferramentas ou transferências entre agentes pode, portanto, continuar e aumentar custos; a OpenAI recomenda definir limite finito para prompts não confiáveis. A versão também permite escolher provedor de modelo por agente e autenticação local via conta ChatGPT.\n\nCom `Agent(guardian=True)`, o Guardian agora revisa cada chamada de ferramenta descoberta por `mcp_tools()`, inclusive leituras, acrescentando uma solicitação ao modelo e podendo bloquear a chamada. Erros HTTP 401 com chave fixa encerram a execução sem evento de nova tentativa. São mudanças do v1 alpha; o comportamento da linha Classic permanece distinto.",
+      "tags": [
+        "openai",
+        "agents-sdk",
+        "python",
+        "mcp",
+        "guardian",
+        "limite-de-chamadas",
+        "custos",
+        "agentes-ia",
+        "pre-release"
+      ],
+      "title": "Agents SDK Python alpha.6 remove limite padrão de chamadas e amplia Guardian no MCP",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+      "why_it_matters": "Orquestrações GIS com muitas ferramentas precisam explicitar teto de chamadas, custo e política de revisão MCP antes de atualizar. Uso nos projetos é possibilidade técnica, não implantação anunciada."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-23f1e0454cb741ec",
+      "image": "https://opengraph.githubassets.com/07141a1ddb46cb9abaa0d45edbb131cd56202f85c68048431abc002412a2417b/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0",
+      "published": "2026-12-08 15:44 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Model Context Protocol — TypeScript SDK v2.5.0",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "O SDK oficial TypeScript do MCP 2.5.0 adiciona OpenTelemetry opcional a clientes e servidores, com *spans*, métricas de duração e propagação de contexto pelo campo `_meta`. A propagação pode incluir `baggage` se o propagador configurado o enviar. O release também introduz API experimental de extensões para capacidades, métodos personalizados e middleware, além de opção de logger customizado.\n\nArgumentos de cabeçalhos `x-mcp-header` passam por validação mais restrita, e resultados com `structuredContent` sem `content` ganham um bloco textual JSON automaticamente, salvo se o servidor retornar `content: []`. Essas mudanças podem alterar comportamento de integrações existentes; a telemetria continua desativada por padrão.",
+      "tags": [
+        "mcp",
+        "typescript",
+        "sdk",
+        "opentelemetry",
+        "observabilidade",
+        "baggage",
+        "validacao",
+        "agentes-ia",
+        "release"
+      ],
+      "title": "MCP TypeScript SDK 2.5.0 adiciona telemetria opcional e validação mais estrita",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0",
+      "why_it_matters": "Facilita observar chamadas MCP em agentes geoespaciais, mas exige revisar dados potencialmente propagados a servidores externos e testar compatibilidade de ferramentas."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-f1ebec7dc1c05ced",
+      "image": "https://opengraph.githubassets.com/2dd9a837df24ae4751eac8dfcb37990f972e3a0ad722103c3e3e425e389202a8/anthropics/claude-code/releases/tag/v2.1.340",
+      "published": "2026-12-08 22:05 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — release Claude Code v2.1.340",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "A Anthropic adicionou `managed.require_loaded_settings` ao gateway do Claude Code: se habilitada, a configuração recusa solicitações de clientes que não carregaram as políticas gerenciadas da organização. A versão também permite travar o nível de esforço por configurações administradas e inclui novos dados de login, IP e agente de usuário nos eventos de auditoria do gateway.\n\nEntre as correções, ferramentas MCP remotas deixam de permanecer indisponíveis após respostas lentas; chamadas não devem mais travar após resposta inválida, e resultados com muitas imagens deixam de ser truncados. O release também corrige sessões que travavam quando Git não respondia.",
+      "tags": [
+        "anthropic",
+        "claude-code",
+        "mcp",
+        "gateway",
+        "politicas-gerenciadas",
+        "auditoria",
+        "seguranca",
+        "agentes-ia",
+        "release"
+      ],
+      "title": "Claude Code 2.1.340 reforça políticas de gateway e corrige ferramentas MCP lentas",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "why_it_matters": "Controles empresariais podem impedir agentes de operar sem política carregada; correções de MCP aumentam confiabilidade de integrações. Projetos relacionados são candidatos a teste, não implantações anunciadas."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-12825387c56c3c15",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&h=682&fit=clip",
+      "published": "2026-12-09 (horário/fuso não informados na página oficial; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "NASA Earth Observatory — Hunting for Hidden Fires in the Amazon",
+      "source_meta": {
+        "domain": "science.nasa.gov"
+      },
+      "summary": "Pesquisadores da NASA e da Universidade de Maryland reexaminaram dados de infravermelho médio do VIIRS para localizar sinais térmicos abaixo dos limiares conservadores dos algoritmos usuais. Na temporada de queimadas de 2026 no oeste do Pará, apontaram dezenas de milhares de focos *candidatos* menores ou menos quentes, inclusive sob copa, fumaça e nuvens. Análise em Uruará sugere que o total real de pontos quentes pode chegar ao dobro do indicado pela detecção automática convencional; não se trata de contagem confirmada de incêndios individuais.\n\nA equipe também usa imagens Harmonized Landsat Sentinel-2 (HLS), de maior resolução espacial e menor frequência temporal, para localizar focos pequenos e contextualizar a passagem do fogo de pastagens para florestas. As localizações candidatas estão sendo compartilhadas com o MapBiomas. A fonte não anuncia a inclusão global desses dados experimentais no FIRMS; informa que detecções Landsat nele ainda se limitam à América do Norte.",
+      "tags": [
+        "nasa",
+        "amazonia",
+        "para",
+        "incendios-florestais",
+        "viirs",
+        "landsat",
+        "sentinel-2",
+        "hls",
+        "mapbiomas",
+        "sensoriamento-remoto",
+        "monitoramento"
+      ],
+      "title": "NASA identifica focos candidatos de incêndios sob a copa no oeste do Pará",
+      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "why_it_matters": "Mostra limite operacional de alertas térmicos padrão em floresta tropical e caminho concreto para triagem complementar de fogo. Uso nos projetos relacionados é inferência, não adoção anunciada."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-b5611521b9ab31f5",
+      "published": "2026-12-08 11:02 ET (16:02 UTC, conforme [comunicado distribuído pela empresa](https://www.prnewswire.com/news-releases/lytx-intelligence-suite-debuts-with-custom-detection-builder-letting-fleets-create-their-own-video-ai-detections-302960191.html)); dentro da janela móvel de 24 horas.",
+      "source": "Lytx — Intelligence Suite e Custom Detection Builder",
+      "source_meta": {
+        "domain": "www.lytx.com"
+      },
+      "summary": "A Lytx anunciou a Intelligence Suite para gestão de frotas. O Custom Detection Builder permite definir, em linguagem natural, perguntas binárias sobre o vídeo de câmeras embarcadas, associá-las a eventos como ignição e geofencing, escolher câmera, testar em um veículo e receber notificações. A empresa também apresentou um agente que recomenda prioridades de treinamento de motoristas, um assistente para consultas operacionais e um servidor MCP para conectar ferramentas de IA aos dados da frota.\n\nA fonte descreve capacidades anunciadas, sem métricas independentes de precisão ou redução de acidentes para essas funções. A triagem proposta mantém revisão humana das recomendações de coaching; a nota não comprova implantação nos projetos cadastrados.",
+      "tags": [
+        "lytx",
+        "logistica",
+        "frotas",
+        "visao-computacional",
+        "video-ia",
+        "agentes-ia",
+        "mcp",
+        "geofencing",
+        "seguranca-operacional",
+        "lancamento"
+      ],
+      "title": "Lytx lança detecções de vídeo configuráveis por linguagem natural para frotas",
+      "url": "https://www.lytx.com/news-events/press-release/2026/lytx-intelligence-suite",
+      "why_it_matters": "Abre padrão de detecções visuais específicas por operação e integração de telemetria com agentes. Pode orientar avaliação em logística florestal e rodoviária; aplicação local é inferência."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-e0541c653f0adac9",
+      "published": "2026-12-08 08:15 ET (13:15 UTC, conforme [distribuição do comunicado pela empresa](https://www.globenewswire.com/news-release/2026/12/08/3417190/0/en/weatherford-to-acquire-inflowcontrol-adding-highly-differentiated-capital-light-production-enhancement-technology.html)); dentro da janela móvel de 24 horas.",
+      "source": "Weatherford — acordo definitivo de aquisição da InflowControl",
+      "source_meta": {
+        "domain": "www.weatherford.com"
+      },
+      "summary": "A Weatherford anunciou acordo definitivo para adquirir a norueguesa InflowControl. Suas válvulas autônomas AICV são instaladas ao longo da seção produtora do poço e restringem água ou gás indesejados por zona, sem linhas de controle, energia externa ou intervenção, enquanto outras zonas continuam produzindo. Segundo as empresas, a tecnologia já foi implantada em poços novos e projetos de adaptação em mais de 20 países.\n\nA transação ainda depende de condições de fechamento e aprovações; a previsão é concluí-la no primeiro trimestre de 2027. Os benefícios econômicos e a expansão global citados no comunicado são expectativas, não resultados da aquisição já realizados. Termos financeiros não foram divulgados.",
+      "tags": [
+        "weatherford",
+        "inflowcontrol",
+        "oleo-e-gas",
+        "pocos",
+        "controle-de-fluxo",
+        "valvulas-autonomas",
+        "aquisicao",
+        "tecnologia-operacional"
+      ],
+      "title": "Weatherford firma acordo para adquirir tecnologia de controle autônomo de fluxo em poços",
+      "url": "https://www.weatherford.com/investor-relations/investor-news-and-events/news/news-article/?ItemID=19036",
+      "why_it_matters": "Sinal de escala potencial para controle autônomo de água e gás em poços maduros. Relevante ao setor de óleo e gás, sem vínculo direto anunciado com projetos cadastrados."
+    },
+    {
+      "confidence": "alta",
       "edition_at": "2026-12-08T07:33:00-03:00",
       "edition_date": "2026-12-08",
       "id": "radar-bbbe8319271c7511",

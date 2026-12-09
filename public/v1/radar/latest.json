@@ -1,216 +1,223 @@
 {
-  "edition_date": "2026-12-08",
-  "edition_id": "radar-2026-12-08T07:33:00-03:00",
-  "generated_at": "2026-12-08T07:33:00-03:00",
+  "edition_date": "2026-12-09",
+  "edition_id": "radar-2026-12-09T07:28:00-03:00",
+  "generated_at": "2026-12-09T07:28:00-03:00",
   "items": [
     {
       "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-bbbe8319271c7511",
-      "image": "https://opengraph.githubassets.com/b5139c509a75d56ec9d660197a1607b4b7798bcf042cf6c9902f2d07cfcb7d76/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
-      "published": "2026-12-07 19:05 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "OpenAI — Agents SDK Python v1.0.0-alpha.5",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-640c3c71574ded24",
+      "published": "anúncio em 2026-12-08 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Esri — notas oficiais do ArcGIS Drone2Map 2026.2",
+      "source_meta": {
+        "domain": "doc.esri.com"
+      },
+      "summary": "A Esri lançou o Drone2Map 2026.2 com calibração de imagens térmicas, suporte ampliado a sensores multiespectrais e uso de nuvem de pontos LiDAR com trajetória para melhorar reconstrução de superfícies. Conexões de armazenamento em nuvem via arquivos `.acs` permitem copiar produtos gerados, inclusive imagens orientadas, para provedores compatíveis com ArcGIS Pro. A criação de *Gaussian splats* ficou cerca de 30% mais rápida, segundo a empresa.\n\nA versão também amplia o visualizador de imagens orientadas e adiciona ações beta ao assistente de IA, como navegação e seleção no mapa. A cópia para nuvem não remove o arquivo local; precisão de produtos e ganho de processamento dependem de dados e configuração de cada projeto.",
+      "tags": [
+        "esri",
+        "arcgis-drone2map",
+        "lidar",
+        "drones",
+        "imagem-termica",
+        "multiespectral",
+        "imagens-orientadas",
+        "nuvem",
+        "geoia",
+        "release"
+      ],
+      "title": "ArcGIS Drone2Map 2026.2 integra LiDAR, nuvem e calibração térmica",
+      "url": "https://doc.esri.com/en/arcgis-drone2map/latest/get-started/whats-new.html",
+      "why_it_matters": "Reúne RGB, LiDAR e inspeção orientada num fluxo próximo a projetos de estradas e ativos. Aplicação aos projetos relacionados é hipótese de avaliação, não uso anunciado."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-ef941f27734bd4e9",
+      "image": "https://opengraph.githubassets.com/3e9652b7c793444d3376bb6f8a3fea187a3eb919f63673f69443186994580d49/openai/codex/releases/tag/rust-v0.175.0",
+      "published": "2026-12-09 01:53 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "OpenAI — release Codex 0.175.0",
       "source_meta": {
         "domain": "github.com"
       },
-      "summary": "A versão prévia 1.0.0-alpha.5 do OpenAI Agents SDK Python acrescenta `Sandbox(inherit_env=\"all\")` para que comandos e hooks executados pelo agente recebam variáveis de ambiente do processo executor, como `DOCKER_HOST`. O padrão continua `\"core\"`, que restringe essa herança; servidores MCP stdio têm configuração de ambiente separada.\n\nA própria OpenAI alerta que o modo `\"all\"` só deve ser usado se comandos controlados pelo modelo puderem ler credenciais de ferramentas do executor. A opção precisa ser reaplicada ao restaurar uma sessão. Outras capacidades listadas como destaques do v1 alpha — saídas tipadas, subagentes, guardrails e retomada de aprovações — não são apresentadas como mudanças exclusivas deste alpha.",
+      "summary": "O Codex 0.175.0 acrescenta `codex exec --cloud` para disparar tarefas remotas em scripts, retomar conversas Cloud e transmitir resultados em JSON. Plugins de agentes passam a declarar hooks em `plugin.json` usando o fluxo de aprovação existente. A versão também faz `/diff` considerar mudanças preparadas, não preparadas e arquivos novos de todo o worktree, mesmo quando o comando é chamado em subdiretório.\n\nOs comandos legados `codex cloud` e `codex apply` foram removidos; scripts que dependiam deles precisam migrar. As opções `-c` e `--config` ficam restritas a chaves legadas; para outras configurações, a orientação é usar flags dedicadas ou `config.toml`.",
+      "tags": [
+        "openai",
+        "codex",
+        "agentes-ia",
+        "cloud-tasks",
+        "cli",
+        "hooks",
+        "automacao",
+        "release",
+        "breaking-change"
+      ],
+      "title": "Codex 0.175.0 automatiza tarefas Cloud pela CLI e remove comandos legados",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "why_it_matters": "Jobs geoespaciais automatizados podem executar e acompanhar agentes na nuvem; migração de CLI e revisão de hooks evitam quebra e execução não prevista. Relação com projetos é inferência técnica."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-cfc2143870a368b9",
+      "image": "https://opengraph.githubassets.com/d0ded4ce62c4e036855bf83c4d5d6d962df031210610300ca9be53f69188812b/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+      "published": "2026-12-09 05:58 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "OpenAI — Agents SDK Python v1.0.0-alpha.6",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "A prévia 1.0.0-alpha.6 do OpenAI Agents SDK Python passa a usar `max_turns=None` por padrão no v1, em vez do teto de dez chamadas de modelo por execução do alpha.5. Um ciclo de ferramentas ou transferências entre agentes pode, portanto, continuar e aumentar custos; a OpenAI recomenda definir limite finito para prompts não confiáveis. A versão também permite escolher provedor de modelo por agente e autenticação local via conta ChatGPT.\n\nCom `Agent(guardian=True)`, o Guardian agora revisa cada chamada de ferramenta descoberta por `mcp_tools()`, inclusive leituras, acrescentando uma solicitação ao modelo e podendo bloquear a chamada. Erros HTTP 401 com chave fixa encerram a execução sem evento de nova tentativa. São mudanças do v1 alpha; o comportamento da linha Classic permanece distinto.",
       "tags": [
         "openai",
         "agents-sdk",
-        "agentes-ia",
         "python",
-        "sandbox",
-        "variaveis-de-ambiente",
-        "credenciais",
-        "seguranca",
+        "mcp",
+        "guardian",
+        "limite-de-chamadas",
+        "custos",
+        "agentes-ia",
         "pre-release"
       ],
-      "title": "Agents SDK Python libera herança opcional do ambiente do executor",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
-      "why_it_matters": "Afeta desenho de sandbox e gestão de segredos em automações com agentes. Uso em projetos GIS é oportunidade técnica, não implantação anunciada."
+      "title": "Agents SDK Python alpha.6 remove limite padrão de chamadas e amplia Guardian no MCP",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+      "why_it_matters": "Orquestrações GIS com muitas ferramentas precisam explicitar teto de chamadas, custo e política de revisão MCP antes de atualizar. Uso nos projetos é possibilidade técnica, não implantação anunciada."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-f435aa5c58c2393e",
-      "image": "https://opengraph.githubassets.com/4de2e078ed9672738d6e71ffc3f8e69af676a5fc09f241791ef414a2c20f1e51/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.339",
-      "published": "2026-12-07 21:23 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Anthropic — Claude Agent SDK TypeScript v0.3.339",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-23f1e0454cb741ec",
+      "image": "https://opengraph.githubassets.com/07141a1ddb46cb9abaa0d45edbb131cd56202f85c68048431abc002412a2417b/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0",
+      "published": "2026-12-08 15:44 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Model Context Protocol — TypeScript SDK v2.5.0",
       "source_meta": {
         "domain": "github.com"
       },
-      "summary": "O SDK TypeScript da Anthropic adicionou a opção `askWhenAutoModeCannotCheck`. Quando a verificação de segurança do modo automático não está disponível, a opção encaminha a ação para `canUseTool` em vez de recusá-la automaticamente. A documentação do release orienta habilitá-la apenas quando uma pessoa responderá à solicitação.\n\nA versão também preserva texto parcialmente transmitido quando a conexão é interrompida sem retomada, marcando a mensagem como `aborted: true`. O release declara paridade com Claude Code 2.1.339, mas esta mudança de API afeta especificamente aplicações construídas sobre o SDK.",
-      "tags": [
-        "anthropic",
-        "claude-agent-sdk",
-        "typescript",
-        "agentes-ia",
-        "modo-automatico",
-        "aprovacao-humana",
-        "seguranca",
-        "release"
-      ],
-      "title": "SDK TypeScript da Anthropic muda fallback de segurança do modo automático",
-      "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.339",
-      "why_it_matters": "Integrações que ativarem o fallback precisam garantir aprovação humana real; sem isso, muda-se o comportamento de recusa sem controle equivalente. Relação com projetos é inferência técnica."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-2c524fe65404c3c5",
-      "image": "https://opengraph.githubassets.com/03b34ebcdf736bc9f9511bf38d8467bdff373e96f72558258353ac2ed948636b/modelcontextprotocol/go-sdk/releases/tag/v1.9.1",
-      "published": "2026-12-07 17:04 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Model Context Protocol — Go SDK v1.9.1",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "O release de correção v1.9.1 do SDK Go do MCP resolve regressão da versão 1.9.0: números JSON que representam inteiros, mas são escritos em forma decimal ou científica (`3.0`, `1e2`), passavam na validação `type: integer` e falhavam na conversão para campos Go como `int`, `int64` e `uint64`.\n\nA versão normaliza valores inteiros exatos após validar o esquema, restabelecendo compatibilidade com clientes que enviam essas formas sem perder a precisão de inteiros acima de `2^53`. É correção do SDK, não nova versão da especificação MCP.",
+      "summary": "O SDK oficial TypeScript do MCP 2.5.0 adiciona OpenTelemetry opcional a clientes e servidores, com *spans*, métricas de duração e propagação de contexto pelo campo `_meta`. A propagação pode incluir `baggage` se o propagador configurado o enviar. O release também introduz API experimental de extensões para capacidades, métodos personalizados e middleware, além de opção de logger customizado.\n\nArgumentos de cabeçalhos `x-mcp-header` passam por validação mais restrita, e resultados com `structuredContent` sem `content` ganham um bloco textual JSON automaticamente, salvo se o servidor retornar `content: []`. Essas mudanças podem alterar comportamento de integrações existentes; a telemetria continua desativada por padrão.",
       "tags": [
         "mcp",
-        "go-sdk",
-        "agentes-ia",
-        "argumentos-json",
+        "typescript",
+        "sdk",
+        "opentelemetry",
+        "observabilidade",
+        "baggage",
         "validacao",
-        "compatibilidade",
-        "correcao",
+        "agentes-ia",
         "release"
       ],
-      "title": "MCP Go SDK corrige regressão em argumentos numéricos de ferramentas",
-      "url": "https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.1",
-      "why_it_matters": "Evita falhas de chamadas de ferramentas em servidores MCP Go com parâmetros numéricos gerados por agentes. Projetos relacionados são candidatos a teste, não usuários anunciados."
+      "title": "MCP TypeScript SDK 2.5.0 adiciona telemetria opcional e validação mais estrita",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0",
+      "why_it_matters": "Facilita observar chamadas MCP em agentes geoespaciais, mas exige revisar dados potencialmente propagados a servidores externos e testar compatibilidade de ferramentas."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-03ca4b746f60414a",
-      "image": "https://opengraph.githubassets.com/3d021634f4ce7775d050717559e65cb1fa8d3a563abc9e113a28a3d4dc4d0e2f/anthropics/claude-code/releases/tag/v2.1.339",
-      "published": "2026-12-07 21:23 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Anthropic — release Claude Code v2.1.339",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-f1ebec7dc1c05ced",
+      "image": "https://opengraph.githubassets.com/2dd9a837df24ae4751eac8dfcb37990f972e3a0ad722103c3e3e425e389202a8/anthropics/claude-code/releases/tag/v2.1.340",
+      "published": "2026-12-08 22:05 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — release Claude Code v2.1.340",
       "source_meta": {
         "domain": "github.com"
       },
-      "summary": "A Anthropic adicionou Remote Control, `/background` e `/fork` ao Code Mode, além de saída ao vivo de comandos em sessões Remote Control. A versão alerta usuários de conexões diretas ou via gateway sobre o fim futuro da verificação de segurança embutida do modo automático, quando não houver substituta no servidor. Para extensões Mods, `$.model.complete` e `$.model.stream` passam a aceitar mensagens, ferramentas e opção `from` para continuar uma conversa a partir de prefixo em cache.\n\nO release corrige exclusão indevida de worktrees com trabalho salvo ou em execução, execuções recorrentes perdidas ou duplicadas após retomada, divisão incorreta de argumentos com aspas em comandos de prompt MCP e imagens ausentes em resultados de ferramentas MCP que falharam. Avisos sobre mudança futura de segurança não significam que a verificação já foi removida.",
+      "summary": "A Anthropic adicionou `managed.require_loaded_settings` ao gateway do Claude Code: se habilitada, a configuração recusa solicitações de clientes que não carregaram as políticas gerenciadas da organização. A versão também permite travar o nível de esforço por configurações administradas e inclui novos dados de login, IP e agente de usuário nos eventos de auditoria do gateway.\n\nEntre as correções, ferramentas MCP remotas deixam de permanecer indisponíveis após respostas lentas; chamadas não devem mais travar após resposta inválida, e resultados com muitas imagens deixam de ser truncados. O release também corrige sessões que travavam quando Git não respondia.",
       "tags": [
         "anthropic",
         "claude-code",
-        "agentes-ia",
         "mcp",
-        "code-mode",
-        "agendamento",
-        "worktrees",
+        "gateway",
+        "politicas-gerenciadas",
+        "auditoria",
         "seguranca",
+        "agentes-ia",
         "release"
       ],
-      "title": "Claude Code 2.1.339 amplia Code Mode e corrige agendamentos e MCP",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "why_it_matters": "Equipes que automatizam agentes devem testar agendamentos, servidores MCP e fluxos em worktrees antes de atualizar. Projetos relacionados são oportunidades de aplicação, não implantações anunciadas."
+      "title": "Claude Code 2.1.340 reforça políticas de gateway e corrige ferramentas MCP lentas",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "why_it_matters": "Controles empresariais podem impedir agentes de operar sem política carregada; correções de MCP aumentam confiabilidade de integrações. Projetos relacionados são candidatos a teste, não implantações anunciadas."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-90b22aae35fccec0",
-      "image": "https://dataspace.copernicus.eu/sites/default/files/styles/opengraph/public/media/images/2023-03/og_share.png?itok=zjtW85Fb",
-      "published": "2026-12-07 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Copernicus Data Space — novas versões de umidade superficial e índice hídrico do solo",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-12825387c56c3c15",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&h=682&fit=clip",
+      "published": "2026-12-09 (horário/fuso não informados na página oficial; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "NASA Earth Observatory — Hunting for Hidden Fires in the Amazon",
       "source_meta": {
-        "domain": "dataspace.copernicus.eu"
+        "domain": "science.nasa.gov"
       },
-      "summary": "O Copernicus Land Monitoring Service lançou Surface Soil Moisture (SSM) v2 e Soil Water Index (SWI) 1 km v3 com cobertura global, antes limitada à Europa. Ambos oferecem resolução aproximada de 1 km e série histórica reprocessada desde janeiro de 2015, com dados diários disponibilizados em até 24 horas após as aquisições. O SSM estima umidade nos centímetros superficiais a partir do radar Sentinel-1; o SWI combina essa informação com observações ASCAT para estimar condições em camadas progressivamente mais profundas.\n\nA atualização inclui melhorias de processamento para regiões secas e efeitos da vegetação, além de estimativas de incerteza e indicadores de qualidade por pixel. Os produtos são gratuitos e abertos no portal Copernicus; resolução de 1 km limita inferências em talhões pequenos ou heterogêneos.",
+      "summary": "Pesquisadores da NASA e da Universidade de Maryland reexaminaram dados de infravermelho médio do VIIRS para localizar sinais térmicos abaixo dos limiares conservadores dos algoritmos usuais. Na temporada de queimadas de 2026 no oeste do Pará, apontaram dezenas de milhares de focos *candidatos* menores ou menos quentes, inclusive sob copa, fumaça e nuvens. Análise em Uruará sugere que o total real de pontos quentes pode chegar ao dobro do indicado pela detecção automática convencional; não se trata de contagem confirmada de incêndios individuais.\n\nA equipe também usa imagens Harmonized Landsat Sentinel-2 (HLS), de maior resolução espacial e menor frequência temporal, para localizar focos pequenos e contextualizar a passagem do fogo de pastagens para florestas. As localizações candidatas estão sendo compartilhadas com o MapBiomas. A fonte não anuncia a inclusão global desses dados experimentais no FIRMS; informa que detecções Landsat nele ainda se limitam à América do Norte.",
       "tags": [
-        "copernicus",
-        "sentinel-1",
-        "ascat",
-        "umidade-do-solo",
-        "agricultura",
-        "irrigacao",
-        "seca",
-        "dados-abertos",
+        "nasa",
+        "amazonia",
+        "para",
+        "incendios-florestais",
+        "viirs",
+        "landsat",
+        "sentinel-2",
+        "hls",
+        "mapbiomas",
+        "sensoriamento-remoto",
+        "monitoramento"
+      ],
+      "title": "NASA identifica focos candidatos de incêndios sob a copa no oeste do Pará",
+      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "why_it_matters": "Mostra limite operacional de alertas térmicos padrão em floresta tropical e caminho concreto para triagem complementar de fogo. Uso nos projetos relacionados é inferência, não adoção anunciada."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-b5611521b9ab31f5",
+      "published": "2026-12-08 11:02 ET (16:02 UTC, conforme [comunicado distribuído pela empresa](https://www.prnewswire.com/news-releases/lytx-intelligence-suite-debuts-with-custom-detection-builder-letting-fleets-create-their-own-video-ai-detections-302960191.html)); dentro da janela móvel de 24 horas.",
+      "source": "Lytx — Intelligence Suite e Custom Detection Builder",
+      "source_meta": {
+        "domain": "www.lytx.com"
+      },
+      "summary": "A Lytx anunciou a Intelligence Suite para gestão de frotas. O Custom Detection Builder permite definir, em linguagem natural, perguntas binárias sobre o vídeo de câmeras embarcadas, associá-las a eventos como ignição e geofencing, escolher câmera, testar em um veículo e receber notificações. A empresa também apresentou um agente que recomenda prioridades de treinamento de motoristas, um assistente para consultas operacionais e um servidor MCP para conectar ferramentas de IA aos dados da frota.\n\nA fonte descreve capacidades anunciadas, sem métricas independentes de precisão ou redução de acidentes para essas funções. A triagem proposta mantém revisão humana das recomendações de coaching; a nota não comprova implantação nos projetos cadastrados.",
+      "tags": [
+        "lytx",
+        "logistica",
+        "frotas",
+        "visao-computacional",
+        "video-ia",
+        "agentes-ia",
+        "mcp",
+        "geofencing",
+        "seguranca-operacional",
         "lancamento"
       ],
-      "title": "Copernicus amplia dados de umidade do solo para cobertura global",
-      "url": "https://dataspace.copernicus.eu/news/2026-12-7-surface-roots-copernicus-expands-soil-moisture-monitoring-worldwide",
-      "why_it_matters": "Nova série global para avaliar seca, irrigação e estresse hídrico em culturas. Projetos cadastrados são oportunidades de teste, não usuários anunciados."
+      "title": "Lytx lança detecções de vídeo configuráveis por linguagem natural para frotas",
+      "url": "https://www.lytx.com/news-events/press-release/2026/lytx-intelligence-suite",
+      "why_it_matters": "Abre padrão de detecções visuais específicas por operação e integração de telemetria com agentes. Pode orientar avaliação em logística florestal e rodoviária; aplicação local é inferência."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-7379637ce7471e73",
-      "published": "2026-12-08 01:00 ET (06:00 UTC), dentro da janela móvel de 24 horas.",
-      "source": "EarthDaily Analytics — implantação da Production Intelligence na Ucrânia",
+      "edition_at": "2026-12-09T07:28:00-03:00",
+      "edition_date": "2026-12-09",
+      "id": "radar-e0541c653f0adac9",
+      "published": "2026-12-08 08:15 ET (13:15 UTC, conforme [distribuição do comunicado pela empresa](https://www.globenewswire.com/news-release/2026/12/08/3417190/0/en/weatherford-to-acquire-inflowcontrol-adding-highly-differentiated-capital-light-production-enhancement-technology.html)); dentro da janela móvel de 24 horas.",
+      "source": "Weatherford — acordo definitivo de aquisição da InflowControl",
       "source_meta": {
-        "domain": "www.globenewswire.com"
+        "domain": "www.weatherford.com"
       },
-      "summary": "A EarthDaily anunciou que sua Production Intelligence passou a fornecer ao Ministério de Política Agrária e Alimentação da Ucrânia estimativas independentes de área cultivada, produtividade e produção. A cobertura declarada inclui trigo de inverno, cevada de inverno e primavera, colza, milho e girassol em 24 oblasts e na Crimeia. O sistema combina imagens de satélite, meteorologia, identificação de culturas por IA, modelagem de rendimento e revisão por analistas, inclusive em áreas onde levantamentos de campo são inviáveis.\n\nSegundo a empresa, a classificação de culturas em 2026 concordou com 92% de 1.115 verificações de campo em 20 oblasts; mapas de 2023–2025 alcançaram o mesmo índice em 3.688 verificações. O projeto tem apoio do programa francês FASEP. Maior frequência de monitoramento com a constelação própria é expectativa para 2027, não capacidade já comprovada nessa implantação.",
+      "summary": "A Weatherford anunciou acordo definitivo para adquirir a norueguesa InflowControl. Suas válvulas autônomas AICV são instaladas ao longo da seção produtora do poço e restringem água ou gás indesejados por zona, sem linhas de controle, energia externa ou intervenção, enquanto outras zonas continuam produzindo. Segundo as empresas, a tecnologia já foi implantada em poços novos e projetos de adaptação em mais de 20 países.\n\nA transação ainda depende de condições de fechamento e aprovações; a previsão é concluí-la no primeiro trimestre de 2027. Os benefícios econômicos e a expansão global citados no comunicado são expectativas, não resultados da aquisição já realizados. Termos financeiros não foram divulgados.",
       "tags": [
-        "earthdaily",
-        "ucrania",
-        "graos",
-        "agricultura",
-        "sensoriamento-remoto",
-        "ia",
-        "estimativa-de-safra",
-        "validacao-de-campo",
-        "implantacao"
-      ],
-      "title": "EarthDaily implanta estimativas de culturas e safra em escala nacional na Ucrânia",
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3416913/0/en/earthdaily-deploys-satellite-based-production-intelligence-at-national-scale-in-ukraine.html",
-      "why_it_matters": "Caso operacional de integração entre observação da Terra, IA e validação de campo para planejamento de grãos e logística agrícola. Aplicação em projetos brasileiros é inferência técnica."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-649de7ac34651927",
-      "published": "2026-12-07 13:36 ET (18:36 UTC, conforme [distribuição do comunicado pela empresa](https://www.prnewswire.com/news/boardwalk-pipeline-partners%2C-lp/)); dentro da janela móvel de 24 horas.",
-      "source": "Boardwalk Pipelines — decisão de investimento no Borealis e chamada de capacidade",
-      "source_meta": {
-        "domain": "bwpipelines.com"
-      },
-      "summary": "A Boardwalk Pipelines tomou a decisão final de investimento para a fase inicial Market Leg do projeto Borealis, da Texas Gas Transmission. A empresa informa contratos de 20 anos com vários carregadores para mais de 400 milhões de pés cúbicos por dia de capacidade firme. A fase conectaria o hub de Lebanon, Ohio, a mercados do Meio-Oeste e Sudeste dos EUA por novos trechos paralelos a dutos existentes, melhorias de compressão e pontos de entrega.\n\nA entrada em serviço é meta para 1º de dezembro de 2029 e depende de aprovações regulatórias. A capacidade potencial de 1,75 bilhão de pés cúbicos por dia corresponde a expansão sujeita à demanda. Em separado, a Boardwalk abriu chamada vinculante para a expansão de armazenamento Midland, que poderia adicionar até 300 mil MMBtu/d de retirada, com meta de operação em 2030; essa expansão não está aprovada como capacidade já disponível.",
-      "tags": [
-        "boardwalk",
+        "weatherford",
+        "inflowcontrol",
         "oleo-e-gas",
-        "gas-natural",
-        "gasodutos",
-        "armazenamento",
-        "capacidade",
-        "investimento",
-        "parceria"
+        "pocos",
+        "controle-de-fluxo",
+        "valvulas-autonomas",
+        "aquisicao",
+        "tecnologia-operacional"
       ],
-      "title": "Boardwalk aprova primeira fase do gasoduto Borealis com contratos de longo prazo",
-      "url": "https://bwpipelines.com/press/boardwalk-reaches-final-investment-decision-and-announces-open-seasons-on-borealis-and-midland-storage-projects-to-expand-energy-access-across-midwest-and-southeast",
-      "why_it_matters": "Investimento contratado em transporte de gás fornece caso de planejamento de corredor, capacidade e armazenamento. Relação com dutos cadastrados é analogia setorial, não participação no projeto."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-d36bac5fbfe41f9b",
-      "published": "2026-12-07 17:52 ET (22:52 UTC), dentro da janela móvel de 24 horas.",
-      "source": "Lindian Resources — primeira produção de concentrado de monazita",
-      "source_meta": {
-        "domain": "www.prnewswire.com"
-      },
-      "summary": "A Lindian Resources informou ter produzido o primeiro concentrado de monazita da planta de beneficiamento do projeto de terras raras Kangankunde, no Malawi, em 7 de dezembro. O minério passou pelo circuito completo de britagem, moagem, separação gravítica e separação magnética. Trata-se de marco de produção inicial, não de operação estabilizada na capacidade nominal.\n\nA empresa diz que a produção da primeira fase está alocada entre parceiros de compra e sua unidade de processamento SARECO, no Cazaquistão. O primeiro embarque comercial é planejado para janeiro de 2027; receita e aumento da produção permanecem expectativas, sem resultado realizado no anúncio.",
-      "tags": [
-        "lindian",
-        "mineracao",
-        "terras-raras",
-        "monazita",
-        "beneficiamento",
-        "malawi",
-        "producao-inicial",
-        "implantacao"
-      ],
-      "title": "Lindian produz primeiro concentrado de monazita no projeto Kangankunde",
-      "url": "https://www.prnewswire.com/news-releases/lindian-becomes-a-rare-earths-producer-with-first-monazite-concentrate-delivered-on-schedule-at-kangankunde-302959683.html",
-      "why_it_matters": "Início verificável de beneficiamento de terras raras fora da China, relevante para acompanhar cadeias minerais. Não há vínculo direto anunciado com projetos cadastrados."
+      "title": "Weatherford firma acordo para adquirir tecnologia de controle autônomo de fluxo em poços",
+      "url": "https://www.weatherford.com/investor-relations/investor-news-and-events/news/news-article/?ItemID=19036",
+      "why_it_matters": "Sinal de escala potencial para controle autônomo de água e gás em poços maduros. Relevante ao setor de óleo e gás, sem vínculo direto anunciado com projetos cadastrados."
     }
   ],
   "methodology": {
