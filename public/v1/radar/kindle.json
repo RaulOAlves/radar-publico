@@ -1,8 +1,165 @@
 {
-  "edition_date": "2026-12-09",
-  "edition_id": "radar-2026-12-09T07:28:00-03:00",
-  "generated_at": "2026-12-09T07:28:00-03:00",
+  "edition_date": "2026-12-10",
+  "edition_id": "radar-2026-12-10T07:28:00-03:00",
+  "generated_at": "2026-12-10T07:28:00-03:00",
   "items": [
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-10T07:28:00-03:00",
+      "edition_date": "2026-12-10",
+      "id": "radar-7a6505e7eda8d851",
+      "published": "2026-12-09 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Esri Trust Center — vulnerabilidade NemesIIS, CVE-2026-142748",
+      "source_meta": {
+        "domain": "www.esri.com"
+      },
+      "summary": "A Esri alertou para a CVE-2026-142748, falha crítica no ASP.NET clássico sobre .NET Framework exposto via IIS, com exploração em campo reportada. Para clientes que usam ArcGIS .NET Web Adaptor, recomenda aplicar imediatamente a correção de segurança da Microsoft ao IIS ou, se isso não for possível, mitigar temporariamente com WAF. O Web Adaptor da Esri usa ASP.NET Core 8 ou 10 e não exige patch próprio da Esri; o risco apontado está no IIS subjacente.\n\nA Esri afirma que ArcGIS Online, Pro e Drone2Map não são afetados. O suporte opcional a extensões .NET do ArcGIS Server também usa .NET Core e não requer patch da Esri. A nota não determina se alguma implantação específica dos projetos cadastrados está vulnerável.",
+      "tags": [
+        "esri",
+        "arcgis-enterprise",
+        "web-adaptor",
+        "iis",
+        "aspnet",
+        "cve-2026-142748",
+        "seguranca",
+        "patch"
+      ],
+      "title": "Esri orienta correção do IIS para ArcGIS .NET Web Adaptor diante de CVE crítica",
+      "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/nemesiis-asp-net-on-net-framework-vulnerability",
+      "why_it_matters": "Exige checar servidores IIS e aplicar correção em ambientes ArcGIS Enterprise com Web Adaptor, sem confundir a falha da infraestrutura Microsoft com uma falha própria do produto Esri."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-10T07:28:00-03:00",
+      "edition_date": "2026-12-10",
+      "id": "radar-4c4af2f7b88d62ce",
+      "image": "https://opengraph.githubassets.com/8f6717cbf4b22026866eaf8137e78499536915000cd2fee73acb7136dce87b4c/anthropics/claude-code/releases/tag/v2.1.341",
+      "published": "2026-12-09 20:25 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — release Claude Code v2.1.341",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "O Claude Code 2.1.341 adiciona `customHeadersHelper`, configuração para executar comando que fornece cabeçalhos HTTP a gateways de modelos que exigem tokens de curta duração. O release corrige servidores MCP remotos que pediam nova autenticação após uso em várias sessões, além de respostas perdidas a perguntas do servidor.\n\nTambém corrige tarefas agendadas disparadas em múltiplas sessões ou que deixavam de rodar após reinício de sessão em segundo plano. Outras correções evitam repetição do primeiro prompt ou de chamadas de ferramenta depois do reinício. São correções de comportamento do Claude Code, não garantia de entrega de qualquer rotina externa.",
+      "tags": [
+        "anthropic",
+        "claude-code",
+        "mcp",
+        "agentes-ia",
+        "tarefas-agendadas",
+        "gateway",
+        "autenticacao",
+        "release"
+      ],
+      "title": "Claude Code 2.1.341 corrige tarefas agendadas e autenticação MCP",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "why_it_matters": "Reduz falhas de autenticação e duplicação de execução em agentes com MCP e rotinas recorrentes. Aderência aos projetos relacionados é hipótese técnica."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-10T07:28:00-03:00",
+      "edition_date": "2026-12-10",
+      "id": "radar-ef488c591331a9f8",
+      "image": "https://opengraph.githubassets.com/ba1ce288d7fa933f905d8dc4fd94a3768e324fa52d5038c9050449be8c245a36/openai/openai-agents-python/releases/tag/v0.27.0",
+      "published": "2026-12-09 18:22 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "OpenAI — release Agents SDK Python v0.27.0",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "O OpenAI Agents SDK Python 0.27.0 inclui identificador de chamada de ferramenta nos eventos de início e fim do Realtime e permite que processadores de tracing recebam IDs de chamadas de ferramentas mediante adesão. A versão mantém sessões HTTP de MCP utilizáveis após redirecionamento para a mesma origem e corrige fechamento de conexões MCP em tentativas subsequentes.\n\nEntre as correções de segurança, dados da requisição deixam de aparecer em erros de transporte MCP, detalhes da exceção são omitidos de avisos de inicialização e cargas de provedores mistos ou falhas tratadas de ferramentas passam por redação nos logs. Trata-se da linha estável 0.27.0, distinta das prévias v1 alpha noticiadas antes.",
+      "tags": [
+        "openai",
+        "agents-sdk",
+        "python",
+        "mcp",
+        "realtime",
+        "tracing",
+        "observabilidade",
+        "seguranca",
+        "release"
+      ],
+      "title": "Agents SDK Python 0.27.0 melhora rastreio de ferramentas e protege erros MCP",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+      "why_it_matters": "IDs por chamada facilitam auditoria de agentes; menor exposição em logs e reconexões mais estáveis ajudam integrações MCP em produção."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-10T07:28:00-03:00",
+      "edition_date": "2026-12-10",
+      "id": "radar-8841023204f60343",
+      "image": "https://www.slb.com/-/media/images/newsroom/press-release/2026-1209-electris-hero.jpg",
+      "published": "2026-12-09 (horário/fuso não informados na fonte primária; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "SLB — controle elétrico de reservatório no campo de Búzios",
+      "source_meta": {
+        "domain": "www.slb.com"
+      },
+      "summary": "A SLB e a Petrobras anunciaram detalhes da implantação de uma completação inteligente elétrica no campo de Búzios. É a primeira instalação submarina da válvula Electris HFR da SLB. Três válvulas de controle de intervalo e quatro sensores permanentes de fundo usam uma única linha elétrica, substituindo múltiplas linhas hidráulicas para monitorar e ajustar zonas do reservatório. Segundo a SLB, a válvula foi projetada para vazões de até 70 mil barris por dia e a instalação ocorreu em uma única descida, sem tempo improdutivo atribuído à operação de completação.\n\nA solução resulta de desenvolvimento conjunto iniciado em 2019. O comunicado de 9 de dezembro descreve uma implantação já realizada; não estabelece que a instalação tenha ocorrido nessa data. Ganhos futuros de produção, confiabilidade ou eficiência são objetivos declarados, não resultados medidos no anúncio.",
+      "tags": [
+        "slb",
+        "petrobras",
+        "oleo-e-gas",
+        "buzios",
+        "pre-sal",
+        "completacao-inteligente",
+        "controle-de-reservatorio",
+        "sensores",
+        "implantacao"
+      ],
+      "title": "SLB detalha completação elétrica submarina implantada pela Petrobras em Búzios",
+      "url": "https://www.slb.com/newsroom/press-release/2026/pr-2026-1209-slb-petrobras",
+      "why_it_matters": "Caso concreto de instrumentação e controle elétrico por zona no pré-sal, com arquitetura mais simples. Relevante para acompanhar automação de poços; não há vínculo anunciado com projetos cadastrados."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-10T07:28:00-03:00",
+      "edition_date": "2026-12-10",
+      "id": "radar-011e0f0cb6ba238b",
+      "published": "2026-12-09 (horário/fuso não informados no comunicado; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Lotte Global Logistics — comunicado oficial sobre transporte autônomo",
+      "source_meta": {
+        "domain": "lottegl.com"
+      },
+      "summary": "A Lotte Global Logistics anunciou o início de operação de transporte de carga com a startup Mars Auto. O plano usa um conjunto rodoviário autônomo de 35 toneladas para levar cargas superiores a 20 toneladas entre Incheon e Ulsan, em percurso de aproximadamente 800 km ida e volta, cinco dias por semana. A empresa informa que testou transporte de carga com a parceira desde 2023 numa rota de aproximadamente 720 km e que opera cinco veículos autônomos, incluindo o novo conjunto.\n\nA Lotte atribui aos testes anteriores ausência de acidentes e melhora média de 11,8% no consumo por distância; o comunicado não fornece metodologia independente nem prova que esses resultados se repetirão na nova rota. Expansão da frota e terminais dedicados são planos, não infraestrutura já implantada.",
+      "tags": [
+        "lotte",
+        "mars-auto",
+        "logistica",
+        "caminhao-autonomo",
+        "transporte-rodoviario",
+        "ia",
+        "carga-pesada",
+        "implantacao"
+      ],
+      "title": "Lotte inicia rota regular de carga com caminhão autônomo na Coreia do Sul",
+      "url": "https://lottegl.com/mobile/company/pr/view?field=&no=PR2026120949015&page=1&query=&type=PR",
+      "why_it_matters": "Passagem de testes para rota regular de carga pesada oferece referência operacional para logística de longa distância. Possível aplicação a corredores florestais é inferência, sem participação dos projetos cadastrados."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-10T07:28:00-03:00",
+      "edition_date": "2026-12-10",
+      "id": "radar-0a30facabbfcbc18",
+      "image": "https://dataspace.copernicus.eu/sites/default/files/styles/opengraph/public/media/images/2023-03/og_share.png?itok=zjtW85Fb",
+      "published": "2026-12-09 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Copernicus Data Space — notebook de conectividade com cubos vetoriais",
+      "source_meta": {
+        "domain": "dataspace.copernicus.eu"
+      },
+      "summary": "O Copernicus Data Space publicou um notebook operacional que usa openEO e cubos vetoriais para estudar conectividade de manchas de cobertura arbórea perto do porto de Antuérpia. O fluxo seleciona árvores num raster de uso da terra, converte pixels em polígonos, aplica função vetorial para filtrar manchas pequenas e identificar vizinhas por distância configurável, agrupa as conexões e exporta o resultado em GeoJSON.\n\nÉ demonstração de método com código reutilizável, não lançamento de nova capacidade da plataforma nem avaliação ecológica definitiva. Cobertura arbórea é apenas proxy de habitat; o exemplo não modela barreiras como estradas e água, qualidade do habitat ou deslocamento de espécies.",
+      "tags": [
+        "copernicus",
+        "openeo",
+        "cubos-vetoriais",
+        "fragmentacao-florestal",
+        "conectividade",
+        "cobertura-arborea",
+        "geojson",
+        "sensoriamento-remoto",
+        "metodo-operacional"
+      ],
+      "title": "Copernicus publica fluxo openEO reproduzível para conectividade de fragmentos arbóreos",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-9-new-notebook-explore-habitat-connectivity-openeo-vector-cubes",
+      "why_it_matters": "Oferece base técnica replicável para testar fragmentação e conectividade em paisagens florestais. Transferência aos projetos brasileiros exige ajustar dados, escala e critérios ecológicos."
+    },
     {
       "confidence": "alta",
       "edition_at": "2026-12-09T07:28:00-03:00",
@@ -1147,157 +1304,6 @@
       "title": "ESA entrega demonstradores para triagem de pressões sobre aquíferos amazônicos",
       "url": "https://gda.esa.int/story/mapping-where-the-amazons-shared-groundwater-is-under-pressure/",
       "why_it_matters": "Fluxo verificável de integração entre sensores, mudança de cobertura florestal e interface de IA para priorizar monitoramento ambiental na Amazônia. Uso nos projetos cadastrados é possibilidade técnica, não implantação confirmada."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-26T10:36:00-03:00",
-      "edition_date": "2026-11-26",
-      "id": "radar-388c2a2ab8d290ea",
-      "published": "2026-11-25 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "AWS — Lambda durable functions e MicroVMs",
-      "source_meta": {
-        "domain": "aws.amazon.com"
-      },
-      "summary": "A AWS lançou em *developer preview* uma extensão que permite a Lambda durable functions executar tarefas em Lambda MicroVMs e gerenciar seu ciclo de vida. O fluxo pode manter checkpoints, tentar novamente tarefas que falharam e orquestrar múltiplas MicroVMs em paralelo; sessões de MicroVM compartilham arquivos e memória entre tarefas. A proposta cobre, entre outros usos, código não confiável ou gerado por agentes em ambientes isolados. Há SDKs de prévia para TypeScript e Python. A AWS alerta que o recurso ainda pode mudar e não deve ser usado em produção.",
-      "tags": [
-        "aws",
-        "lambda",
-        "microvm",
-        "agentes-ia",
-        "sandbox",
-        "orquestracao",
-        "developer-preview"
-      ],
-      "title": "AWS Lambda passa a orquestrar MicroVMs em fluxos duráveis",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/",
-      "why_it_matters": "Oferece arquitetura experimental para executar código de agentes com isolamento de VM e retomada de trabalhos longos. Antes de adoção operacional, esperar maturidade e validar custos, limites e controles de segurança."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-26T10:36:00-03:00",
-      "edition_date": "2026-11-26",
-      "id": "radar-9fbed2dccb2337c5",
-      "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
-      "published": "2026-11-25 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Google Cloud — release notes do BigQuery",
-      "source_meta": {
-        "domain": "docs.cloud.google.com"
-      },
-      "summary": "O Google Cloud disponibilizou, em caráter geral, conexões *cross-cloud* para consultar dados de AWS, Azure e Salesforce Data 360 a partir de todas as regiões do BigQuery. A nota informa que essas conexões oferecem mais recursos que as conexões padrão baseadas em BigQuery Omni, mas não detalha nessa entrada os custos nem o desempenho de cada origem.",
-      "tags": [
-        "google-cloud",
-        "bigquery",
-        "multicloud",
-        "aws",
-        "azure",
-        "integracao-de-dados",
-        "ga"
-      ],
-      "title": "BigQuery habilita conexões analíticas multicloud em todas as regiões",
-      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#november_25_2026",
-      "why_it_matters": "Pode simplificar análises que cruzam dados operacionais e geoespaciais distribuídos entre nuvens. Ganho real depende de arquitetura, controles de acesso, transferência de dados e custo de consulta."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-26T10:36:00-03:00",
-      "edition_date": "2026-11-26",
-      "id": "radar-012bb046d1ab106f",
-      "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
-      "published": "2026-11-25 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Google Cloud — ciclo de vida da BigQuery Storage API",
-      "source_meta": {
-        "domain": "docs.cloud.google.com"
-      },
-      "summary": "A API `v1beta1` do BigQuery Storage foi depreciada e será desligada em 31 de agosto de 2027; chamadas ao endpoint antigo passarão a retornar `NOT_FOUND`. Desde 20 de novembro de 2026, o acesso já está restrito a projetos com uso registrado no período indicado pela nota. O Google orienta migrar para a API `v1`, compatível com a `v1beta1`, e atualizar conectores, SDKs ou chamadas gRPC diretas que ainda apontem para a versão beta.",
-      "tags": [
-        "google-cloud",
-        "bigquery",
-        "storage-api",
-        "api",
-        "migracao",
-        "ciclo-de-vida",
-        "pipeline-de-dados"
-      ],
-      "title": "BigQuery Storage API v1beta1 tem data de desligamento",
-      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes#november_25_2026",
-      "why_it_matters": "Pipelines de extração e integração que fixaram `v1beta1` podem falhar no prazo de desligamento. Convém inventariar dependências e testar a migração sem presumir que todos os clientes já usam `v1`."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-26T10:36:00-03:00",
-      "edition_date": "2026-11-26",
-      "id": "radar-6928ba3a8f2cda96",
-      "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
-      "published": "2026-11-26 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Google Cloud — release notes do Managed Service for Apache Airflow",
-      "source_meta": {
-        "domain": "docs.cloud.google.com"
-      },
-      "summary": "O Google Cloud disponibilizou no console uma verificação de upgrade conduzida pelo Managed Airflow Agent. Antes de selecionar nova versão de build ou imagem do ambiente, a ferramenta analisa quais mudanças as DAGs exigem para funcionar com a versão escolhida. A nota de lançamento não afirma que o agente aplica as alterações automaticamente nem que elimina a necessidade de testes de execução.",
-      "tags": [
-        "google-cloud",
-        "managed-airflow",
-        "agentes-ia",
-        "dags",
-        "upgrade",
-        "automacao",
-        "release"
-      ],
-      "title": "Google Managed Airflow adiciona verificação de upgrade por agente",
-      "url": "https://docs.cloud.google.com/composer/docs/release-notes#november_26_2026",
-      "why_it_matters": "Pode antecipar incompatibilidades em pipelines orquestrados por Airflow e reduzir risco de atualização. Relevância para projetos depende de usarem Managed Airflow no Google Cloud."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-25T07:31:00-03:00",
-      "edition_date": "2026-11-25",
-      "id": "radar-bbe6960ce28561b7",
-      "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Security__Identity.max-2500x2500.jpg",
-      "published": "2026-11-24 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Google Cloud — interfaces e controles para agentes no Workspace",
-      "source_meta": {
-        "domain": "cloud.google.com"
-      },
-      "summary": "O Google anunciou disponibilidade geral de servidores MCP remotos para Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat e Tasks, além do Workspace CLI para agentes locais e automações. Também apresentou o Cloud Agent Gateway para tráfego LLM, MCP e A2A, com verificação de identidades e políticas IAM. O adendo de ferramentas de IA do Workspace exige que agentes usem os servidores MCP ou o CLI, em vez das APIs REST tradicionais; a aplicação técnica começa em 1º de fevereiro de 2027. Agentes precisarão de IDs OAuth dedicados; a cobrança por cotas anunciadas começa em 1º de abril de 2027. Alguns controles adicionais, como aprovações temporárias e restrições ampliadas de acesso a dados, ainda são futuros.",
-      "tags": [
-        "google-workspace",
-        "google-cloud",
-        "mcp",
-        "agentes-ia",
-        "oauth",
-        "governanca",
-        "api",
-        "ciclo-de-vida"
-      ],
-      "title": "Google disponibiliza MCP do Workspace e define migração de agentes",
-      "url": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise",
-      "why_it_matters": "Integrações de agentes com arquivos, e-mail ou planilhas do Workspace precisam revisar interface, identidade, permissões e custos antes do prazo. A exigência não implica migração de aplicações tradicionais que usam REST sem atuar como agentes."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-11-25T07:31:00-03:00",
-      "edition_date": "2026-11-25",
-      "id": "radar-d1a8a8c302ae6a4a",
-      "image": "https://opengraph.githubassets.com/919324041eedcaf4a424c836139814d4046b4da5b938e45291280317bc14f2e0/anthropics/claude-code/releases/tag/v2.1.332",
-      "published": "2026-11-25 01:32, conforme página do GitHub (fuso não exibido; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Anthropic — release Claude Code v2.1.332",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "A versão adiciona, em beta, skills servidas por servidores MCP, identificadas como `server:skill` no menu de comandos. O novo evento de hook `PreSkillShellCommand` pode recusar comandos shell embutidos em uma skill ou comando durante seu carregamento. A release também corrige casos de servidores MCP por SSE que travavam após interrupção e reconexão do fluxo de eventos, além de congelamento quando um servidor local produzia saída excessiva.",
-      "tags": [
-        "anthropic",
-        "claude-code",
-        "mcp",
-        "skills",
-        "hooks",
-        "seguranca",
-        "agentes-ia",
-        "release"
-      ],
-      "title": "Claude Code 2.1.332 aceita skills MCP e reforça controle de shell",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-      "why_it_matters": "Amplia distribuição de capacidades de agentes por MCP, mas aumenta a importância de revisar permissões e comandos de skills remotas. As correções reduzem falhas em integrações persistentes."
     }
   ],
   "methodology": {
@@ -1307,7 +1313,7 @@
   "metrics": {
     "high_confidence": 50,
     "signals": 50,
-    "sources": 23
+    "sources": 25
   },
   "schema_version": "1.0",
   "scope": "ultimas_50_publicacoes",

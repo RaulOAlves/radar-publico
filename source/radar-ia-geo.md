@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-09 07:28 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-10 07:28 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,78 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-10 07:28 BRT — Esri orienta correção do IIS para ArcGIS .NET Web Adaptor diante de CVE crítica
+
+- Fonte: [Esri Trust Center — vulnerabilidade NemesIIS, CVE-2026-142748](https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/nemesiis-asp-net-on-net-framework-vulnerability)
+- Publicado: 2026-12-09 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Esri alertou para a CVE-2026-142748, falha crítica no ASP.NET clássico sobre .NET Framework exposto via IIS, com exploração em campo reportada. Para clientes que usam ArcGIS .NET Web Adaptor, recomenda aplicar imediatamente a correção de segurança da Microsoft ao IIS ou, se isso não for possível, mitigar temporariamente com WAF. O Web Adaptor da Esri usa ASP.NET Core 8 ou 10 e não exige patch próprio da Esri; o risco apontado está no IIS subjacente.
+
+  A Esri afirma que ArcGIS Online, Pro e Drone2Map não são afetados. O suporte opcional a extensões .NET do ArcGIS Server também usa .NET Core e não requer patch da Esri. A nota não determina se alguma implantação específica dos projetos cadastrados está vulnerável.
+- Por que importa: Exige checar servidores IIS e aplicar correção em ambientes ArcGIS Enterprise com Web Adaptor, sem confundir a falha da infraestrutura Microsoft com uma falha própria do produto Esri.
+- Tags: #esri #arcgis-enterprise #web-adaptor #iis #aspnet #cve-2026-142748 #seguranca #patch
+- Relações: [[IMAC — Plataforma GIS]], [[NAVIS / GeoFramework]]
+- Confiança: alta
+
+### 2026-12-10 07:28 BRT — Claude Code 2.1.341 corrige tarefas agendadas e autenticação MCP
+
+- Fonte: [Anthropic — release Claude Code v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)
+- Publicado: 2026-12-09 20:25 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Claude Code 2.1.341 adiciona `customHeadersHelper`, configuração para executar comando que fornece cabeçalhos HTTP a gateways de modelos que exigem tokens de curta duração. O release corrige servidores MCP remotos que pediam nova autenticação após uso em várias sessões, além de respostas perdidas a perguntas do servidor.
+
+  Também corrige tarefas agendadas disparadas em múltiplas sessões ou que deixavam de rodar após reinício de sessão em segundo plano. Outras correções evitam repetição do primeiro prompt ou de chamadas de ferramenta depois do reinício. São correções de comportamento do Claude Code, não garantia de entrega de qualquer rotina externa.
+- Por que importa: Reduz falhas de autenticação e duplicação de execução em agentes com MCP e rotinas recorrentes. Aderência aos projetos relacionados é hipótese técnica.
+- Tags: #anthropic #claude-code #mcp #agentes-ia #tarefas-agendadas #gateway #autenticacao #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-10 07:28 BRT — Agents SDK Python 0.27.0 melhora rastreio de ferramentas e protege erros MCP
+
+- Fonte: [OpenAI — release Agents SDK Python v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
+- Publicado: 2026-12-09 18:22 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O OpenAI Agents SDK Python 0.27.0 inclui identificador de chamada de ferramenta nos eventos de início e fim do Realtime e permite que processadores de tracing recebam IDs de chamadas de ferramentas mediante adesão. A versão mantém sessões HTTP de MCP utilizáveis após redirecionamento para a mesma origem e corrige fechamento de conexões MCP em tentativas subsequentes.
+
+  Entre as correções de segurança, dados da requisição deixam de aparecer em erros de transporte MCP, detalhes da exceção são omitidos de avisos de inicialização e cargas de provedores mistos ou falhas tratadas de ferramentas passam por redação nos logs. Trata-se da linha estável 0.27.0, distinta das prévias v1 alpha noticiadas antes.
+- Por que importa: IDs por chamada facilitam auditoria de agentes; menor exposição em logs e reconexões mais estáveis ajudam integrações MCP em produção.
+- Tags: #openai #agents-sdk #python #mcp #realtime #tracing #observabilidade #seguranca #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-10 07:28 BRT — SLB detalha completação elétrica submarina implantada pela Petrobras em Búzios
+
+- Fonte: [SLB — controle elétrico de reservatório no campo de Búzios](https://www.slb.com/newsroom/press-release/2026/pr-2026-1209-slb-petrobras)
+- Publicado: 2026-12-09 (horário/fuso não informados na fonte primária; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A SLB e a Petrobras anunciaram detalhes da implantação de uma completação inteligente elétrica no campo de Búzios. É a primeira instalação submarina da válvula Electris HFR da SLB. Três válvulas de controle de intervalo e quatro sensores permanentes de fundo usam uma única linha elétrica, substituindo múltiplas linhas hidráulicas para monitorar e ajustar zonas do reservatório. Segundo a SLB, a válvula foi projetada para vazões de até 70 mil barris por dia e a instalação ocorreu em uma única descida, sem tempo improdutivo atribuído à operação de completação.
+
+  A solução resulta de desenvolvimento conjunto iniciado em 2019. O comunicado de 9 de dezembro descreve uma implantação já realizada; não estabelece que a instalação tenha ocorrido nessa data. Ganhos futuros de produção, confiabilidade ou eficiência são objetivos declarados, não resultados medidos no anúncio.
+- Por que importa: Caso concreto de instrumentação e controle elétrico por zona no pré-sal, com arquitetura mais simples. Relevante para acompanhar automação de poços; não há vínculo anunciado com projetos cadastrados.
+- Tags: #slb #petrobras #oleo-e-gas #buzios #pre-sal #completacao-inteligente #controle-de-reservatorio #sensores #implantacao
+- Relações: nenhuma
+- Confiança: alta
+
+### 2026-12-10 07:28 BRT — Lotte inicia rota regular de carga com caminhão autônomo na Coreia do Sul
+
+- Fonte: [Lotte Global Logistics — comunicado oficial sobre transporte autônomo](https://lottegl.com/mobile/company/pr/view?field=&no=PR2026120949015&page=1&query=&type=PR)
+- Publicado: 2026-12-09 (horário/fuso não informados no comunicado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Lotte Global Logistics anunciou o início de operação de transporte de carga com a startup Mars Auto. O plano usa um conjunto rodoviário autônomo de 35 toneladas para levar cargas superiores a 20 toneladas entre Incheon e Ulsan, em percurso de aproximadamente 800 km ida e volta, cinco dias por semana. A empresa informa que testou transporte de carga com a parceira desde 2023 numa rota de aproximadamente 720 km e que opera cinco veículos autônomos, incluindo o novo conjunto.
+
+  A Lotte atribui aos testes anteriores ausência de acidentes e melhora média de 11,8% no consumo por distância; o comunicado não fornece metodologia independente nem prova que esses resultados se repetirão na nova rota. Expansão da frota e terminais dedicados são planos, não infraestrutura já implantada.
+- Por que importa: Passagem de testes para rota regular de carga pesada oferece referência operacional para logística de longa distância. Possível aplicação a corredores florestais é inferência, sem participação dos projetos cadastrados.
+- Tags: #lotte #mars-auto #logistica #caminhao-autonomo #transporte-rodoviario #ia #carga-pesada #implantacao
+- Relações: [[Suzano — Rotas e logística]]
+- Confiança: alta
+
+### 2026-12-10 07:28 BRT — Copernicus publica fluxo openEO reproduzível para conectividade de fragmentos arbóreos
+
+- Fonte: [Copernicus Data Space — notebook de conectividade com cubos vetoriais](https://dataspace.copernicus.eu/news/2026-12-9-new-notebook-explore-habitat-connectivity-openeo-vector-cubes) e [código no repositório openEO](https://github.com/Open-EO/openeo-community-examples/blob/main/python/30_openeo-processing/vector-cube-udf/vector-cube-for-habitat-connectivity.ipynb)
+- Publicado: 2026-12-09 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Copernicus Data Space publicou um notebook operacional que usa openEO e cubos vetoriais para estudar conectividade de manchas de cobertura arbórea perto do porto de Antuérpia. O fluxo seleciona árvores num raster de uso da terra, converte pixels em polígonos, aplica função vetorial para filtrar manchas pequenas e identificar vizinhas por distância configurável, agrupa as conexões e exporta o resultado em GeoJSON.
+
+  É demonstração de método com código reutilizável, não lançamento de nova capacidade da plataforma nem avaliação ecológica definitiva. Cobertura arbórea é apenas proxy de habitat; o exemplo não modela barreiras como estradas e água, qualidade do habitat ou deslocamento de espécies.
+- Por que importa: Oferece base técnica replicável para testar fragmentação e conectividade em paisagens florestais. Transferência aos projetos brasileiros exige ajustar dados, escala e critérios ecológicos.
+- Tags: #copernicus #openeo #cubos-vetoriais #fragmentacao-florestal #conectividade #cobertura-arborea #geojson #sensoriamento-remoto #metodo-operacional
+- Relações: [[IMAC — Plataforma GIS]], [[Amaggi — Monitoramento de desmatamento]]
+- Confiança: alta
 
 ### 2026-12-09 07:28 BRT — ArcGIS Drone2Map 2026.2 integra LiDAR, nuvem e calibração térmica
 
