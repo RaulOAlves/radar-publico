@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-10 07:28 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-11 15:36 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,66 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-11 15:36 BRT — AgentCore passa a acompanhar classes recorrentes de falhas em agentes
+
+- Fonte: [AWS — Continuous Insights no Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/)
+- Publicado: 2026-12-10 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A AWS anunciou Continuous Insights, nova capacidade do AgentCore Optimization que agrupa falhas de sessões avaliadas em categorias com nome e ID persistentes. À medida que outras sessões chegam, a ferramenta associa ocorrências a categorias existentes ou identifica padrões novos, permitindo acompanhar frequência e verificar se mudanças em prompt, modelo ou ferramenta reduziram a falha visada.
+
+  Para ativar, a organização precisa configurar o avaliador Failure Analysis na avaliação online e habilitar o Agent Insight Store por conta e região com `UpdateAgentInsightStore`. O armazenamento começa desativado e pode usar chave gerenciada pelo cliente. A AWS informa que não há cobrança adicional pelos insights no lançamento; a avaliação das sessões continua sujeita aos custos próprios. O caso de seguro do artigo é demonstração, não implantação em projeto cadastrado.
+- Por que importa: Dá rastreabilidade longitudinal a falhas de agentes que usam ferramentas e dados GIS, evitando depender de revisão manual de sessões isoladas. A relação com projetos é inferência técnica.
+- Tags: #aws #bedrock #agentcore #agentes-ia #avaliacao #observabilidade #falhas #custos #lancamento
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-11 15:35 BRT — Codex 0.177.0 integra plugins no Cloud e telemetria por gateway gerenciado
+
+- Fonte: [OpenAI — release Codex 0.177.0](https://github.com/openai/codex/releases/tag/rust-v0.177.0)
+- Publicado: 2026-12-11 00:32 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A versão estável 0.177.0 permite buscar plugins ChatGPT instalados com `/plugins` no Codex Cloud e mencioná-los por autocompletar. Também adiciona exportação de sinais OpenTelemetry por gateway gerenciado usando credenciais existentes. Na interface, a navegação entre conversas, chats laterais e tarefas do Command Center preserva saída ao vivo e estado do editor.
+
+  O release corrige exposição de argumentos de shell e patch controlados por hooks em metadados enviados ao modelo e preserva proteções do sandbox para metadados do workspace ao retomar workers. O patch 0.177.1 apareceu depois, mas sua página não traz notas técnicas suficientes para tratá-lo como sinal separado.
+- Por que importa: Integração de plugins e telemetria facilita operar e auditar agentes em fluxos geoespaciais; correções reduzem risco de vazamento por hooks. Aplicação nos projetos é inferência técnica.
+- Tags: #openai #codex #plugins #agentes-ia #cloud #opentelemetry #gateway #sandbox #seguranca #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-11 15:35 BRT — Claude Code 2.1.345 retoma workflows e reforça controle de agentes
+
+- Fonte: [Anthropic — release Claude Code v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)
+- Publicado: 2026-12-10 22:04 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Claude Code 2.1.345 permite retomar workflows interrompidos ou falhos em `/workflows` sem executar novamente agentes já concluídos. Adiciona login corporativo por Workforce Identity no Vertex AI e Microsoft Entra ID no Foundry, além de configuração gerenciada para que só administradores excluam comandos do sandbox. A telemetria passa a identificar modelo canônico, custo e tamanho de contexto por solicitação.
+
+  O release corrige tarefas agendadas cujos subagentes recebiam a tarefa inteira em vez da parte delegada, sessões de MCP local que demoravam a voltar após mudança de configuração e falhas de execução paralela em repositórios com `git status` lento. Algumas mudanças em políticas de sandbox podem restringir comandos ou impedir inicialização quando a configuração gerenciada é inválida; administradores devem revisá-las antes de atualizar.
+- Por que importa: Retomada sem repetir trabalho e isolamento correto de subagentes aumentam confiabilidade de automações; mudanças de sandbox exigem checagem operacional.
+- Tags: #anthropic #claude-code #workflows #subagentes #tarefas-agendadas #mcp #sandbox #telemetria #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-11 15:35 BRT — Earth Engine incorpora GEDI v3 para altura e estrutura vertical de copas
+
+- Fonte: [Google Earth Engine — notas de 10/12](https://developers.google.com/earth-engine/docs/release-notes), [catálogo GEDI L2A v3](https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_A_003) e [catálogo GEDI L2B v3](https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_B_003)
+- Publicado: 2026-12-10 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Earth Engine adicionou ao catálogo as coleções vetoriais GEDI v3 L2A e L2B e seus índices. O L2A reúne métricas de altura relativa e topo da copa; o L2B traz cobertura e perfil vertical da vegetação. As amostras do lidar espacial GEDI têm pegada média de cerca de 25 m, com cobertura entre 51,6° S e 51,6° N.
+
+  A versão 3 melhora geolocalização e consistência de altitude, uniformiza indicadores de qualidade e corrige métricas de onda e de cobertura. As páginas indicam que rasters mensais L2A/L2B ainda estão previstos para 2027; não são parte desta adição. Como são amostras por pegada, uso em talhão ou inventário local exige filtragem de qualidade e validação de campo.
+- Por que importa: Disponibiliza estrutura de copa atualizada para cruzar com LiDAR aéreo, monitoramento florestal e estimativas de biomassa. Relação com projetos é oportunidade de teste, não implantação anunciada.
+- Tags: #google-earth-engine #gedi #lidar #florestal #altura-de-copa #perfil-vertical #biomassa #dados-abertos #release
+- Relações: [[Bracell — POC RGB + LiDAR]], [[Eucatex — Monitoramento de vigor florestal]], [[Klabin — IA]]
+- Confiança: alta
+
+### 2026-12-11 15:35 BRT — GEM-15 v1.1 disponibiliza modelos de superfície e terreno a 15 m no Earth Engine
+
+- Fonte: [Google Earth Engine — catálogo GEM-15 v1.1](https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_gem-15_v1_1) e [notas de 10/12](https://developers.google.com/earth-engine/docs/release-notes)
+- Publicado: adição ao catálogo em 2026-12-10 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O catálogo do Earth Engine passou a listar o GEM-15 v1.1, produto experimental quase global de modelos digitais de superfície (DSM) e de terreno (DTM) com pixels de 15 m, produzido pelo Google Research a partir de estéreo óptico. A versão 1.1 combina Sentinel-1, NISAR e GEDI no modelo que estima terreno sob a vegetação, reduz artefatos em florestas e inclui bandas de percentis e variação de altitude dentro do pixel. A referência vertical é EGM2008.
+
+  O conjunto integra o catálogo de publicadores e não é gerido diretamente pela equipe Earth Engine. A documentação relata lacunas em partes da Amazônia, erros residuais sob copa densa e possíveis deslocamentos verticais frente ao LiDAR aéreo; resultados de engenharia exigem controle local. Imagens de origem também foram adquiridas em anos diferentes, não constituindo retrato instantâneo de 2026.
+- Por que importa: Nova base para triagem de terreno, drenagem, estradas e altura de copa onde não há LiDAR aéreo; caráter experimental impede uso sem validação em projeto executivo.
+- Tags: #google-earth-engine #gem-15 #modelo-digital-de-terreno #dsm #dtm #lidar #sar #florestal #estradas #dados-experimentais
+- Relações: [[Bracell — GeoIA Estradas]], [[GeoNext — LiDAR e rodovias]], [[Itaminas — Monitoramento geotécnico]]
+- Confiança: alta
 
 ### 2026-12-10 07:28 BRT — Esri orienta correção do IIS para ArcGIS .NET Web Adaptor diante de CVE crítica
 
