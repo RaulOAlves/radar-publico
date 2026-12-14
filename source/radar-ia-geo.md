@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-11 15:36 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-14 07:34 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,30 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-14 07:34 BRT — Dialogflow CX remove credenciais brutas de exportações de agentes e ferramentas
+
+- Fonte: [Google Cloud — notas de versão do Dialogflow CX de 14/12](https://docs.cloud.google.com/dialogflow/docs/release-notes)
+- Publicado: 2026-12-14 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A partir de 14 de dezembro, o Dialogflow CX deixa de incluir chaves de API, segredos OAuth, bearer tokens, senhas e cabeçalhos estáticos de autorização em exportações de agentes, fluxos, playbooks e ferramentas. A importação de playbooks também remove credenciais brutas incorporadas, inclusive em arquivos exportados antes dessa data; referências ao Secret Manager e determinados parâmetros dinâmicos permanecem. Em ferramentas OAuth importadas, o `client_id` precisa ser inserido novamente.
+
+  O Google recomenda migrar autenticação de webhooks e ferramentas OpenAPI para Secret Manager, revisar exportações antigas e rotacionar credenciais que possam ter sido expostas. No mesmo release, conexões bidirecionais de agentes virtuais passam de 15 para até 30 minutos, enquanto funções de concatenação e substituição ganham limite de saída de 1 milhão de caracteres; fluxos acima desse limite falham.
+- Por que importa: Muda backup, restauração e portabilidade de agentes conectados a APIs corporativas. Revisar segredos e testes de importação evita vazamentos antigos e integrações quebradas; relação com projetos é inferência técnica.
+- Tags: #google-cloud #dialogflow-cx #agentes-ia #playbooks #webhooks #openapi #secret-manager #credenciais #seguranca #breaking-change
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-14 07:33 BRT — AgentCore pode processar avaliações e insights fora do Brasil a partir de São Paulo
+
+- Fonte: [AWS — inferência entre regiões para AgentCore Evaluations e Optimizations](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/evaluations-cross-region-inference.html) e [detalhes de regiões e controles](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/cross-region-inference.html)
+- Publicado: data/hora de publicação da documentação não informadas; mudança anunciada para 2026-12-14, sem horário/fuso de vigência. Inclusão da publicação na janela exata de 24 horas não confirmada.
+- Resumo: A AWS informa que, a partir de 14 de dezembro, solicitações do AgentCore Evaluations e do AgentCore Optimizations, incluindo Insights, iniciadas na região São Paulo (`sa-east-1`) podem enviar prompts e resultados para processamento em qualquer região comercial da AWS. Os dados armazenados permanecem na região de origem, e a transmissão ocorre de forma criptografada na rede da AWS.
+
+  Para avaliações que não possam usar inferência entre regiões, a documentação indica avaliadores personalizados, com controle da configuração de inferência e responsabilidade do cliente por disponibilidade de modelo e capacidade. A AWS informa que não há custo adicional pela inferência entre regiões e que logs do CloudWatch e CloudTrail não identificam a região onde ocorreu o processamento. A mudança não significa que todos os dados de agentes sejam transferidos; aplica-se às capacidades e requisições especificadas.
+- Por que importa: Projetos brasileiros com requisitos de residência ou auditoria devem revisar o uso de avaliadores e insights do AgentCore antes de presumir processamento restrito a São Paulo. Relação com projetos é inferência técnica, não uso anunciado.
+- Tags: #aws #bedrock #agentcore #agentes-ia #avaliacao #insights #inferencia-entre-regioes #residencia-de-dados #conformidade #seguranca #ciclo-de-vida
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
 
 ### 2026-12-11 15:36 BRT — AgentCore passa a acompanhar classes recorrentes de falhas em agentes
 

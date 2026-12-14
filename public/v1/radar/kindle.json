@@ -1,8 +1,64 @@
 {
-  "edition_date": "2026-12-11",
-  "edition_id": "radar-2026-12-11T15:36:00-03:00",
-  "generated_at": "2026-12-11T15:36:00-03:00",
+  "edition_date": "2026-12-14",
+  "edition_id": "radar-2026-12-14T07:34:00-03:00",
+  "generated_at": "2026-12-14T07:34:00-03:00",
   "items": [
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-14T07:34:00-03:00",
+      "edition_date": "2026-12-14",
+      "id": "radar-238e57e9ba351225",
+      "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
+      "published": "2026-12-14 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Google Cloud — notas de versão do Dialogflow CX de 14/12",
+      "source_meta": {
+        "domain": "docs.cloud.google.com"
+      },
+      "summary": "A partir de 14 de dezembro, o Dialogflow CX deixa de incluir chaves de API, segredos OAuth, bearer tokens, senhas e cabeçalhos estáticos de autorização em exportações de agentes, fluxos, playbooks e ferramentas. A importação de playbooks também remove credenciais brutas incorporadas, inclusive em arquivos exportados antes dessa data; referências ao Secret Manager e determinados parâmetros dinâmicos permanecem. Em ferramentas OAuth importadas, o `client_id` precisa ser inserido novamente.\n\nO Google recomenda migrar autenticação de webhooks e ferramentas OpenAPI para Secret Manager, revisar exportações antigas e rotacionar credenciais que possam ter sido expostas. No mesmo release, conexões bidirecionais de agentes virtuais passam de 15 para até 30 minutos, enquanto funções de concatenação e substituição ganham limite de saída de 1 milhão de caracteres; fluxos acima desse limite falham.",
+      "tags": [
+        "google-cloud",
+        "dialogflow-cx",
+        "agentes-ia",
+        "playbooks",
+        "webhooks",
+        "openapi",
+        "secret-manager",
+        "credenciais",
+        "seguranca",
+        "breaking-change"
+      ],
+      "title": "Dialogflow CX remove credenciais brutas de exportações de agentes e ferramentas",
+      "url": "https://docs.cloud.google.com/dialogflow/docs/release-notes",
+      "why_it_matters": "Muda backup, restauração e portabilidade de agentes conectados a APIs corporativas. Revisar segredos e testes de importação evita vazamentos antigos e integrações quebradas; relação com projetos é inferência técnica."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-14T07:33:00-03:00",
+      "edition_date": "2026-12-14",
+      "id": "radar-a266aff47a87c6b8",
+      "published": "data/hora de publicação da documentação não informadas; mudança anunciada para 2026-12-14, sem horário/fuso de vigência. Inclusão da publicação na janela exata de 24 horas não confirmada.",
+      "source": "AWS — inferência entre regiões para AgentCore Evaluations e Optimizations",
+      "source_meta": {
+        "domain": "docs.aws.amazon.com"
+      },
+      "summary": "A AWS informa que, a partir de 14 de dezembro, solicitações do AgentCore Evaluations e do AgentCore Optimizations, incluindo Insights, iniciadas na região São Paulo (`sa-east-1`) podem enviar prompts e resultados para processamento em qualquer região comercial da AWS. Os dados armazenados permanecem na região de origem, e a transmissão ocorre de forma criptografada na rede da AWS.\n\nPara avaliações que não possam usar inferência entre regiões, a documentação indica avaliadores personalizados, com controle da configuração de inferência e responsabilidade do cliente por disponibilidade de modelo e capacidade. A AWS informa que não há custo adicional pela inferência entre regiões e que logs do CloudWatch e CloudTrail não identificam a região onde ocorreu o processamento. A mudança não significa que todos os dados de agentes sejam transferidos; aplica-se às capacidades e requisições especificadas.",
+      "tags": [
+        "aws",
+        "bedrock",
+        "agentcore",
+        "agentes-ia",
+        "avaliacao",
+        "insights",
+        "inferencia-entre-regioes",
+        "residencia-de-dados",
+        "conformidade",
+        "seguranca",
+        "ciclo-de-vida"
+      ],
+      "title": "AgentCore pode processar avaliações e insights fora do Brasil a partir de São Paulo",
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/evaluations-cross-region-inference.html",
+      "why_it_matters": "Projetos brasileiros com requisitos de residência ou auditoria devem revisar o uso de avaliadores e insights do AgentCore antes de presumir processamento restrito a São Paulo. Relação com projetos é inferência técnica, não uso anunciado."
+    },
     {
       "confidence": "alta",
       "edition_at": "2026-12-11T15:36:00-03:00",
@@ -1257,59 +1313,6 @@
       "title": "ANM usa imagens e dados de CFEM para triagem de lavra irregular",
       "url": "https://www.gov.br/anm/pt-br/assuntos/noticias/fiscalizacao-arrecadacao-e-geoinformacao-unem-forcas-contra-2018esquentamento2019",
       "why_it_matters": "Implantação pública de triagem geoespacial que cruza observação da Terra e dados administrativos para priorizar fiscalização mineral. O método pode inspirar projetos de GeoIA e fiscalização; não indica uso por clientes cadastrados."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-02T07:32:00-03:00",
-      "edition_date": "2026-12-02",
-      "id": "radar-36985811c3f4b57c",
-      "image": "https://agencia.petrobras.com.br/o/adaptive-media/image/14205233/Thumbnail-300x300/image",
-      "published": "2026-12-01 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Agência Petrobras — cooperação com IIS para restauração ecológica",
-      "source_meta": {
-        "domain": "agencia.petrobras.com.br"
-      },
-      "summary": "A Petrobras assinou termo de cooperação com o Instituto Internacional para Sustentabilidade (IIS) e destinou R$ 59,7 milhões ao Programa de Inteligência Natural para pesquisa em restauração ecológica. A iniciativa prevê experimentos em até 5 mil hectares de Mata Atlântica e Amazônia, dos quais cerca de mil hectares estarão associados à parceria Petrobras–IIS. Entre as tecnologias que poderão ser testadas estão imagens de satélite e drones para caracterização e monitoramento, drones para semeadura e robôs para apoiar o plantio.\n\nO plano inclui base padronizada de dados ecológicos, ambientais e operacionais, mapas de vulnerabilidade climática e conectividade ecológica, priorização espacial da restauração e um sistema de monitoramento com gêmeo digital. São entregas e testes previstos; a fonte não apresenta resultados de desempenho ou implantação concluída dessas ferramentas.",
-      "tags": [
-        "petrobras",
-        "restauracao-ecologica",
-        "florestal",
-        "amazonia",
-        "mata-atlantica",
-        "sensoriamento-remoto",
-        "drones",
-        "gemeo-digital",
-        "priorizacao-espacial",
-        "pdi"
-      ],
-      "title": "Petrobras e IIS firmam P&D de restauração com monitoramento geoespacial",
-      "url": "https://agencia.petrobras.com.br/w/inovacao/petrobras-investe-cerca-de-r-60-milh%C3%B5es-em-ci%C3%AAncia-e-tecnologia-para-avan%C3%A7ar-na-restaura%C3%A7%C3%A3o-ecol%C3%B3gica-no-brasil",
-      "why_it_matters": "Parceria financiada para testar integração de sensoriamento remoto, dados de campo e modelagem espacial em restauração florestal. Pode orientar projetos de monitoramento ambiental, mas uso nos projetos cadastrados é inferência, não fato anunciado."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-01T07:28:00-03:00",
-      "edition_date": "2026-12-01",
-      "id": "radar-97174fffe966ea45",
-      "image": "https://opengraph.githubassets.com/8774c9f3dfc09aba6055837a61bda2df4254cc54092ca4c4d47b95932c28a27f/anthropics/claude-code/releases/tag/v2.1.333",
-      "published": "2026-11-30 22:30 (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Anthropic — Claude Code v2.1.333",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "A Anthropic lançou a versão 2.1.333 do Claude Code. A atualização faz revisões locais em `/code-review` seguirem o arquivo `REVIEW.md` da branch padrão e permite interromper um agente de um fluxo sem parar os demais. Para extensões, acrescenta atributos de ferramentas como leitura, operação destrutiva e segurança para concorrência, além de escrita condicional por versão em arquivos e armazenamento.\n\nO release também corrige chamadas a servidores MCP por HTTP que podiam ficar suspensas quando o fluxo de resposta era encerrado sem conteúdo e um erro que atribuía descrições de ferramentas de um servidor MCP a outro com o mesmo nome.",
-      "tags": [
-        "anthropic",
-        "claude-code",
-        "agentes-ia",
-        "mcp",
-        "revisao-de-codigo",
-        "governanca",
-        "release"
-      ],
-      "title": "Claude Code amplia controles de agentes e corrige falhas MCP",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-      "why_it_matters": "Controles mais precisos para revisão, execução concorrente e extensões de agentes; correções MCP reduzem risco de automações travadas ou ferramentas descritas incorretamente. Aplicação nos projetos é possibilidade técnica, não implantação confirmada."
     }
   ],
   "methodology": {
