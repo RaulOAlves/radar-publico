@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-14 07:34 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-15 07:34 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,54 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-15 07:34 BRT — ArcGIS Reality simplifica publicação de imagens orientadas com parâmetros refinados
+
+- Fonte: [Esri — exportação de camadas de imagens orientadas no ArcGIS Reality](https://www.esri.com/arcgis-blog/products/arcgis/imagery/exporting-accurate-oriented-imagery-layers-from-the-arcgis-reality-software-products)
+- Publicado: 2026-12-14 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Esri informou que ArcGIS Reality Studio, Site Scan for ArcGIS e ArcGIS Drone2Map já oferecem interface simplificada para criar e compartilhar camadas de imagens orientadas a partir das fotografias originais. O alinhamento fotogramétrico refina posição e orientação das câmeras antes da exportação, permitindo consultar, a partir de um mapa ou cena, imagens que mostram um local sob diferentes ângulos. As camadas podem apoiar inspeção visual, conferência de produtos 2D/3D e extração de feições.
+
+  Os fluxos de publicação diferem: Site Scan publica imagens como anexos no ArcGIS Online; Drone2Map cria primeiro um conjunto local e depois publica no Online ou Enterprise; Reality Studio referencia imagens em armazenamento de nuvem e publica para ArcGIS Enterprise 12.2 ou posterior. A interface simplificada ainda não está disponível no ArcGIS Reality Pro; a Esri a indica como futura. O anúncio não apresenta ganho quantitativo de precisão para conjuntos específicos.
+- Por que importa: Facilita preservar e consultar evidência fotográfica original vinculada a produtos fotogramétricos e análises de IA. Aplicação a inspeção de estradas, ativos ou florestas nos projetos abaixo é possibilidade técnica, não implantação anunciada.
+- Tags: #esri #arcgis-reality #drone2map #site-scan #imagens-orientadas #fotogrametria #inspecao #geoia #release
+- Relações: [[Bracell — POC RGB + LiDAR]], [[Bracell — GeoIA Estradas]], [[GeoNext — LiDAR e rodovias]]
+- Confiança: alta
+
+### 2026-12-15 07:34 BRT — Planet amplia contrato de monitoramento por satélite com a Polícia Federal
+
+- Fonte: [Planet/Business Wire — renovação e ampliação do Brasil MAIS](https://www.businesswire.com/news/home/20261214132452/en/)
+- Publicado: 2026-12-14 09:25 ET (11:25 BRT); dentro da janela móvel de 24 horas.
+- Resumo: A Planet anunciou a renovação e ampliação de seu contrato plurianual com a Polícia Federal, executado com a parceira brasileira SCCON Geospatial. O acordo mantém o fornecimento de imagens diárias PlanetScope, aquisição direcionada de alta resolução e mosaicos para o programa Brasil MAIS. Segundo a empresa, a plataforma combina imagens quase diárias de aproximadamente 8,5 milhões de km² do território brasileiro com detecção automatizada de mudanças, apoiando o combate a desmatamento e mineração ilegais e a proteção de terras públicas e indígenas.
+
+  Trata-se de ampliação de um programa em operação desde 2020, não de lançamento de um novo sensor. A Planet informa alcance de quase 800 órgãos públicos e mais de 140 mil usuários governamentais ativos; esses números são declarados pela empresa, sem auditoria independente apresentada no comunicado. Valor e duração exata do novo contrato não foram divulgados.
+- Por que importa: Confirma continuidade e escala de um fluxo operacional de detecção de mudanças no Brasil, relevante como referência técnica para monitoramento ambiental e fiscalização. Relação com os projetos abaixo é inferência, não implantação anunciada.
+- Tags: #planet #brasil-mais #policia-federal #sccon #sensoriamento-remoto #deteccao-de-mudancas #desmatamento #mineracao #implantacao
+- Relações: [[Amaggi — Monitoramento de desmatamento]], [[IMAC — Plataforma GIS]], [[Vale — Fechamento de minas]]
+- Confiança: alta
+
+### 2026-12-15 07:34 BRT — Kodiak inicia serviço diário de carga rodoviária sem motorista para a IKEA
+
+- Fonte: [Kodiak AI — operação comercial autônoma entre Dallas e Houston](https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea)
+- Publicado: 2026-12-14 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Kodiak AI anunciou que passou a transportar cargas da IKEA diariamente entre Dallas e Houston com caminhões autônomos sem pessoa na cabine. A primeira viagem nesse modo ocorreu em 5 de dezembro; o comunicado de 14 de dezembro informa o início do serviço comercial regular. As empresas haviam testado a rota com motorista de segurança desde 2022, período em que, segundo a Kodiak, realizaram quase 1.400 entregas e percorreram mais de 800 mil milhas.
+
+  A Kodiak afirma ter concluído uma avaliação estruturada de segurança para o ambiente operacional definido antes do lançamento. A empresa já operava caminhões sem motorista em ambiente industrial na bacia do Permiano, mas esta é sua estreia anunciada em serviço rodoviário de longa distância sem pessoa a bordo. Métricas de segurança ou economia para a nova operação não foram apresentadas.
+- Por que importa: É uma passagem verificável de testes para operação comercial diária em corredor rodoviário, útil para avaliar maturidade e limites da automação de carga pesada. Aplicação à logística florestal brasileira seria hipótese, não resultado do anúncio.
+- Tags: #kodiak #ikea #logistica #caminhao-autonomo #transporte-rodoviario #carga-pesada #implantacao
+- Relações: [[Suzano — Rotas e logística]], [[GeoNext — LiDAR e rodovias]]
+- Confiança: alta
+
+### 2026-12-15 07:34 BRT — USGS testa detecção preditiva de anomalias na operação dos Landsat 8 e 9
+
+- Fonte: [USGS — avaliação de protótipos com parceiros industriais](https://www.usgs.gov/landsat-missions/news/usgs-aims-advance-satellite-flight-operations-industry-partners)
+- Publicado: 2026-12-14 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O USGS concluiu uma iniciativa cooperativa de pesquisa com a.i. solutions, KBR e Parsons para avaliar ferramentas de IA e aprendizado de máquina nas operações de voo dos Landsat 8 e 9. Os parceiros receberam telemetria, registros de eventos e documentação da missão e desenvolveram protótipos independentes para triagem de anomalias, diagnósticos e previsão de comportamento fora do padrão. O protótipo da KBR incluiu consulta à documentação por geração aumentada por recuperação; o da Parsons produziu alertas horas antes de algumas anomalias avaliadas.
+
+  O USGS descreve resultados de pesquisa e demonstração, não implantação dos sistemas no controle operacional das missões. Também ressalta que o retorno sobre o investimento para os satélites existentes ainda precisa de avaliação mais completa; a notícia não traz métricas comparáveis de precisão ou redução de falhas.
+- Por que importa: Demonstra um caminho concreto para reduzir interrupções em missões que fornecem dados usados em monitoramento de recursos naturais. O efeito sobre disponibilidade de imagens ainda não foi demonstrado em produção.
+- Tags: #usgs #landsat #operacoes-satelitais #ia #aprendizado-de-maquina #anomalias #prototipo #sensoriamento-remoto
+- Relações: nenhuma
+- Confiança: alta
 
 ### 2026-12-14 07:34 BRT — Dialogflow CX remove credenciais brutas de exportações de agentes e ferramentas
 
