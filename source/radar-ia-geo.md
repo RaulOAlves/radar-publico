@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-15 07:34 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-16 07:37 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,78 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-16 07:37 BRT — ArcGIS Enterprise 12.2 no Kubernetes adiciona MCP e validação geoespacial nativa
+
+- Fonte: [Esri — novidades do ArcGIS Enterprise 12.2 on Kubernetes](https://www.esri.com/arcgis-blog/products/arcgis-enterprise/announcements/whats-new-in-arcgis-enterprise-12-2-on-kubernetes)
+- Publicado: 2026-12-15 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Esri lançou ArcGIS Enterprise 12.2 para Kubernetes, versão distinta da edição para Windows e Linux divulgada anteriormente. A implantação em Kubernetes passa a oferecer serviços MCP para conectar clientes externos de IA ao conteúdo e aos serviços da organização, ArcGIS Data Reviewer para regras de qualidade de dados, Topographic Mapping e Maritime. O ArcGIS Monitor também ganha observabilidade específica para Kubernetes.
+
+  Há novo perfil de desempenho otimizado e migração do armazenamento de objetos de volumes persistentes para nuvem. MCP precisa ser configurado separadamente; os recursos de IA exigem conta organizacional ArcGIS Online e internet. Data Reviewer, Topographic Mapping e Maritime são capacidades premium com licenças próprias. A versão suporta Kubernetes 1.35–1.36; VMware Tanzu deixará de ser suportado na 12.3 prevista para 2027.
+- Por que importa: Abre integração governada entre agentes de IA e GIS corporativo em infraestrutura Kubernetes, com implicações de licença, conectividade e atualização. Vínculos com projetos são hipóteses de arquitetura, não adoções anunciadas.
+- Tags: #esri #arcgis-enterprise #kubernetes #mcp #agentes-ia #data-reviewer #observabilidade #licenciamento #release
+- Relações: [[IMAC — Plataforma GIS]], [[NAVIS / GeoFramework]], [[Vale — GeoIA SAB.IA]]
+- Confiança: alta
+
+### 2026-12-16 07:37 BRT — Google publica arquitetura reproduzível para agentes de análise geoespacial
+
+- Fonte: [Google Cloud — agentes geoespaciais com ADK e skills](https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud) e [amostras abertas do Google Maps Platform](https://github.com/googlemaps-samples/insights-samples)
+- Publicado: 2026-12-15 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A equipe Google Maps Platform descreveu a implementação de um demonstrador de agentes especializados para consultar três conjuntos geoespaciais no BigQuery: Places Insights, Roads Management Insights e Street View Insights. Cada agente usa skills em arquivos `SKILL.md` carregadas pelo ADK `SkillToolset`, ferramentas próprias e busca em documentação restrita ao domínio do conjunto de dados. O exemplo associa consultas espaciais a mapas H3, linhas de vias ou marcadores de imagens; no caso Street View, combina metadados no BigQuery, imagens em Cloud Storage e inspeção visual com Gemini.
+
+  O texto traz arquitetura e parte das skills e consultas em repositório aberto, não anuncia nova API ou implantação em clientes. Entre os cuidados demonstrados estão traduzir termos como congestionamento em métricas definidas, resolver nomes de lugares antes do SQL e evitar enviar geometrias grandes pelo contexto do modelo.
+- Por que importa: Fornece padrão técnico testável para agentes GIS: skills por domínio, recuperação de documentação isolada, consulta espacial e visualização desacoplada. Aplicação em projetos de estradas ou logística requer validação com dados e permissões próprios.
+- Tags: #google-cloud #bigquery #google-maps-platform #adk #skills #agentes-ia #geoia #sql-espacial #logistica #metodo-operacional
+- Relações: [[GeoNext — LiDAR e rodovias]], [[Suzano — Rotas e logística]], [[NAVIS / GeoFramework]]
+- Confiança: alta
+
+### 2026-12-16 07:37 BRT — Codex 0.178.0 expõe atividade de ferramentas e subagentes em JSON
+
+- Fonte: [OpenAI — release Codex 0.178.0](https://github.com/openai/codex/releases/tag/rust-v0.178.0)
+- Publicado: 2026-12-15 22:13 UTC (19:13 BRT, conforme API oficial do GitHub); dentro da janela móvel de 24 horas.
+- Resumo: A versão 0.178.0 do Codex adiciona `/goal` e `/persistent` em chats compatíveis, para definir objetivos e alternar modo persistente. A saída `codex exec --json` passa a incluir chamadas de ferramentas, prompts de hooks e atividade de subagentes antes ausentes, além de distinguir avisos de erros. A linha de status também passa a exibir gasto mensal em provedores e gateways compatíveis.
+
+  O release corrige preservação de permissões e pastas do workspace ao trocar, retomar ou bifurcar chats e mantém metadados protegidos somente leitura em sandboxes Linux e macOS quando há sobreposição com pastas graváveis. Também corrige a espera de `codex exec` por turnos adicionais de objetivos ativos. Recursos de `/goal` e `/persistent` não são universais: a nota os limita a chats compatíveis.
+- Por que importa: Saída JSON mais completa melhora auditoria de automações e depuração de agentes; correções de permissões reduzem risco de execução em contexto errado. Uso nos projetos é inferência técnica.
+- Tags: #openai #codex #agentes-ia #subagentes #automacao #json #hooks #observabilidade #sandbox #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-16 07:37 BRT — Claude Code 2.1.348 corrige recuperação de MCP e tarefas interrompidas
+
+- Fonte: [Anthropic — release Claude Code v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348)
+- Publicado: 2026-12-15 20:07 UTC (17:07 BRT, conforme API oficial do GitHub); dentro da janela móvel de 24 horas.
+- Resumo: O Claude Code 2.1.348 passa a enviar metadados de imagens e documentos anexados aos hooks `UserPromptSubmit` e a alertar em stderr quando um hook gerenciado falha, expira ou retorna JSON inválido em `claude -p`. O release corrige uma regressão da versão anterior em que servidores MCP HTTP podiam perder ferramentas após breve interrupção da rede.
+
+  Também corrige reinício indevido, ao reabrir sessão, de comandos, agentes, monitores ou chamadas MCP que o usuário havia parado, além de espera indefinida por subagente em segundo plano. As notas não indicam que essas falhas afetaram todas as instalações; quem depende de MCP ou hooks deve testar após atualizar.
+- Por que importa: Reduz falhas silenciosas e repetição inesperada de ações em automações com ferramentas externas e subagentes, ponto crítico para fluxos de agentes GIS.
+- Tags: #anthropic #claude-code #mcp #hooks #subagentes #tarefas-agendadas #confiabilidade #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-16 07:37 BRT — Google lança Decisions API para classificação estruturada de alto volume
+
+- Fonte: [Google Cloud — notas de 15/12 da plataforma Gemini](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes)
+- Publicado: 2026-12-15 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A plataforma Gemini disponibilizou em prévia a Decisions API e o modelo `gemini-decision-2`. A API avalia, numa única passagem, de 1 a 1.000 perguntas tipadas sobre um mesmo conjunto de texto, imagem, áudio, vídeo ou PDF para classificação, roteamento, bloqueio e pontuação por rubrica. A resposta fornece probabilidades e confiança sem gerar tokens de saída. Há acesso por REST e pelo Google Gen AI SDK 3.2.0 ou posterior em Python, TypeScript e JavaScript.
+
+  A prévia está nos endpoints global, EUA e UE, com controles anunciados de VPC Service Controls, logs de auditoria e filtragem de segurança. A mesma leva de notas inclui avaliação de agentes em contêineres Harbor, mas isso é recurso separado e não deve ser confundido com a Decisions API. Não há resultado de precisão ou custo em uso geoespacial publicado nessa nota.
+- Por que importa: Pode reduzir custo e latência de triagem estruturada de muitos sinais ou documentos antes de agentes mais caros; aplicação a dados GIS é hipótese a testar, não capacidade geoespacial anunciada.
+- Tags: #google-cloud #gemini #decisions-api #classificacao #multimodal #agentes-ia #api #preview
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-16 07:37 BRT — Haile firma acordo para recuperar terras raras da água de mina
+
+- Fonte: [Mission Critical Materials/GlobeNewswire — acordo com a mina Haile](https://rss.globenewswire.com/news-release/2026/12/15/3422131/0/en/mission-critical-materials-signs-agreement-with-oceanagold-to-recover-rare-earth-elements-from-mine-water-at-the-haile-gold-mine.html)
+- Publicado: 2026-12-15 16:00 ET (18:00 BRT); dentro da janela móvel de 24 horas.
+- Resumo: A Mission Critical Materials, empresa originada de pesquisa da West Virginia University, firmou acordo com a OceanaGold para aplicar sua tecnologia de extração de terras raras da água de contato da mina de ouro Haile, na Carolina do Sul. Testes iniciais de amostras compostas indicaram concentrações potencialmente comerciais de elementos de terras raras na água já armazenada no local. O plano prevê recuperar ítrio, gadolínio, disprósio, térbio, neodímio e praseodímio com integração à infraestrutura de tratamento de água existente.
+
+  O acordo prevê engenharia detalhada e, sujeita às suas condições, construção e operação de uma instalação comercial pela Mission Critical Materials em colaboração com a equipe da mina. A instalação ainda não foi construída; operação contínua, qualidade do produto e viabilidade econômica precisam ser demonstradas. A empresa não divulgou capacidade de processamento, taxa de recuperação ou cronograma de entrada em operação.
+- Por que importa: Primeira instalação contratada para testar recuperação comercial de minerais críticos em água que a mina já precisa manejar. Pode informar avaliação de economia circular e tratamento de efluentes minerários; benefícios ambientais e econômicos seguem não comprovados em escala comercial.
+- Tags: #mineracao #terras-raras #agua-de-mina #efluentes #economia-circular #recuperacao-mineral #parceria #haile
+- Relações: nenhuma
+- Confiança: alta
 
 ### 2026-12-15 07:34 BRT — ArcGIS Reality simplifica publicação de imagens orientadas com parâmetros refinados
 
