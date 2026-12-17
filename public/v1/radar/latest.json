@@ -1,167 +1,215 @@
 {
-  "edition_date": "2026-12-16",
-  "edition_id": "radar-2026-12-16T07:37:00-03:00",
-  "generated_at": "2026-12-16T07:37:00-03:00",
+  "edition_date": "2026-12-17",
+  "edition_id": "radar-2026-12-17T07:36:00-03:00",
+  "generated_at": "2026-12-17T07:36:00-03:00",
   "items": [
     {
       "confidence": "alta",
-      "edition_at": "2026-12-16T07:37:00-03:00",
-      "edition_date": "2026-12-16",
-      "id": "radar-1a90d7fa957397ce",
-      "published": "2026-12-15 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Esri — novidades do ArcGIS Enterprise 12.2 on Kubernetes",
+      "edition_at": "2026-12-17T07:36:00-03:00",
+      "edition_date": "2026-12-17",
+      "id": "radar-c5495d81227c9de2",
+      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Esri — futuro do ArcGIS Navigator",
       "source_meta": {
         "domain": "www.esri.com"
       },
-      "summary": "A Esri lançou ArcGIS Enterprise 12.2 para Kubernetes, versão distinta da edição para Windows e Linux divulgada anteriormente. A implantação em Kubernetes passa a oferecer serviços MCP para conectar clientes externos de IA ao conteúdo e aos serviços da organização, ArcGIS Data Reviewer para regras de qualidade de dados, Topographic Mapping e Maritime. O ArcGIS Monitor também ganha observabilidade específica para Kubernetes.\n\nHá novo perfil de desempenho otimizado e migração do armazenamento de objetos de volumes persistentes para nuvem. MCP precisa ser configurado separadamente; os recursos de IA exigem conta organizacional ArcGIS Online e internet. Data Reviewer, Topographic Mapping e Maritime são capacidades premium com licenças próprias. A versão suporta Kubernetes 1.35–1.36; VMware Tanzu deixará de ser suportado na 12.3 prevista para 2027.",
+      "summary": "A Esri informou que o ArcGIS Navigator está temporariamente indisponível para novos downloads pelo Google Play em aparelhos Android 14 ou posteriores por exigências de compatibilidade. Instalações existentes podem continuar em uso; para novas instalações, a empresa indica download direto pelo suporte ou distribuição corporativa via MDM.\n\nUma nova geração para iOS e Android está em desenvolvimento, com beta pretendida para 2027 e produção posterior sem data definida. Não se trata de lançamento da nova versão. O aviso afeta equipes que dependem de navegação offline, vias privadas e roteamento até ativos sem endereço convencional.",
       "tags": [
         "esri",
-        "arcgis-enterprise",
-        "kubernetes",
-        "mcp",
-        "agentes-ia",
-        "data-reviewer",
-        "observabilidade",
-        "licenciamento",
-        "release"
-      ],
-      "title": "ArcGIS Enterprise 12.2 no Kubernetes adiciona MCP e validação geoespacial nativa",
-      "url": "https://www.esri.com/arcgis-blog/products/arcgis-enterprise/announcements/whats-new-in-arcgis-enterprise-12-2-on-kubernetes",
-      "why_it_matters": "Abre integração governada entre agentes de IA e GIS corporativo em infraestrutura Kubernetes, com implicações de licença, conectividade e atualização. Vínculos com projetos são hipóteses de arquitetura, não adoções anunciadas."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-16T07:37:00-03:00",
-      "edition_date": "2026-12-16",
-      "id": "radar-4c5b00d89f2c84be",
-      "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg",
-      "published": "2026-12-15 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Google Cloud — agentes geoespaciais com ADK e skills",
-      "source_meta": {
-        "domain": "cloud.google.com"
-      },
-      "summary": "A equipe Google Maps Platform descreveu a implementação de um demonstrador de agentes especializados para consultar três conjuntos geoespaciais no BigQuery: Places Insights, Roads Management Insights e Street View Insights. Cada agente usa skills em arquivos `SKILL.md` carregadas pelo ADK `SkillToolset`, ferramentas próprias e busca em documentação restrita ao domínio do conjunto de dados. O exemplo associa consultas espaciais a mapas H3, linhas de vias ou marcadores de imagens; no caso Street View, combina metadados no BigQuery, imagens em Cloud Storage e inspeção visual com Gemini.\n\nO texto traz arquitetura e parte das skills e consultas em repositório aberto, não anuncia nova API ou implantação em clientes. Entre os cuidados demonstrados estão traduzir termos como congestionamento em métricas definidas, resolver nomes de lugares antes do SQL e evitar enviar geometrias grandes pelo contexto do modelo.",
-      "tags": [
-        "google-cloud",
-        "bigquery",
-        "google-maps-platform",
-        "adk",
-        "skills",
-        "agentes-ia",
-        "geoia",
-        "sql-espacial",
+        "arcgis-navigator",
+        "android",
+        "navegacao-offline",
+        "equipes-de-campo",
         "logistica",
-        "metodo-operacional"
+        "ciclo-de-vida"
       ],
-      "title": "Google publica arquitetura reproduzível para agentes de análise geoespacial",
-      "url": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud",
-      "why_it_matters": "Fornece padrão técnico testável para agentes GIS: skills por domínio, recuperação de documentação isolada, consulta espacial e visualização desacoplada. Aplicação em projetos de estradas ou logística requer validação com dados e permissões próprios."
+      "title": "ArcGIS Navigator fica indisponível para novos downloads em Android 14+",
+      "url": "https://www.esri.com/arcgis-blog/products/navigator/field-mobility/arcgis-navigator-the-future-of-field-navigation",
+      "why_it_matters": "Operações de campo precisam revisar provisionamento de dispositivos Android e plano de atualização; aplicação aos projetos é inferência operacional, não incidente anunciado neles."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-16T07:37:00-03:00",
-      "edition_date": "2026-12-16",
-      "id": "radar-5b7bf61dc2b7f033",
-      "image": "https://opengraph.githubassets.com/ace01c2835c68b6410402eeede9fb8bf673343c4f00c99ce0c3fed7616799c67/openai/codex/releases/tag/rust-v0.178.0",
-      "published": "2026-12-15 22:13 UTC (19:13 BRT, conforme API oficial do GitHub); dentro da janela móvel de 24 horas.",
-      "source": "OpenAI — release Codex 0.178.0",
+      "edition_at": "2026-12-17T07:36:00-03:00",
+      "edition_date": "2026-12-17",
+      "id": "radar-a1e774bd9fee4b3c",
+      "image": "https://opengraph.githubassets.com/aa81799c54a57e31be911eb951663baffa12e0ae8b5d98df03d9faa3ca0d1b93/anthropics/claude-code/releases/tag/v2.1.349",
+      "published": "2026-12-16 18:15 UTC (15:15 BRT, conforme API oficial do GitHub); dentro da janela móvel de 24 horas.",
+      "source": "Anthropic — release Claude Code v2.1.349",
       "source_meta": {
         "domain": "github.com"
       },
-      "summary": "A versão 0.178.0 do Codex adiciona `/goal` e `/persistent` em chats compatíveis, para definir objetivos e alternar modo persistente. A saída `codex exec --json` passa a incluir chamadas de ferramentas, prompts de hooks e atividade de subagentes antes ausentes, além de distinguir avisos de erros. A linha de status também passa a exibir gasto mensal em provedores e gateways compatíveis.\n\nO release corrige preservação de permissões e pastas do workspace ao trocar, retomar ou bifurcar chats e mantém metadados protegidos somente leitura em sandboxes Linux e macOS quando há sobreposição com pastas graváveis. Também corrige a espera de `codex exec` por turnos adicionais de objetivos ativos. Recursos de `/goal` e `/persistent` não são universais: a nota os limita a chats compatíveis.",
-      "tags": [
-        "openai",
-        "codex",
-        "agentes-ia",
-        "subagentes",
-        "automacao",
-        "json",
-        "hooks",
-        "observabilidade",
-        "sandbox",
-        "release"
-      ],
-      "title": "Codex 0.178.0 expõe atividade de ferramentas e subagentes em JSON",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
-      "why_it_matters": "Saída JSON mais completa melhora auditoria de automações e depuração de agentes; correções de permissões reduzem risco de execução em contexto errado. Uso nos projetos é inferência técnica."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-16T07:37:00-03:00",
-      "edition_date": "2026-12-16",
-      "id": "radar-41881323f9c13078",
-      "image": "https://opengraph.githubassets.com/4c8873bd0a5e8c98347f8535ec908440d4910153f7a18fe941e0df597da9a02f/anthropics/claude-code/releases/tag/v2.1.348",
-      "published": "2026-12-15 20:07 UTC (17:07 BRT, conforme API oficial do GitHub); dentro da janela móvel de 24 horas.",
-      "source": "Anthropic — release Claude Code v2.1.348",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "O Claude Code 2.1.348 passa a enviar metadados de imagens e documentos anexados aos hooks `UserPromptSubmit` e a alertar em stderr quando um hook gerenciado falha, expira ou retorna JSON inválido em `claude -p`. O release corrige uma regressão da versão anterior em que servidores MCP HTTP podiam perder ferramentas após breve interrupção da rede.\n\nTambém corrige reinício indevido, ao reabrir sessão, de comandos, agentes, monitores ou chamadas MCP que o usuário havia parado, além de espera indefinida por subagente em segundo plano. As notas não indicam que essas falhas afetaram todas as instalações; quem depende de MCP ou hooks deve testar após atualizar.",
+      "summary": "O Claude Code 2.1.349 adiciona assinatura de eventos enviados por servidores MCP em beta opt-in para planos Pro, Max e Ultra, além de solicitar login quando servidor MCP ou conector pede autenticação durante uma chamada de ferramenta. O release corrige perda de todas as ferramentas de um servidor quando uma definição MCP vem malformada e falha em solicitar o escopo OAuth requerido.\n\nTambém corrige casos em que uma sessão retomada após encerramento abrupto repetia comando ou edição, perda de chamadas com hooks `PreToolUse` e problemas com subagentes. As notas descrevem correções de condições específicas, não garantem que toda instalação tenha sido afetada.",
       "tags": [
         "anthropic",
         "claude-code",
         "mcp",
+        "oauth",
         "hooks",
         "subagentes",
-        "tarefas-agendadas",
         "confiabilidade",
         "release"
       ],
-      "title": "Claude Code 2.1.348 corrige recuperação de MCP e tarefas interrompidas",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-      "why_it_matters": "Reduz falhas silenciosas e repetição inesperada de ações em automações com ferramentas externas e subagentes, ponto crítico para fluxos de agentes GIS."
+      "title": "Claude Code 2.1.349 adiciona eventos MCP e corrige retomada de ações",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "why_it_matters": "Melhora confiabilidade de automações com MCP, hooks e subagentes, sobretudo quando ações externas podem não ser idempotentes."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-16T07:37:00-03:00",
-      "edition_date": "2026-12-16",
-      "id": "radar-70b2939c948cb8cf",
+      "edition_at": "2026-12-17T07:36:00-03:00",
+      "edition_date": "2026-12-17",
+      "id": "radar-319e3aa3989b1242",
       "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
-      "published": "2026-12-15 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Google Cloud — notas de 15/12 da plataforma Gemini",
+      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Google Cloud — notas de lançamento do GKE",
       "source_meta": {
         "domain": "docs.cloud.google.com"
       },
-      "summary": "A plataforma Gemini disponibilizou em prévia a Decisions API e o modelo `gemini-decision-2`. A API avalia, numa única passagem, de 1 a 1.000 perguntas tipadas sobre um mesmo conjunto de texto, imagem, áudio, vídeo ou PDF para classificação, roteamento, bloqueio e pontuação por rubrica. A resposta fornece probabilidades e confiança sem gerar tokens de saída. Há acesso por REST e pelo Google Gen AI SDK 3.2.0 ou posterior em Python, TypeScript e JavaScript.\n\nA prévia está nos endpoints global, EUA e UE, com controles anunciados de VPC Service Controls, logs de auditoria e filtragem de segurança. A mesma leva de notas inclui avaliação de agentes em contêineres Harbor, mas isso é recurso separado e não deve ser confundido com a Decisions API. Não há resultado de precisão ou custo em uso geoespacial publicado nessa nota.",
+      "summary": "Agent Identity for GKE passou à disponibilidade geral. Cada workload de agente pode obter identidade própria, certificados X.509 com rotação automática e tokens de acesso e identidade vinculados a certificado, em vez de compartilhar credenciais genéricas. Para novos clusters, a nota exige ao menos GKE 1.37.3-gke.1094000 no canal Rapid ou 1.37.2-gke.1803000 nos canais Regular e Extended.\n\nTokens de identidade emitidos pelo servidor de metadados do GKE podem trazer projeto, nome e UID do Pod no formato completo. Isso permite atribuir chamadas a uma carga de trabalho específica; configuração e autorização dos serviços acessados continuam responsabilidade da equipe.",
       "tags": [
         "google-cloud",
-        "gemini",
-        "decisions-api",
-        "classificacao",
-        "multimodal",
-        "agentes-ia",
-        "api",
-        "preview"
+        "gke",
+        "identidade-de-agentes",
+        "x509",
+        "tokens",
+        "seguranca",
+        "kubernetes",
+        "release"
       ],
-      "title": "Google lança Decisions API para classificação estruturada de alto volume",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
-      "why_it_matters": "Pode reduzir custo e latência de triagem estruturada de muitos sinais ou documentos antes de agentes mais caros; aplicação a dados GIS é hipótese a testar, não capacidade geoespacial anunciada."
+      "title": "Google libera identidade individual de agentes no GKE",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-new-features",
+      "why_it_matters": "Base técnica para autenticar e auditar agentes que acessam serviços corporativos, inclusive integrações GIS, com menor dependência de segredos compartilhados."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-16T07:37:00-03:00",
-      "edition_date": "2026-12-16",
-      "id": "radar-2d238abde56923fd",
-      "image": "https://ml.globenewswire.com/Resource/Download/3fa41ef2-b407-4db6-a104-c4ec10602363",
-      "published": "2026-12-15 16:00 ET (18:00 BRT); dentro da janela móvel de 24 horas.",
-      "source": "Mission Critical Materials/GlobeNewswire — acordo com a mina Haile",
+      "edition_at": "2026-12-17T07:36:00-03:00",
+      "edition_date": "2026-12-17",
+      "id": "radar-cf141fdc12f8c7b1",
+      "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — Model Hardware Standard com Arm",
       "source_meta": {
-        "domain": "rss.globenewswire.com"
+        "domain": "www.anthropic.com"
       },
-      "summary": "A Mission Critical Materials, empresa originada de pesquisa da West Virginia University, firmou acordo com a OceanaGold para aplicar sua tecnologia de extração de terras raras da água de contato da mina de ouro Haile, na Carolina do Sul. Testes iniciais de amostras compostas indicaram concentrações potencialmente comerciais de elementos de terras raras na água já armazenada no local. O plano prevê recuperar ítrio, gadolínio, disprósio, térbio, neodímio e praseodímio com integração à infraestrutura de tratamento de água existente.\n\nO acordo prevê engenharia detalhada e, sujeita às suas condições, construção e operação de uma instalação comercial pela Mission Critical Materials em colaboração com a equipe da mina. A instalação ainda não foi construída; operação contínua, qualidade do produto e viabilidade econômica precisam ser demonstradas. A empresa não divulgou capacidade de processamento, taxa de recuperação ou cronograma de entrada em operação.",
+      "summary": "Anthropic, HHMI Janelia e Arm avançaram o Model Hardware Standard (MHS), especificação em prévia de pesquisa para agentes operarem dispositivos físicos sob limites de segurança definidos por dispositivo. A contribuição da Arm amplia descoberta e controle de sensores e robôs em rede, inclusive equipamentos de baixa memória e consumo.\n\nA Universal Robots já usou MHS para permitir programação de braços robóticos por agentes, mas ainda trabalha para disponibilizá-lo no software de clientes. A AWS está adicionando suporte ao toolkit Strands Agents; a abertura do padrão como código aberto ainda é futura. Não há implantação em agronegócio, mineração ou óleo e gás demonstrada no anúncio.",
       "tags": [
-        "mineracao",
-        "terras-raras",
-        "agua-de-mina",
-        "efluentes",
-        "economia-circular",
-        "recuperacao-mineral",
-        "parceria",
-        "haile"
+        "anthropic",
+        "arm",
+        "mhs",
+        "agentes-ia",
+        "sensores",
+        "robotica",
+        "automacao-fisica",
+        "preview",
+        "parceria"
       ],
-      "title": "Haile firma acordo para recuperar terras raras da água de mina",
-      "url": "https://rss.globenewswire.com/news-release/2026/12/15/3422131/0/en/mission-critical-materials-signs-agreement-with-oceanagold-to-recover-rare-earth-elements-from-mine-water-at-the-haile-gold-mine.html",
-      "why_it_matters": "Primeira instalação contratada para testar recuperação comercial de minerais críticos em água que a mina já precisa manejar. Pode informar avaliação de economia circular e tratamento de efluentes minerários; benefícios ambientais e econômicos seguem não comprovados em escala comercial."
+      "title": "Anthropic e Arm ampliam padrão para agentes operarem sensores e robôs",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "why_it_matters": "Sinal de convergência entre agentes e automação física; projetos com sensores e robôs devem observar maturidade, limites de segurança e disponibilidade antes de adoção."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-17T07:36:00-03:00",
+      "edition_date": "2026-12-17",
+      "id": "radar-cf1abe59358fab83",
+      "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_YOR4j3W.max-2000x2000.jpg",
+      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Google Cloud — Swarm e Orchestrator no Antigravity",
+      "source_meta": {
+        "domain": "cloud.google.com"
+      },
+      "summary": "Clientes Google Cloud podem usar `/swarm` para dividir tarefas de desenvolvimento entre agentes paralelos em worktrees isoladas, com verificadores de diff e testes. O modo Orchestrator alterna Gemini 4 Carbon para planejamento e Hydrogen para execução no mesmo fluxo. É possível combiná-los, sujeito à autorização dos modelos pelo administrador.\n\nA oferta inclui controles de habilitação do Swarm, limites por desenvolvedor na quota compartilhada, IAM e controles de residência de dados. O blog apresenta ganhos de velocidade e quota como resultados de benchmarks do fornecedor; não os extrapola para bases GIS ou projetos específicos.",
+      "tags": [
+        "google-cloud",
+        "antigravity",
+        "swarm",
+        "orchestrator",
+        "agentes-ia",
+        "subagentes",
+        "worktrees",
+        "governanca",
+        "release"
+      ],
+      "title": "Google disponibiliza Swarm e Orchestrator no Antigravity corporativo",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team",
+      "why_it_matters": "Amplia opção corporativa para desenvolvimento multiagente governado, útil em bases geoespaciais extensas; custo e qualidade devem ser medidos no contexto próprio."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-17T07:36:00-03:00",
+      "edition_date": "2026-12-17",
+      "id": "radar-c26f7280afca5188",
+      "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
+      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Google Cloud — notas da Gemini Enterprise Agent Platform",
+      "source_meta": {
+        "domain": "docs.cloud.google.com"
+      },
+      "summary": "A plataforma passou a aceitar `dryRun=true` em uma política individual de governança semântica, pela interface ou API REST. A política é avaliada e seu veredito registrado, mas não bloqueia a ação; as demais políticas da mesma requisição continuam em vigor. Os logs permitem comparar o resultado simulado com o veredito efetivamente aplicado.\n\nCada resposta com chamada de ferramenta que corresponda a uma ou mais políticas em dry run acrescenta uma avaliação cobrada. A avaliação é amostrada fora do caminho da requisição, então parte das amostras pode ser descartada sob carga contínua. O recurso é distinto do dry run global, que suspende a aplicação de todas as políticas.",
+      "tags": [
+        "google-cloud",
+        "gemini",
+        "agentes-ia",
+        "governanca",
+        "politicas",
+        "dry-run",
+        "seguranca",
+        "api"
+      ],
+      "title": "Gemini permite testar uma política de agentes sem desativar demais bloqueios",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "why_it_matters": "Facilita calibrar regras de agentes e ferramentas sem abrir mão dos bloqueios já ativos; custo e amostragem precisam entrar no plano de teste."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-17T07:36:00-03:00",
+      "edition_date": "2026-12-17",
+      "id": "radar-f092093d3294fb54",
+      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "AWS — IAM Cross Organization Delegation and Access",
+      "source_meta": {
+        "domain": "aws.amazon.com"
+      },
+      "summary": "O AWS IAM lançou Cross Organization Delegation and Access (CODA) para parceiros, provedores de serviços e equipes centrais gerenciarem contas de clientes. O provedor solicita acesso a conta, unidade organizacional ou organização; o cliente aprova permissões e prazo, e a AWS implanta papéis IAM. Cada profissional ou agente recebe credenciais temporárias ligadas à própria identidade.\n\nO CloudTrail do cliente registra provedor, delegação e identidade de cada sessão, e o cliente pode revogar acesso. CODA é opt-in, sem cobrança adicional para clientes Business Support+, Enterprise Support, Unified Operations ou Partner-Led Support; requer contato com AWS Support e não cobre regiões comerciais opt-in.",
+      "tags": [
+        "aws",
+        "iam",
+        "coda",
+        "agentes-ia",
+        "credenciais-temporarias",
+        "auditoria",
+        "cloudtrail",
+        "seguranca",
+        "release"
+      ],
+      "title": "AWS lança delegação entre organizações com identidade por agente",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+      "why_it_matters": "Substitui parte da configuração manual de papéis entre organizações por delegação auditável e revogável, relevante a agentes que operam ambientes de clientes."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-17T07:36:00-03:00",
+      "edition_date": "2026-12-17",
+      "id": "radar-a487eb0aee41509e",
+      "image": "https://assets-us-01.kc-usercontent.com:443/9bc15d1f-8a5c-007d-b507-e3496e85af86/4d34b915-91aa-4127-b07b-eda49c370ed8/XPW-LAUNCH_26-12-16__1x1.jpg?w=500",
+      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "XPRIZE — Wildfire Impact Pilot",
+      "source_meta": {
+        "domain": "www.xprize.org"
+      },
+      "summary": "A XPRIZE abriu candidaturas para órgãos de combate a incêndios, departamentos florestais, concessionárias e gestores de áreas naturais receberem de US$ 25 mil a US$ 250 mil por piloto de dois a nove meses. Os projetos devem implantar e avaliar em campo tecnologias de monitoramento, detecção ou supressão já avaliadas pela competição XPRIZE Wildfire. A fase tem apoio da PG&E e da Gordon and Betty Moore Foundation.\n\nSeleção e pareamento estão previstos a partir de janeiro de 2027; operações de campo devem se estender até janeiro de 2028. O anúncio trata de financiamento e preparação dos testes, não de implantações concluídas nem de desempenho comprovado em operação prolongada.",
+      "tags": [
+        "florestal",
+        "incendios-florestais",
+        "xprize",
+        "monitoramento",
+        "deteccao",
+        "supressao",
+        "piloto",
+        "financiamento"
+      ],
+      "title": "XPRIZE abre pilotos financiados para tecnologias de incêndios florestais",
+      "url": "https://www.xprize.org/news/announcing-the-xprize-wildfire-impact-pilot",
+      "why_it_matters": "Cria caminho financiado para validar tecnologia de incêndios em ambiente operacional florestal; vínculo com projetos abaixo é oportunidade de avaliação, não participação anunciada."
     }
   ],
   "methodology": {
@@ -169,9 +217,9 @@
     "version": "1"
   },
   "metrics": {
-    "high_confidence": 6,
-    "signals": 6,
-    "sources": 5
+    "high_confidence": 8,
+    "signals": 8,
+    "sources": 7
   },
   "schema_version": "1.0",
   "status": "publicado"

@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-16 07:37 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-17 07:36 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,102 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-17 07:36 BRT — ArcGIS Navigator fica indisponível para novos downloads em Android 14+
+
+- Fonte: [Esri — futuro do ArcGIS Navigator](https://www.esri.com/arcgis-blog/products/navigator/field-mobility/arcgis-navigator-the-future-of-field-navigation)
+- Publicado: 2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Esri informou que o ArcGIS Navigator está temporariamente indisponível para novos downloads pelo Google Play em aparelhos Android 14 ou posteriores por exigências de compatibilidade. Instalações existentes podem continuar em uso; para novas instalações, a empresa indica download direto pelo suporte ou distribuição corporativa via MDM.
+
+  Uma nova geração para iOS e Android está em desenvolvimento, com beta pretendida para 2027 e produção posterior sem data definida. Não se trata de lançamento da nova versão. O aviso afeta equipes que dependem de navegação offline, vias privadas e roteamento até ativos sem endereço convencional.
+- Por que importa: Operações de campo precisam revisar provisionamento de dispositivos Android e plano de atualização; aplicação aos projetos é inferência operacional, não incidente anunciado neles.
+- Tags: #esri #arcgis-navigator #android #navegacao-offline #equipes-de-campo #logistica #ciclo-de-vida
+- Relações: [[Suzano — Rotas e logística]], [[GeoNext — LiDAR e rodovias]], [[Bracell — GeoIA Estradas]]
+- Confiança: alta
+
+### 2026-12-17 07:36 BRT — Claude Code 2.1.349 adiciona eventos MCP e corrige retomada de ações
+
+- Fonte: [Anthropic — release Claude Code v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349)
+- Publicado: 2026-12-16 18:15 UTC (15:15 BRT, conforme API oficial do GitHub); dentro da janela móvel de 24 horas.
+- Resumo: O Claude Code 2.1.349 adiciona assinatura de eventos enviados por servidores MCP em beta opt-in para planos Pro, Max e Ultra, além de solicitar login quando servidor MCP ou conector pede autenticação durante uma chamada de ferramenta. O release corrige perda de todas as ferramentas de um servidor quando uma definição MCP vem malformada e falha em solicitar o escopo OAuth requerido.
+
+  Também corrige casos em que uma sessão retomada após encerramento abrupto repetia comando ou edição, perda de chamadas com hooks `PreToolUse` e problemas com subagentes. As notas descrevem correções de condições específicas, não garantem que toda instalação tenha sido afetada.
+- Por que importa: Melhora confiabilidade de automações com MCP, hooks e subagentes, sobretudo quando ações externas podem não ser idempotentes.
+- Tags: #anthropic #claude-code #mcp #oauth #hooks #subagentes #confiabilidade #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-17 07:36 BRT — Google libera identidade individual de agentes no GKE
+
+- Fonte: [Google Cloud — notas de lançamento do GKE](https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-new-features)
+- Publicado: 2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: Agent Identity for GKE passou à disponibilidade geral. Cada workload de agente pode obter identidade própria, certificados X.509 com rotação automática e tokens de acesso e identidade vinculados a certificado, em vez de compartilhar credenciais genéricas. Para novos clusters, a nota exige ao menos GKE 1.37.3-gke.1094000 no canal Rapid ou 1.37.2-gke.1803000 nos canais Regular e Extended.
+
+  Tokens de identidade emitidos pelo servidor de metadados do GKE podem trazer projeto, nome e UID do Pod no formato completo. Isso permite atribuir chamadas a uma carga de trabalho específica; configuração e autorização dos serviços acessados continuam responsabilidade da equipe.
+- Por que importa: Base técnica para autenticar e auditar agentes que acessam serviços corporativos, inclusive integrações GIS, com menor dependência de segredos compartilhados.
+- Tags: #google-cloud #gke #identidade-de-agentes #x509 #tokens #seguranca #kubernetes #release
+- Relações: [[IMAC — Plataforma GIS]], [[NAVIS / GeoFramework]], [[Vale — GeoIA SAB.IA]]
+- Confiança: alta
+
+### 2026-12-17 07:36 BRT — Anthropic e Arm ampliam padrão para agentes operarem sensores e robôs
+
+- Fonte: [Anthropic — Model Hardware Standard com Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
+- Publicado: 2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: Anthropic, HHMI Janelia e Arm avançaram o Model Hardware Standard (MHS), especificação em prévia de pesquisa para agentes operarem dispositivos físicos sob limites de segurança definidos por dispositivo. A contribuição da Arm amplia descoberta e controle de sensores e robôs em rede, inclusive equipamentos de baixa memória e consumo.
+
+  A Universal Robots já usou MHS para permitir programação de braços robóticos por agentes, mas ainda trabalha para disponibilizá-lo no software de clientes. A AWS está adicionando suporte ao toolkit Strands Agents; a abertura do padrão como código aberto ainda é futura. Não há implantação em agronegócio, mineração ou óleo e gás demonstrada no anúncio.
+- Por que importa: Sinal de convergência entre agentes e automação física; projetos com sensores e robôs devem observar maturidade, limites de segurança e disponibilidade antes de adoção.
+- Tags: #anthropic #arm #mhs #agentes-ia #sensores #robotica #automacao-fisica #preview #parceria
+- Relações: [[Atvos — Visão computacional]], [[Vale — GeoIA SAB.IA]]
+- Confiança: alta
+
+### 2026-12-17 07:36 BRT — Google disponibiliza Swarm e Orchestrator no Antigravity corporativo
+
+- Fonte: [Google Cloud — Swarm e Orchestrator no Antigravity](https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team)
+- Publicado: 2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: Clientes Google Cloud podem usar `/swarm` para dividir tarefas de desenvolvimento entre agentes paralelos em worktrees isoladas, com verificadores de diff e testes. O modo Orchestrator alterna Gemini 4 Carbon para planejamento e Hydrogen para execução no mesmo fluxo. É possível combiná-los, sujeito à autorização dos modelos pelo administrador.
+
+  A oferta inclui controles de habilitação do Swarm, limites por desenvolvedor na quota compartilhada, IAM e controles de residência de dados. O blog apresenta ganhos de velocidade e quota como resultados de benchmarks do fornecedor; não os extrapola para bases GIS ou projetos específicos.
+- Por que importa: Amplia opção corporativa para desenvolvimento multiagente governado, útil em bases geoespaciais extensas; custo e qualidade devem ser medidos no contexto próprio.
+- Tags: #google-cloud #antigravity #swarm #orchestrator #agentes-ia #subagentes #worktrees #governanca #release
+- Relações: [[NAVIS / GeoFramework]], [[IMAC — Plataforma GIS]]
+- Confiança: alta
+
+### 2026-12-17 07:36 BRT — Gemini permite testar uma política de agentes sem desativar demais bloqueios
+
+- Fonte: [Google Cloud — notas da Gemini Enterprise Agent Platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes)
+- Publicado: 2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A plataforma passou a aceitar `dryRun=true` em uma política individual de governança semântica, pela interface ou API REST. A política é avaliada e seu veredito registrado, mas não bloqueia a ação; as demais políticas da mesma requisição continuam em vigor. Os logs permitem comparar o resultado simulado com o veredito efetivamente aplicado.
+
+  Cada resposta com chamada de ferramenta que corresponda a uma ou mais políticas em dry run acrescenta uma avaliação cobrada. A avaliação é amostrada fora do caminho da requisição, então parte das amostras pode ser descartada sob carga contínua. O recurso é distinto do dry run global, que suspende a aplicação de todas as políticas.
+- Por que importa: Facilita calibrar regras de agentes e ferramentas sem abrir mão dos bloqueios já ativos; custo e amostragem precisam entrar no plano de teste.
+- Tags: #google-cloud #gemini #agentes-ia #governanca #politicas #dry-run #seguranca #api
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-17 07:36 BRT — AWS lança delegação entre organizações com identidade por agente
+
+- Fonte: [AWS — IAM Cross Organization Delegation and Access](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/)
+- Publicado: 2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O AWS IAM lançou Cross Organization Delegation and Access (CODA) para parceiros, provedores de serviços e equipes centrais gerenciarem contas de clientes. O provedor solicita acesso a conta, unidade organizacional ou organização; o cliente aprova permissões e prazo, e a AWS implanta papéis IAM. Cada profissional ou agente recebe credenciais temporárias ligadas à própria identidade.
+
+  O CloudTrail do cliente registra provedor, delegação e identidade de cada sessão, e o cliente pode revogar acesso. CODA é opt-in, sem cobrança adicional para clientes Business Support+, Enterprise Support, Unified Operations ou Partner-Led Support; requer contato com AWS Support e não cobre regiões comerciais opt-in.
+- Por que importa: Substitui parte da configuração manual de papéis entre organizações por delegação auditável e revogável, relevante a agentes que operam ambientes de clientes.
+- Tags: #aws #iam #coda #agentes-ia #credenciais-temporarias #auditoria #cloudtrail #seguranca #release
+- Relações: [[NAVIS / GeoFramework]], [[IMAC — Plataforma GIS]]
+- Confiança: alta
+
+### 2026-12-17 07:36 BRT — XPRIZE abre pilotos financiados para tecnologias de incêndios florestais
+
+- Fonte: [XPRIZE — Wildfire Impact Pilot](https://www.xprize.org/news/announcing-the-xprize-wildfire-impact-pilot)
+- Publicado: 2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A XPRIZE abriu candidaturas para órgãos de combate a incêndios, departamentos florestais, concessionárias e gestores de áreas naturais receberem de US$ 25 mil a US$ 250 mil por piloto de dois a nove meses. Os projetos devem implantar e avaliar em campo tecnologias de monitoramento, detecção ou supressão já avaliadas pela competição XPRIZE Wildfire. A fase tem apoio da PG&E e da Gordon and Betty Moore Foundation.
+
+  Seleção e pareamento estão previstos a partir de janeiro de 2027; operações de campo devem se estender até janeiro de 2028. O anúncio trata de financiamento e preparação dos testes, não de implantações concluídas nem de desempenho comprovado em operação prolongada.
+- Por que importa: Cria caminho financiado para validar tecnologia de incêndios em ambiente operacional florestal; vínculo com projetos abaixo é oportunidade de avaliação, não participação anunciada.
+- Tags: #florestal #incendios-florestais #xprize #monitoramento #deteccao #supressao #piloto #financiamento
+- Relações: [[Eucatex — Monitoramento de vigor florestal]], [[IMAC — Plataforma GIS]]
+- Confiança: alta
 
 ### 2026-12-16 07:37 BRT — ArcGIS Enterprise 12.2 no Kubernetes adiciona MCP e validação geoespacial nativa
 
