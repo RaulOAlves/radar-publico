@@ -1,0 +1,228 @@
+{
+  "edition_date": "2026-12-18",
+  "edition_id": "radar-2026-12-18T07:34:00-03:00",
+  "generated_at": "2026-12-18T07:34:00-03:00",
+  "items": [
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-8e7b1ebc00f5ca21",
+      "image": "https://opengraph.githubassets.com/bb4f62d2c1de8c89fad461385fad4c6a034c1d8de13b000a83c2a75e9d819c5c/anthropics/claude-code/releases/tag/v2.1.352",
+      "published": "2026-12-17 18:35 (fuso não exibido na página do GitHub; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — release Claude Code v2.1.352",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "O Claude Code 2.1.352 permite definir regras `deny` e `ask` para um parâmetro específico de uma ferramenta MCP nos arquivos de configuração. A versão também adiciona `pluginRedirects`, para organizações redirecionarem usuários a cópias aprovadas de plugins em marketplace gerenciado, e `sandbox.network.allowLocalPorts`, que libera portas locais específicas a comandos em sandbox no macOS.\n\nO release corrige perda do histórico ao retomar sessões headless, SDK e cloud, retomada de agentes de workflow do início após limite de uso ou interrupção e situações em que ações já iniciadas eram apresentadas como rejeitadas. As correções se referem aos casos descritos na nota, não a uma garantia universal para todos os fluxos.",
+      "tags": [
+        "anthropic",
+        "claude-code",
+        "mcp",
+        "agentes-ia",
+        "seguranca",
+        "governanca",
+        "sandbox",
+        "confiabilidade",
+        "release"
+      ],
+      "title": "Claude Code 2.1.352 reforça regras de ferramentas MCP e recuperação de sessões",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "why_it_matters": "Regras granulares e plugins aprovados ajudam a governar ações de agentes sobre dados e serviços; correções de retomada reduzem risco de retrabalho em automações não idempotentes."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-fdbc306787800d20",
+      "image": "https://opengraph.githubassets.com/14246b5b8c4a9c7b175b39ffd1de403b4022f0bc2d9f3df2de371636c0747347/openai/codex/releases/tag/rust-v0.179.0",
+      "published": "2026-12-17 22:51 (fuso não exibido na página do GitHub; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "OpenAI — release Codex 0.179.0",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "O Codex 0.179.0 passa a exigir aprovação separada ao repetir fora da sandbox um comando que havia sido executado sob restrições. Corrige também a preservação de restrições somente leitura quando diretórios são acessados por links simbólicos. Essas são correções de controles de execução, não uma mudança declarada na política de todas as instalações.\n\nA versão restaura ferramentas MCP em turnos posteriores quando o servidor falha temporariamente na inicialização por HTTP. Também adiciona autocompletar de nomes de servidores no comando `/mcp login`.",
+      "tags": [
+        "openai",
+        "codex",
+        "mcp",
+        "agentes-ia",
+        "sandbox",
+        "aprovacao",
+        "seguranca",
+        "confiabilidade",
+        "release"
+      ],
+      "title": "Codex 0.179.0 reforça aprovação de sandbox e recupera ferramentas MCP",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "why_it_matters": "Fecha rotas de perda de isolamento ou aprovação implícita e melhora a resiliência das integrações MCP em fluxos de desenvolvimento automatizados."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-aef4ed9711f36e10",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "ESA Φ-lab — BulletInSAR para monitoramento de deformação",
+      "source_meta": {
+        "domain": "philab.esa.int"
+      },
+      "summary": "O projeto BulletInSAR, cofinanciado pela ESA InCubed e desenvolvido pela TRE ALTAMIRA, combina séries interferométricas de radar Sentinel-1, modelos de elevação e aprendizado de máquina para gerar boletins sobre deformação do terreno. A ESA informa que o método já integra a oferta operacional da empresa e entrega resultados pela plataforma TREmaps.\n\nEm análise retrospectiva de deslizamento ocorrido em agosto de 2026 numa mina de ouro artesanal na República Centro-Africana, a série mostrou mudança de tendência meses antes da ruptura. Isso não demonstra previsão em tempo real nem que um alerta teria evitado o evento; a própria ESA descreve ação mitigadora como hipótese caso houvesse monitoramento ativo.",
+      "tags": [
+        "esa",
+        "sentinel-1",
+        "insar",
+        "aprendizado-de-maquina",
+        "mineracao",
+        "deformacao",
+        "taludes",
+        "monitoramento-geotecnico",
+        "implantacao"
+      ],
+      "title": "ESA descreve BulletInSAR operacional para monitorar deformação em minas",
+      "url": "https://philab.esa.int/from-space-to-a-safer-ground-meet-bulletinsar/",
+      "why_it_matters": "Caso técnico para avaliar InSAR contínuo em taludes, subsidência e fechamento de minas; exige validação local e integração com instrumentação e protocolos de segurança."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-c515fdf6ace3b60b",
+      "published": "2026-12-17 16:47 ET (18:47 BRT); dentro da janela móvel de 24 horas.",
+      "source": "Arca/GlobeNewswire — projeto AMI na antiga Bell Mine",
+      "source_meta": {
+        "domain": "www.globenewswire.com"
+      },
+      "summary": "A Arca anunciou o projeto AMI na antiga Bell Mine, em Québec, para mineralizar CO₂ atmosférico em rejeitos de mineração. O plano comercial prevê capacidade de cerca de 24 mil toneladas de CO₂ por ano. Compradores do consórcio Frontier contrataram aproximadamente 170.771 toneladas de remoção por US$ 84 milhões para entrega entre 2031 e 2039; acordo com a proprietária 3R Minéral dá acesso exclusivo a material para o projeto.\n\nA planta comercial ainda precisa ser construída e demonstrar desempenho em escala. Um piloto financiado pela NorthX deve ampliar em dez vezes a capacidade de processamento anterior; volume contratado e capacidade projetada não são remoções já verificadas. A empresa informa que cada tonelada entregue será verificada por protocolo independente.",
+      "tags": [
+        "mineracao",
+        "rejeitos",
+        "carbono",
+        "mineralizacao",
+        "economia-circular",
+        "arca",
+        "frontier",
+        "offtake",
+        "implantacao"
+      ],
+      "title": "Arca contrata remoção de carbono com rejeitos de antiga mina",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424090/0/en/arca-announces-landmark-carbon-removal-project-to-build-canada-s-next-clean-technology-industry.html",
+      "why_it_matters": "Contratos e acesso ao rejeito dão caminho comercial verificável para reaproveitar passivo mineiro; métricas reais de remoção e custo dependem da implantação."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-d788c1a8caa4d070",
+      "image": "https://blacksky.com/wp-content/uploads/2026/12/BlackSky_Gen-3_Myanmar_16Dec2026-1024x576.png",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "BlackSky — sexta unidade Gen-3 entrega primeira imagem",
+      "source_meta": {
+        "domain": "blacksky.com"
+      },
+      "summary": "A BlackSky informou que seu sexto satélite Gen-3 coletou e processou a primeira imagem em até 36 horas após o lançamento e entrou em operação geradora de receita. A nova unidade adiciona capacidade de imagem de 35 cm à constelação. O comunicado identifica uma imagem de Yangon capturada em 16 de dezembro às 02:47 UTC.\n\nA empresa afirma que a unidade amplia oportunidades de revisita e aquisição sob demanda, mas não informa neste comunicado nova cadência quantificada por região, preço ou contrato setorial específico. A operação comercial é da plataforma BlackSky, não implantação anunciada nos projetos cadastrados.",
+      "tags": [
+        "blacksky",
+        "satelites",
+        "alta-resolucao",
+        "35cm",
+        "sensoriamento-remoto",
+        "monitoramento",
+        "capacidade",
+        "operacao-comercial"
+      ],
+      "title": "BlackSky põe sexto satélite Gen-3 em operação comercial",
+      "url": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
+      "why_it_matters": "Mais capacidade de imagem muito alta resolução pode reforçar monitoramento de ativos e mudanças; cobertura, custo e licença precisam ser avaliados por caso."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-a5a67943af6a73cf",
+      "image": "https://hitachikenki.scene7.com/is/image/hitachikenki/26-12-17",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Hitachi Construction Machinery — incorporação da DeepX",
+      "source_meta": {
+        "domain": "www.hitachicm.com"
+      },
+      "summary": "A Hitachi Construction Machinery anunciou que a DeepX, desenvolvedora de sistemas de autonomia com IA para escavadeiras, tratores e compactadores, tornou-se sua subsidiária consolidada após aquisição concluída em 2 de dezembro. A combinação une controle e segurança das máquinas e ambiente de testes da Hitachi ao software de percepção, decisão e operação da DeepX.\n\nA DeepX já havia implantado suas soluções em locais de obra, segundo a Hitachi. A companhia pretende acelerar demonstrações e uso em construção e mineração e explorar soluções abertas a máquinas de fabricantes distintos. O anúncio não informa uma nova frota mineira autônoma em operação nem resultados quantitativos da integração.",
+      "tags": [
+        "hitachi",
+        "deepx",
+        "mineracao",
+        "equipamentos-autonomos",
+        "ia-fisica",
+        "robotica",
+        "aquisicao",
+        "parceria"
+      ],
+      "title": "Hitachi integra DeepX para desenvolver máquinas autônomas",
+      "url": "https://www.hitachicm.com/global/en/news/press-releases/2026/26-12-17/",
+      "why_it_matters": "Aproxima automação de equipamentos pesados de rede comercial e engenharia de um grande fabricante; efeito em minas ainda depende de testes e implantação."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-b60ed74231ed8129",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "USGS EROS — Annual NLCD para o Havaí",
+      "source_meta": {
+        "domain": "www.usgs.gov"
+      },
+      "summary": "O USGS expandiu o Annual National Land Cover Database para o Havaí com séries anuais de 2000 a 2025. O pacote reúne seis rasters de 30 m: classes de cobertura, mudança anual, confiança, superfície impermeável fracionária, descrição de impermeabilização e dia da mudança espectral. Também foram publicados dados de referência e validação, com interpretação de 1.000 parcelas de 30 m para os anos de 1999 a 2025.\n\nDados e serviços estão disponíveis por EarthExplorer, MRLC, ScienceBase, serviços web e S3. A cobertura nova é apenas do Havaí; não fornece mapa operacional para o Brasil nem valida diretamente modelos brasileiros.",
+      "tags": [
+        "usgs",
+        "landsat",
+        "nlcd",
+        "cobertura-da-terra",
+        "mudanca-de-uso",
+        "validacao",
+        "sensoriamento-remoto",
+        "dados-abertos",
+        "release"
+      ],
+      "title": "USGS amplia base anual de cobertura da terra para o Havaí",
+      "url": "https://www.usgs.gov/centers/eros/news/annual-nlcd-reveals-how-hawaiis-landscape-changing",
+      "why_it_matters": "Referência metodológica aberta para séries longas, incerteza e validação de mudança de cobertura; adaptação a projetos brasileiros exige dados e avaliação próprios."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-62c2c1876bda3762",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "LibertyStream/Mercuria — contrato de compra de carbonato de lítio",
+      "source_meta": {
+        "domain": "libertystream.com"
+      },
+      "summary": "LibertyStream e Mercuria firmaram contrato plurianual de compra de carbonato de lítio produzido a partir de salmoura de campos petrolíferos. O prazo inicial vai de 2027 a 2030, com volume de compra obrigatória condicionado às cláusulas contratuais e opções adicionais que podem levar o total anunciado a 50.500 toneladas de equivalente de carbonato de lítio.\n\nA LibertyStream já produz no demonstrador Freedom Launchpad, no Texas, mas sua primeira instalação comercial Freedom 1 ainda é planejada. As entregas dependem de desenvolver e comissionar capacidade suficiente; volume contratado não equivale a produção atual. O projeto pretende usar extração direta de lítio e infraestrutura existente de água de campos de óleo e gás.",
+      "tags": [
+        "oleo-e-gas",
+        "agua-produzida",
+        "litio",
+        "extracao-direta",
+        "minerais-criticos",
+        "libertystream",
+        "mercuria",
+        "offtake",
+        "parceria"
+      ],
+      "title": "LibertyStream e Mercuria contratam lítio de água produzida em campo petrolífero",
+      "url": "https://libertystream.com/wp-content/uploads/2026/12/2026-12-17-LibertyStream-Mercuria-Offtake-Agreement.pdf",
+      "why_it_matters": "Contrato de demanda cria rota comercial para valorizar água produzida; escala e economia da extração ainda precisam de comprovação na planta comercial."
+    }
+  ],
+  "methodology": {
+    "summary": "Edição diária com seleção editorial de novidades de alto sinal, deduplicação e fontes rastreáveis.",
+    "version": "1"
+  },
+  "metrics": {
+    "high_confidence": 8,
+    "signals": 8,
+    "sources": 7
+  },
+  "schema_version": "1.0",
+  "status": "publicado"
+}

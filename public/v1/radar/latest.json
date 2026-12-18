@@ -1,215 +1,217 @@
 {
-  "edition_date": "2026-12-17",
-  "edition_id": "radar-2026-12-17T07:36:00-03:00",
-  "generated_at": "2026-12-17T07:36:00-03:00",
+  "edition_date": "2026-12-18",
+  "edition_id": "radar-2026-12-18T07:34:00-03:00",
+  "generated_at": "2026-12-18T07:34:00-03:00",
   "items": [
     {
       "confidence": "alta",
-      "edition_at": "2026-12-17T07:36:00-03:00",
-      "edition_date": "2026-12-17",
-      "id": "radar-c5495d81227c9de2",
-      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Esri — futuro do ArcGIS Navigator",
-      "source_meta": {
-        "domain": "www.esri.com"
-      },
-      "summary": "A Esri informou que o ArcGIS Navigator está temporariamente indisponível para novos downloads pelo Google Play em aparelhos Android 14 ou posteriores por exigências de compatibilidade. Instalações existentes podem continuar em uso; para novas instalações, a empresa indica download direto pelo suporte ou distribuição corporativa via MDM.\n\nUma nova geração para iOS e Android está em desenvolvimento, com beta pretendida para 2027 e produção posterior sem data definida. Não se trata de lançamento da nova versão. O aviso afeta equipes que dependem de navegação offline, vias privadas e roteamento até ativos sem endereço convencional.",
-      "tags": [
-        "esri",
-        "arcgis-navigator",
-        "android",
-        "navegacao-offline",
-        "equipes-de-campo",
-        "logistica",
-        "ciclo-de-vida"
-      ],
-      "title": "ArcGIS Navigator fica indisponível para novos downloads em Android 14+",
-      "url": "https://www.esri.com/arcgis-blog/products/navigator/field-mobility/arcgis-navigator-the-future-of-field-navigation",
-      "why_it_matters": "Operações de campo precisam revisar provisionamento de dispositivos Android e plano de atualização; aplicação aos projetos é inferência operacional, não incidente anunciado neles."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-17T07:36:00-03:00",
-      "edition_date": "2026-12-17",
-      "id": "radar-a1e774bd9fee4b3c",
-      "image": "https://opengraph.githubassets.com/aa81799c54a57e31be911eb951663baffa12e0ae8b5d98df03d9faa3ca0d1b93/anthropics/claude-code/releases/tag/v2.1.349",
-      "published": "2026-12-16 18:15 UTC (15:15 BRT, conforme API oficial do GitHub); dentro da janela móvel de 24 horas.",
-      "source": "Anthropic — release Claude Code v2.1.349",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-8e7b1ebc00f5ca21",
+      "image": "https://opengraph.githubassets.com/bb4f62d2c1de8c89fad461385fad4c6a034c1d8de13b000a83c2a75e9d819c5c/anthropics/claude-code/releases/tag/v2.1.352",
+      "published": "2026-12-17 18:35 (fuso não exibido na página do GitHub; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — release Claude Code v2.1.352",
       "source_meta": {
         "domain": "github.com"
       },
-      "summary": "O Claude Code 2.1.349 adiciona assinatura de eventos enviados por servidores MCP em beta opt-in para planos Pro, Max e Ultra, além de solicitar login quando servidor MCP ou conector pede autenticação durante uma chamada de ferramenta. O release corrige perda de todas as ferramentas de um servidor quando uma definição MCP vem malformada e falha em solicitar o escopo OAuth requerido.\n\nTambém corrige casos em que uma sessão retomada após encerramento abrupto repetia comando ou edição, perda de chamadas com hooks `PreToolUse` e problemas com subagentes. As notas descrevem correções de condições específicas, não garantem que toda instalação tenha sido afetada.",
+      "summary": "O Claude Code 2.1.352 permite definir regras `deny` e `ask` para um parâmetro específico de uma ferramenta MCP nos arquivos de configuração. A versão também adiciona `pluginRedirects`, para organizações redirecionarem usuários a cópias aprovadas de plugins em marketplace gerenciado, e `sandbox.network.allowLocalPorts`, que libera portas locais específicas a comandos em sandbox no macOS.\n\nO release corrige perda do histórico ao retomar sessões headless, SDK e cloud, retomada de agentes de workflow do início após limite de uso ou interrupção e situações em que ações já iniciadas eram apresentadas como rejeitadas. As correções se referem aos casos descritos na nota, não a uma garantia universal para todos os fluxos.",
       "tags": [
         "anthropic",
         "claude-code",
         "mcp",
-        "oauth",
-        "hooks",
-        "subagentes",
+        "agentes-ia",
+        "seguranca",
+        "governanca",
+        "sandbox",
         "confiabilidade",
         "release"
       ],
-      "title": "Claude Code 2.1.349 adiciona eventos MCP e corrige retomada de ações",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-      "why_it_matters": "Melhora confiabilidade de automações com MCP, hooks e subagentes, sobretudo quando ações externas podem não ser idempotentes."
+      "title": "Claude Code 2.1.352 reforça regras de ferramentas MCP e recuperação de sessões",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "why_it_matters": "Regras granulares e plugins aprovados ajudam a governar ações de agentes sobre dados e serviços; correções de retomada reduzem risco de retrabalho em automações não idempotentes."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-17T07:36:00-03:00",
-      "edition_date": "2026-12-17",
-      "id": "radar-319e3aa3989b1242",
-      "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
-      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Google Cloud — notas de lançamento do GKE",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-fdbc306787800d20",
+      "image": "https://opengraph.githubassets.com/14246b5b8c4a9c7b175b39ffd1de403b4022f0bc2d9f3df2de371636c0747347/openai/codex/releases/tag/rust-v0.179.0",
+      "published": "2026-12-17 22:51 (fuso não exibido na página do GitHub; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "OpenAI — release Codex 0.179.0",
       "source_meta": {
-        "domain": "docs.cloud.google.com"
+        "domain": "github.com"
       },
-      "summary": "Agent Identity for GKE passou à disponibilidade geral. Cada workload de agente pode obter identidade própria, certificados X.509 com rotação automática e tokens de acesso e identidade vinculados a certificado, em vez de compartilhar credenciais genéricas. Para novos clusters, a nota exige ao menos GKE 1.37.3-gke.1094000 no canal Rapid ou 1.37.2-gke.1803000 nos canais Regular e Extended.\n\nTokens de identidade emitidos pelo servidor de metadados do GKE podem trazer projeto, nome e UID do Pod no formato completo. Isso permite atribuir chamadas a uma carga de trabalho específica; configuração e autorização dos serviços acessados continuam responsabilidade da equipe.",
+      "summary": "O Codex 0.179.0 passa a exigir aprovação separada ao repetir fora da sandbox um comando que havia sido executado sob restrições. Corrige também a preservação de restrições somente leitura quando diretórios são acessados por links simbólicos. Essas são correções de controles de execução, não uma mudança declarada na política de todas as instalações.\n\nA versão restaura ferramentas MCP em turnos posteriores quando o servidor falha temporariamente na inicialização por HTTP. Também adiciona autocompletar de nomes de servidores no comando `/mcp login`.",
       "tags": [
-        "google-cloud",
-        "gke",
-        "identidade-de-agentes",
-        "x509",
-        "tokens",
+        "openai",
+        "codex",
+        "mcp",
+        "agentes-ia",
+        "sandbox",
+        "aprovacao",
         "seguranca",
-        "kubernetes",
+        "confiabilidade",
         "release"
       ],
-      "title": "Google libera identidade individual de agentes no GKE",
-      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-new-features",
-      "why_it_matters": "Base técnica para autenticar e auditar agentes que acessam serviços corporativos, inclusive integrações GIS, com menor dependência de segredos compartilhados."
+      "title": "Codex 0.179.0 reforça aprovação de sandbox e recupera ferramentas MCP",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "why_it_matters": "Fecha rotas de perda de isolamento ou aprovação implícita e melhora a resiliência das integrações MCP em fluxos de desenvolvimento automatizados."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-17T07:36:00-03:00",
-      "edition_date": "2026-12-17",
-      "id": "radar-cf141fdc12f8c7b1",
-      "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
-      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Anthropic — Model Hardware Standard com Arm",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-aef4ed9711f36e10",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "ESA Φ-lab — BulletInSAR para monitoramento de deformação",
       "source_meta": {
-        "domain": "www.anthropic.com"
+        "domain": "philab.esa.int"
       },
-      "summary": "Anthropic, HHMI Janelia e Arm avançaram o Model Hardware Standard (MHS), especificação em prévia de pesquisa para agentes operarem dispositivos físicos sob limites de segurança definidos por dispositivo. A contribuição da Arm amplia descoberta e controle de sensores e robôs em rede, inclusive equipamentos de baixa memória e consumo.\n\nA Universal Robots já usou MHS para permitir programação de braços robóticos por agentes, mas ainda trabalha para disponibilizá-lo no software de clientes. A AWS está adicionando suporte ao toolkit Strands Agents; a abertura do padrão como código aberto ainda é futura. Não há implantação em agronegócio, mineração ou óleo e gás demonstrada no anúncio.",
+      "summary": "O projeto BulletInSAR, cofinanciado pela ESA InCubed e desenvolvido pela TRE ALTAMIRA, combina séries interferométricas de radar Sentinel-1, modelos de elevação e aprendizado de máquina para gerar boletins sobre deformação do terreno. A ESA informa que o método já integra a oferta operacional da empresa e entrega resultados pela plataforma TREmaps.\n\nEm análise retrospectiva de deslizamento ocorrido em agosto de 2026 numa mina de ouro artesanal na República Centro-Africana, a série mostrou mudança de tendência meses antes da ruptura. Isso não demonstra previsão em tempo real nem que um alerta teria evitado o evento; a própria ESA descreve ação mitigadora como hipótese caso houvesse monitoramento ativo.",
       "tags": [
-        "anthropic",
-        "arm",
-        "mhs",
-        "agentes-ia",
-        "sensores",
+        "esa",
+        "sentinel-1",
+        "insar",
+        "aprendizado-de-maquina",
+        "mineracao",
+        "deformacao",
+        "taludes",
+        "monitoramento-geotecnico",
+        "implantacao"
+      ],
+      "title": "ESA descreve BulletInSAR operacional para monitorar deformação em minas",
+      "url": "https://philab.esa.int/from-space-to-a-safer-ground-meet-bulletinsar/",
+      "why_it_matters": "Caso técnico para avaliar InSAR contínuo em taludes, subsidência e fechamento de minas; exige validação local e integração com instrumentação e protocolos de segurança."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-c515fdf6ace3b60b",
+      "published": "2026-12-17 16:47 ET (18:47 BRT); dentro da janela móvel de 24 horas.",
+      "source": "Arca/GlobeNewswire — projeto AMI na antiga Bell Mine",
+      "source_meta": {
+        "domain": "www.globenewswire.com"
+      },
+      "summary": "A Arca anunciou o projeto AMI na antiga Bell Mine, em Québec, para mineralizar CO₂ atmosférico em rejeitos de mineração. O plano comercial prevê capacidade de cerca de 24 mil toneladas de CO₂ por ano. Compradores do consórcio Frontier contrataram aproximadamente 170.771 toneladas de remoção por US$ 84 milhões para entrega entre 2031 e 2039; acordo com a proprietária 3R Minéral dá acesso exclusivo a material para o projeto.\n\nA planta comercial ainda precisa ser construída e demonstrar desempenho em escala. Um piloto financiado pela NorthX deve ampliar em dez vezes a capacidade de processamento anterior; volume contratado e capacidade projetada não são remoções já verificadas. A empresa informa que cada tonelada entregue será verificada por protocolo independente.",
+      "tags": [
+        "mineracao",
+        "rejeitos",
+        "carbono",
+        "mineralizacao",
+        "economia-circular",
+        "arca",
+        "frontier",
+        "offtake",
+        "implantacao"
+      ],
+      "title": "Arca contrata remoção de carbono com rejeitos de antiga mina",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424090/0/en/arca-announces-landmark-carbon-removal-project-to-build-canada-s-next-clean-technology-industry.html",
+      "why_it_matters": "Contratos e acesso ao rejeito dão caminho comercial verificável para reaproveitar passivo mineiro; métricas reais de remoção e custo dependem da implantação."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-d788c1a8caa4d070",
+      "image": "https://blacksky.com/wp-content/uploads/2026/12/BlackSky_Gen-3_Myanmar_16Dec2026-1024x576.png",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "BlackSky — sexta unidade Gen-3 entrega primeira imagem",
+      "source_meta": {
+        "domain": "blacksky.com"
+      },
+      "summary": "A BlackSky informou que seu sexto satélite Gen-3 coletou e processou a primeira imagem em até 36 horas após o lançamento e entrou em operação geradora de receita. A nova unidade adiciona capacidade de imagem de 35 cm à constelação. O comunicado identifica uma imagem de Yangon capturada em 16 de dezembro às 02:47 UTC.\n\nA empresa afirma que a unidade amplia oportunidades de revisita e aquisição sob demanda, mas não informa neste comunicado nova cadência quantificada por região, preço ou contrato setorial específico. A operação comercial é da plataforma BlackSky, não implantação anunciada nos projetos cadastrados.",
+      "tags": [
+        "blacksky",
+        "satelites",
+        "alta-resolucao",
+        "35cm",
+        "sensoriamento-remoto",
+        "monitoramento",
+        "capacidade",
+        "operacao-comercial"
+      ],
+      "title": "BlackSky põe sexto satélite Gen-3 em operação comercial",
+      "url": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
+      "why_it_matters": "Mais capacidade de imagem muito alta resolução pode reforçar monitoramento de ativos e mudanças; cobertura, custo e licença precisam ser avaliados por caso."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-a5a67943af6a73cf",
+      "image": "https://hitachikenki.scene7.com/is/image/hitachikenki/26-12-17",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Hitachi Construction Machinery — incorporação da DeepX",
+      "source_meta": {
+        "domain": "www.hitachicm.com"
+      },
+      "summary": "A Hitachi Construction Machinery anunciou que a DeepX, desenvolvedora de sistemas de autonomia com IA para escavadeiras, tratores e compactadores, tornou-se sua subsidiária consolidada após aquisição concluída em 2 de dezembro. A combinação une controle e segurança das máquinas e ambiente de testes da Hitachi ao software de percepção, decisão e operação da DeepX.\n\nA DeepX já havia implantado suas soluções em locais de obra, segundo a Hitachi. A companhia pretende acelerar demonstrações e uso em construção e mineração e explorar soluções abertas a máquinas de fabricantes distintos. O anúncio não informa uma nova frota mineira autônoma em operação nem resultados quantitativos da integração.",
+      "tags": [
+        "hitachi",
+        "deepx",
+        "mineracao",
+        "equipamentos-autonomos",
+        "ia-fisica",
         "robotica",
-        "automacao-fisica",
-        "preview",
+        "aquisicao",
         "parceria"
       ],
-      "title": "Anthropic e Arm ampliam padrão para agentes operarem sensores e robôs",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "why_it_matters": "Sinal de convergência entre agentes e automação física; projetos com sensores e robôs devem observar maturidade, limites de segurança e disponibilidade antes de adoção."
+      "title": "Hitachi integra DeepX para desenvolver máquinas autônomas",
+      "url": "https://www.hitachicm.com/global/en/news/press-releases/2026/26-12-17/",
+      "why_it_matters": "Aproxima automação de equipamentos pesados de rede comercial e engenharia de um grande fabricante; efeito em minas ainda depende de testes e implantação."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-17T07:36:00-03:00",
-      "edition_date": "2026-12-17",
-      "id": "radar-cf1abe59358fab83",
-      "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_YOR4j3W.max-2000x2000.jpg",
-      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Google Cloud — Swarm e Orchestrator no Antigravity",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-b60ed74231ed8129",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "USGS EROS — Annual NLCD para o Havaí",
       "source_meta": {
-        "domain": "cloud.google.com"
+        "domain": "www.usgs.gov"
       },
-      "summary": "Clientes Google Cloud podem usar `/swarm` para dividir tarefas de desenvolvimento entre agentes paralelos em worktrees isoladas, com verificadores de diff e testes. O modo Orchestrator alterna Gemini 4 Carbon para planejamento e Hydrogen para execução no mesmo fluxo. É possível combiná-los, sujeito à autorização dos modelos pelo administrador.\n\nA oferta inclui controles de habilitação do Swarm, limites por desenvolvedor na quota compartilhada, IAM e controles de residência de dados. O blog apresenta ganhos de velocidade e quota como resultados de benchmarks do fornecedor; não os extrapola para bases GIS ou projetos específicos.",
+      "summary": "O USGS expandiu o Annual National Land Cover Database para o Havaí com séries anuais de 2000 a 2025. O pacote reúne seis rasters de 30 m: classes de cobertura, mudança anual, confiança, superfície impermeável fracionária, descrição de impermeabilização e dia da mudança espectral. Também foram publicados dados de referência e validação, com interpretação de 1.000 parcelas de 30 m para os anos de 1999 a 2025.\n\nDados e serviços estão disponíveis por EarthExplorer, MRLC, ScienceBase, serviços web e S3. A cobertura nova é apenas do Havaí; não fornece mapa operacional para o Brasil nem valida diretamente modelos brasileiros.",
       "tags": [
-        "google-cloud",
-        "antigravity",
-        "swarm",
-        "orchestrator",
-        "agentes-ia",
-        "subagentes",
-        "worktrees",
-        "governanca",
+        "usgs",
+        "landsat",
+        "nlcd",
+        "cobertura-da-terra",
+        "mudanca-de-uso",
+        "validacao",
+        "sensoriamento-remoto",
+        "dados-abertos",
         "release"
       ],
-      "title": "Google disponibiliza Swarm e Orchestrator no Antigravity corporativo",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team",
-      "why_it_matters": "Amplia opção corporativa para desenvolvimento multiagente governado, útil em bases geoespaciais extensas; custo e qualidade devem ser medidos no contexto próprio."
+      "title": "USGS amplia base anual de cobertura da terra para o Havaí",
+      "url": "https://www.usgs.gov/centers/eros/news/annual-nlcd-reveals-how-hawaiis-landscape-changing",
+      "why_it_matters": "Referência metodológica aberta para séries longas, incerteza e validação de mudança de cobertura; adaptação a projetos brasileiros exige dados e avaliação próprios."
     },
     {
       "confidence": "alta",
-      "edition_at": "2026-12-17T07:36:00-03:00",
-      "edition_date": "2026-12-17",
-      "id": "radar-c26f7280afca5188",
-      "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
-      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Google Cloud — notas da Gemini Enterprise Agent Platform",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-62c2c1876bda3762",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "LibertyStream/Mercuria — contrato de compra de carbonato de lítio",
       "source_meta": {
-        "domain": "docs.cloud.google.com"
+        "domain": "libertystream.com"
       },
-      "summary": "A plataforma passou a aceitar `dryRun=true` em uma política individual de governança semântica, pela interface ou API REST. A política é avaliada e seu veredito registrado, mas não bloqueia a ação; as demais políticas da mesma requisição continuam em vigor. Os logs permitem comparar o resultado simulado com o veredito efetivamente aplicado.\n\nCada resposta com chamada de ferramenta que corresponda a uma ou mais políticas em dry run acrescenta uma avaliação cobrada. A avaliação é amostrada fora do caminho da requisição, então parte das amostras pode ser descartada sob carga contínua. O recurso é distinto do dry run global, que suspende a aplicação de todas as políticas.",
+      "summary": "LibertyStream e Mercuria firmaram contrato plurianual de compra de carbonato de lítio produzido a partir de salmoura de campos petrolíferos. O prazo inicial vai de 2027 a 2030, com volume de compra obrigatória condicionado às cláusulas contratuais e opções adicionais que podem levar o total anunciado a 50.500 toneladas de equivalente de carbonato de lítio.\n\nA LibertyStream já produz no demonstrador Freedom Launchpad, no Texas, mas sua primeira instalação comercial Freedom 1 ainda é planejada. As entregas dependem de desenvolver e comissionar capacidade suficiente; volume contratado não equivale a produção atual. O projeto pretende usar extração direta de lítio e infraestrutura existente de água de campos de óleo e gás.",
       "tags": [
-        "google-cloud",
-        "gemini",
-        "agentes-ia",
-        "governanca",
-        "politicas",
-        "dry-run",
-        "seguranca",
-        "api"
+        "oleo-e-gas",
+        "agua-produzida",
+        "litio",
+        "extracao-direta",
+        "minerais-criticos",
+        "libertystream",
+        "mercuria",
+        "offtake",
+        "parceria"
       ],
-      "title": "Gemini permite testar uma política de agentes sem desativar demais bloqueios",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
-      "why_it_matters": "Facilita calibrar regras de agentes e ferramentas sem abrir mão dos bloqueios já ativos; custo e amostragem precisam entrar no plano de teste."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-17T07:36:00-03:00",
-      "edition_date": "2026-12-17",
-      "id": "radar-f092093d3294fb54",
-      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "AWS — IAM Cross Organization Delegation and Access",
-      "source_meta": {
-        "domain": "aws.amazon.com"
-      },
-      "summary": "O AWS IAM lançou Cross Organization Delegation and Access (CODA) para parceiros, provedores de serviços e equipes centrais gerenciarem contas de clientes. O provedor solicita acesso a conta, unidade organizacional ou organização; o cliente aprova permissões e prazo, e a AWS implanta papéis IAM. Cada profissional ou agente recebe credenciais temporárias ligadas à própria identidade.\n\nO CloudTrail do cliente registra provedor, delegação e identidade de cada sessão, e o cliente pode revogar acesso. CODA é opt-in, sem cobrança adicional para clientes Business Support+, Enterprise Support, Unified Operations ou Partner-Led Support; requer contato com AWS Support e não cobre regiões comerciais opt-in.",
-      "tags": [
-        "aws",
-        "iam",
-        "coda",
-        "agentes-ia",
-        "credenciais-temporarias",
-        "auditoria",
-        "cloudtrail",
-        "seguranca",
-        "release"
-      ],
-      "title": "AWS lança delegação entre organizações com identidade por agente",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
-      "why_it_matters": "Substitui parte da configuração manual de papéis entre organizações por delegação auditável e revogável, relevante a agentes que operam ambientes de clientes."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-17T07:36:00-03:00",
-      "edition_date": "2026-12-17",
-      "id": "radar-a487eb0aee41509e",
-      "image": "https://assets-us-01.kc-usercontent.com:443/9bc15d1f-8a5c-007d-b507-e3496e85af86/4d34b915-91aa-4127-b07b-eda49c370ed8/XPW-LAUNCH_26-12-16__1x1.jpg?w=500",
-      "published": "2026-12-16 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "XPRIZE — Wildfire Impact Pilot",
-      "source_meta": {
-        "domain": "www.xprize.org"
-      },
-      "summary": "A XPRIZE abriu candidaturas para órgãos de combate a incêndios, departamentos florestais, concessionárias e gestores de áreas naturais receberem de US$ 25 mil a US$ 250 mil por piloto de dois a nove meses. Os projetos devem implantar e avaliar em campo tecnologias de monitoramento, detecção ou supressão já avaliadas pela competição XPRIZE Wildfire. A fase tem apoio da PG&E e da Gordon and Betty Moore Foundation.\n\nSeleção e pareamento estão previstos a partir de janeiro de 2027; operações de campo devem se estender até janeiro de 2028. O anúncio trata de financiamento e preparação dos testes, não de implantações concluídas nem de desempenho comprovado em operação prolongada.",
-      "tags": [
-        "florestal",
-        "incendios-florestais",
-        "xprize",
-        "monitoramento",
-        "deteccao",
-        "supressao",
-        "piloto",
-        "financiamento"
-      ],
-      "title": "XPRIZE abre pilotos financiados para tecnologias de incêndios florestais",
-      "url": "https://www.xprize.org/news/announcing-the-xprize-wildfire-impact-pilot",
-      "why_it_matters": "Cria caminho financiado para validar tecnologia de incêndios em ambiente operacional florestal; vínculo com projetos abaixo é oportunidade de avaliação, não participação anunciada."
+      "title": "LibertyStream e Mercuria contratam lítio de água produzida em campo petrolífero",
+      "url": "https://libertystream.com/wp-content/uploads/2026/12/2026-12-17-LibertyStream-Mercuria-Offtake-Agreement.pdf",
+      "why_it_matters": "Contrato de demanda cria rota comercial para valorizar água produzida; escala e economia da extração ainda precisam de comprovação na planta comercial."
     }
   ],
   "methodology": {

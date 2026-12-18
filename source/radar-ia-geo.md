@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-17 07:36 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-18 07:34 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,102 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-18 07:34 BRT — Claude Code 2.1.352 reforça regras de ferramentas MCP e recuperação de sessões
+
+- Fonte: [Anthropic — release Claude Code v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352)
+- Publicado: 2026-12-17 18:35 (fuso não exibido na página do GitHub; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Claude Code 2.1.352 permite definir regras `deny` e `ask` para um parâmetro específico de uma ferramenta MCP nos arquivos de configuração. A versão também adiciona `pluginRedirects`, para organizações redirecionarem usuários a cópias aprovadas de plugins em marketplace gerenciado, e `sandbox.network.allowLocalPorts`, que libera portas locais específicas a comandos em sandbox no macOS.
+
+  O release corrige perda do histórico ao retomar sessões headless, SDK e cloud, retomada de agentes de workflow do início após limite de uso ou interrupção e situações em que ações já iniciadas eram apresentadas como rejeitadas. As correções se referem aos casos descritos na nota, não a uma garantia universal para todos os fluxos.
+- Por que importa: Regras granulares e plugins aprovados ajudam a governar ações de agentes sobre dados e serviços; correções de retomada reduzem risco de retrabalho em automações não idempotentes.
+- Tags: #anthropic #claude-code #mcp #agentes-ia #seguranca #governanca #sandbox #confiabilidade #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-18 07:34 BRT — Codex 0.179.0 reforça aprovação de sandbox e recupera ferramentas MCP
+
+- Fonte: [OpenAI — release Codex 0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0)
+- Publicado: 2026-12-17 22:51 (fuso não exibido na página do GitHub; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O Codex 0.179.0 passa a exigir aprovação separada ao repetir fora da sandbox um comando que havia sido executado sob restrições. Corrige também a preservação de restrições somente leitura quando diretórios são acessados por links simbólicos. Essas são correções de controles de execução, não uma mudança declarada na política de todas as instalações.
+
+  A versão restaura ferramentas MCP em turnos posteriores quando o servidor falha temporariamente na inicialização por HTTP. Também adiciona autocompletar de nomes de servidores no comando `/mcp login`.
+- Por que importa: Fecha rotas de perda de isolamento ou aprovação implícita e melhora a resiliência das integrações MCP em fluxos de desenvolvimento automatizados.
+- Tags: #openai #codex #mcp #agentes-ia #sandbox #aprovacao #seguranca #confiabilidade #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-18 07:34 BRT — ESA descreve BulletInSAR operacional para monitorar deformação em minas
+
+- Fonte: [ESA Φ-lab — BulletInSAR para monitoramento de deformação](https://philab.esa.int/from-space-to-a-safer-ground-meet-bulletinsar/)
+- Publicado: 2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O projeto BulletInSAR, cofinanciado pela ESA InCubed e desenvolvido pela TRE ALTAMIRA, combina séries interferométricas de radar Sentinel-1, modelos de elevação e aprendizado de máquina para gerar boletins sobre deformação do terreno. A ESA informa que o método já integra a oferta operacional da empresa e entrega resultados pela plataforma TREmaps.
+
+  Em análise retrospectiva de deslizamento ocorrido em agosto de 2026 numa mina de ouro artesanal na República Centro-Africana, a série mostrou mudança de tendência meses antes da ruptura. Isso não demonstra previsão em tempo real nem que um alerta teria evitado o evento; a própria ESA descreve ação mitigadora como hipótese caso houvesse monitoramento ativo.
+- Por que importa: Caso técnico para avaliar InSAR contínuo em taludes, subsidência e fechamento de minas; exige validação local e integração com instrumentação e protocolos de segurança.
+- Tags: #esa #sentinel-1 #insar #aprendizado-de-maquina #mineracao #deformacao #taludes #monitoramento-geotecnico #implantacao
+- Relações: [[Itaminas — Monitoramento geotécnico]], [[Vale — Fechamento de minas]]
+- Confiança: alta
+
+### 2026-12-18 07:34 BRT — Arca contrata remoção de carbono com rejeitos de antiga mina
+
+- Fonte: [Arca/GlobeNewswire — projeto AMI na antiga Bell Mine](https://www.globenewswire.com/news-release/2026/12/17/3424090/0/en/arca-announces-landmark-carbon-removal-project-to-build-canada-s-next-clean-technology-industry.html)
+- Publicado: 2026-12-17 16:47 ET (18:47 BRT); dentro da janela móvel de 24 horas.
+- Resumo: A Arca anunciou o projeto AMI na antiga Bell Mine, em Québec, para mineralizar CO₂ atmosférico em rejeitos de mineração. O plano comercial prevê capacidade de cerca de 24 mil toneladas de CO₂ por ano. Compradores do consórcio Frontier contrataram aproximadamente 170.771 toneladas de remoção por US$ 84 milhões para entrega entre 2031 e 2039; acordo com a proprietária 3R Minéral dá acesso exclusivo a material para o projeto.
+
+  A planta comercial ainda precisa ser construída e demonstrar desempenho em escala. Um piloto financiado pela NorthX deve ampliar em dez vezes a capacidade de processamento anterior; volume contratado e capacidade projetada não são remoções já verificadas. A empresa informa que cada tonelada entregue será verificada por protocolo independente.
+- Por que importa: Contratos e acesso ao rejeito dão caminho comercial verificável para reaproveitar passivo mineiro; métricas reais de remoção e custo dependem da implantação.
+- Tags: #mineracao #rejeitos #carbono #mineralizacao #economia-circular #arca #frontier #offtake #implantacao
+- Relações: [[Vale — Fechamento de minas]]
+- Confiança: alta
+
+### 2026-12-18 07:34 BRT — BlackSky põe sexto satélite Gen-3 em operação comercial
+
+- Fonte: [BlackSky — sexta unidade Gen-3 entrega primeira imagem](https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/)
+- Publicado: 2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A BlackSky informou que seu sexto satélite Gen-3 coletou e processou a primeira imagem em até 36 horas após o lançamento e entrou em operação geradora de receita. A nova unidade adiciona capacidade de imagem de 35 cm à constelação. O comunicado identifica uma imagem de Yangon capturada em 16 de dezembro às 02:47 UTC.
+
+  A empresa afirma que a unidade amplia oportunidades de revisita e aquisição sob demanda, mas não informa neste comunicado nova cadência quantificada por região, preço ou contrato setorial específico. A operação comercial é da plataforma BlackSky, não implantação anunciada nos projetos cadastrados.
+- Por que importa: Mais capacidade de imagem muito alta resolução pode reforçar monitoramento de ativos e mudanças; cobertura, custo e licença precisam ser avaliados por caso.
+- Tags: #blacksky #satelites #alta-resolucao #35cm #sensoriamento-remoto #monitoramento #capacidade #operacao-comercial
+- Relações: [[IMAC — Plataforma GIS]], [[Amaggi — Monitoramento de desmatamento]]
+- Confiança: alta
+
+### 2026-12-18 07:34 BRT — Hitachi integra DeepX para desenvolver máquinas autônomas
+
+- Fonte: [Hitachi Construction Machinery — incorporação da DeepX](https://www.hitachicm.com/global/en/news/press-releases/2026/26-12-17/)
+- Publicado: 2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Hitachi Construction Machinery anunciou que a DeepX, desenvolvedora de sistemas de autonomia com IA para escavadeiras, tratores e compactadores, tornou-se sua subsidiária consolidada após aquisição concluída em 2 de dezembro. A combinação une controle e segurança das máquinas e ambiente de testes da Hitachi ao software de percepção, decisão e operação da DeepX.
+
+  A DeepX já havia implantado suas soluções em locais de obra, segundo a Hitachi. A companhia pretende acelerar demonstrações e uso em construção e mineração e explorar soluções abertas a máquinas de fabricantes distintos. O anúncio não informa uma nova frota mineira autônoma em operação nem resultados quantitativos da integração.
+- Por que importa: Aproxima automação de equipamentos pesados de rede comercial e engenharia de um grande fabricante; efeito em minas ainda depende de testes e implantação.
+- Tags: #hitachi #deepx #mineracao #equipamentos-autonomos #ia-fisica #robotica #aquisicao #parceria
+- Relações: nenhuma
+- Confiança: alta
+
+### 2026-12-18 07:34 BRT — USGS amplia base anual de cobertura da terra para o Havaí
+
+- Fonte: [USGS EROS — Annual NLCD para o Havaí](https://www.usgs.gov/centers/eros/news/annual-nlcd-reveals-how-hawaiis-landscape-changing)
+- Publicado: 2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: O USGS expandiu o Annual National Land Cover Database para o Havaí com séries anuais de 2000 a 2025. O pacote reúne seis rasters de 30 m: classes de cobertura, mudança anual, confiança, superfície impermeável fracionária, descrição de impermeabilização e dia da mudança espectral. Também foram publicados dados de referência e validação, com interpretação de 1.000 parcelas de 30 m para os anos de 1999 a 2025.
+
+  Dados e serviços estão disponíveis por EarthExplorer, MRLC, ScienceBase, serviços web e S3. A cobertura nova é apenas do Havaí; não fornece mapa operacional para o Brasil nem valida diretamente modelos brasileiros.
+- Por que importa: Referência metodológica aberta para séries longas, incerteza e validação de mudança de cobertura; adaptação a projetos brasileiros exige dados e avaliação próprios.
+- Tags: #usgs #landsat #nlcd #cobertura-da-terra #mudanca-de-uso #validacao #sensoriamento-remoto #dados-abertos #release
+- Relações: [[Amaggi — Monitoramento de desmatamento]], [[IMAC — Plataforma GIS]]
+- Confiança: alta
+
+### 2026-12-18 07:34 BRT — LibertyStream e Mercuria contratam lítio de água produzida em campo petrolífero
+
+- Fonte: [LibertyStream/Mercuria — contrato de compra de carbonato de lítio](https://libertystream.com/wp-content/uploads/2026/12/2026-12-17-LibertyStream-Mercuria-Offtake-Agreement.pdf)
+- Publicado: 2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: LibertyStream e Mercuria firmaram contrato plurianual de compra de carbonato de lítio produzido a partir de salmoura de campos petrolíferos. O prazo inicial vai de 2027 a 2030, com volume de compra obrigatória condicionado às cláusulas contratuais e opções adicionais que podem levar o total anunciado a 50.500 toneladas de equivalente de carbonato de lítio.
+
+  A LibertyStream já produz no demonstrador Freedom Launchpad, no Texas, mas sua primeira instalação comercial Freedom 1 ainda é planejada. As entregas dependem de desenvolver e comissionar capacidade suficiente; volume contratado não equivale a produção atual. O projeto pretende usar extração direta de lítio e infraestrutura existente de água de campos de óleo e gás.
+- Por que importa: Contrato de demanda cria rota comercial para valorizar água produzida; escala e economia da extração ainda precisam de comprovação na planta comercial.
+- Tags: #oleo-e-gas #agua-produzida #litio #extracao-direta #minerais-criticos #libertystream #mercuria #offtake #parceria
+- Relações: nenhuma
+- Confiança: alta
 
 ### 2026-12-17 07:36 BRT — ArcGIS Navigator fica indisponível para novos downloads em Android 14+
 

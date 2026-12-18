@@ -1,8 +1,218 @@
 {
-  "edition_date": "2026-12-17",
-  "edition_id": "radar-2026-12-17T07:36:00-03:00",
-  "generated_at": "2026-12-17T07:36:00-03:00",
+  "edition_date": "2026-12-18",
+  "edition_id": "radar-2026-12-18T07:34:00-03:00",
+  "generated_at": "2026-12-18T07:34:00-03:00",
   "items": [
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-8e7b1ebc00f5ca21",
+      "image": "https://opengraph.githubassets.com/bb4f62d2c1de8c89fad461385fad4c6a034c1d8de13b000a83c2a75e9d819c5c/anthropics/claude-code/releases/tag/v2.1.352",
+      "published": "2026-12-17 18:35 (fuso não exibido na página do GitHub; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — release Claude Code v2.1.352",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "O Claude Code 2.1.352 permite definir regras `deny` e `ask` para um parâmetro específico de uma ferramenta MCP nos arquivos de configuração. A versão também adiciona `pluginRedirects`, para organizações redirecionarem usuários a cópias aprovadas de plugins em marketplace gerenciado, e `sandbox.network.allowLocalPorts`, que libera portas locais específicas a comandos em sandbox no macOS.\n\nO release corrige perda do histórico ao retomar sessões headless, SDK e cloud, retomada de agentes de workflow do início após limite de uso ou interrupção e situações em que ações já iniciadas eram apresentadas como rejeitadas. As correções se referem aos casos descritos na nota, não a uma garantia universal para todos os fluxos.",
+      "tags": [
+        "anthropic",
+        "claude-code",
+        "mcp",
+        "agentes-ia",
+        "seguranca",
+        "governanca",
+        "sandbox",
+        "confiabilidade",
+        "release"
+      ],
+      "title": "Claude Code 2.1.352 reforça regras de ferramentas MCP e recuperação de sessões",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "why_it_matters": "Regras granulares e plugins aprovados ajudam a governar ações de agentes sobre dados e serviços; correções de retomada reduzem risco de retrabalho em automações não idempotentes."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-fdbc306787800d20",
+      "image": "https://opengraph.githubassets.com/14246b5b8c4a9c7b175b39ffd1de403b4022f0bc2d9f3df2de371636c0747347/openai/codex/releases/tag/rust-v0.179.0",
+      "published": "2026-12-17 22:51 (fuso não exibido na página do GitHub; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "OpenAI — release Codex 0.179.0",
+      "source_meta": {
+        "domain": "github.com"
+      },
+      "summary": "O Codex 0.179.0 passa a exigir aprovação separada ao repetir fora da sandbox um comando que havia sido executado sob restrições. Corrige também a preservação de restrições somente leitura quando diretórios são acessados por links simbólicos. Essas são correções de controles de execução, não uma mudança declarada na política de todas as instalações.\n\nA versão restaura ferramentas MCP em turnos posteriores quando o servidor falha temporariamente na inicialização por HTTP. Também adiciona autocompletar de nomes de servidores no comando `/mcp login`.",
+      "tags": [
+        "openai",
+        "codex",
+        "mcp",
+        "agentes-ia",
+        "sandbox",
+        "aprovacao",
+        "seguranca",
+        "confiabilidade",
+        "release"
+      ],
+      "title": "Codex 0.179.0 reforça aprovação de sandbox e recupera ferramentas MCP",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "why_it_matters": "Fecha rotas de perda de isolamento ou aprovação implícita e melhora a resiliência das integrações MCP em fluxos de desenvolvimento automatizados."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-aef4ed9711f36e10",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "ESA Φ-lab — BulletInSAR para monitoramento de deformação",
+      "source_meta": {
+        "domain": "philab.esa.int"
+      },
+      "summary": "O projeto BulletInSAR, cofinanciado pela ESA InCubed e desenvolvido pela TRE ALTAMIRA, combina séries interferométricas de radar Sentinel-1, modelos de elevação e aprendizado de máquina para gerar boletins sobre deformação do terreno. A ESA informa que o método já integra a oferta operacional da empresa e entrega resultados pela plataforma TREmaps.\n\nEm análise retrospectiva de deslizamento ocorrido em agosto de 2026 numa mina de ouro artesanal na República Centro-Africana, a série mostrou mudança de tendência meses antes da ruptura. Isso não demonstra previsão em tempo real nem que um alerta teria evitado o evento; a própria ESA descreve ação mitigadora como hipótese caso houvesse monitoramento ativo.",
+      "tags": [
+        "esa",
+        "sentinel-1",
+        "insar",
+        "aprendizado-de-maquina",
+        "mineracao",
+        "deformacao",
+        "taludes",
+        "monitoramento-geotecnico",
+        "implantacao"
+      ],
+      "title": "ESA descreve BulletInSAR operacional para monitorar deformação em minas",
+      "url": "https://philab.esa.int/from-space-to-a-safer-ground-meet-bulletinsar/",
+      "why_it_matters": "Caso técnico para avaliar InSAR contínuo em taludes, subsidência e fechamento de minas; exige validação local e integração com instrumentação e protocolos de segurança."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-c515fdf6ace3b60b",
+      "published": "2026-12-17 16:47 ET (18:47 BRT); dentro da janela móvel de 24 horas.",
+      "source": "Arca/GlobeNewswire — projeto AMI na antiga Bell Mine",
+      "source_meta": {
+        "domain": "www.globenewswire.com"
+      },
+      "summary": "A Arca anunciou o projeto AMI na antiga Bell Mine, em Québec, para mineralizar CO₂ atmosférico em rejeitos de mineração. O plano comercial prevê capacidade de cerca de 24 mil toneladas de CO₂ por ano. Compradores do consórcio Frontier contrataram aproximadamente 170.771 toneladas de remoção por US$ 84 milhões para entrega entre 2031 e 2039; acordo com a proprietária 3R Minéral dá acesso exclusivo a material para o projeto.\n\nA planta comercial ainda precisa ser construída e demonstrar desempenho em escala. Um piloto financiado pela NorthX deve ampliar em dez vezes a capacidade de processamento anterior; volume contratado e capacidade projetada não são remoções já verificadas. A empresa informa que cada tonelada entregue será verificada por protocolo independente.",
+      "tags": [
+        "mineracao",
+        "rejeitos",
+        "carbono",
+        "mineralizacao",
+        "economia-circular",
+        "arca",
+        "frontier",
+        "offtake",
+        "implantacao"
+      ],
+      "title": "Arca contrata remoção de carbono com rejeitos de antiga mina",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424090/0/en/arca-announces-landmark-carbon-removal-project-to-build-canada-s-next-clean-technology-industry.html",
+      "why_it_matters": "Contratos e acesso ao rejeito dão caminho comercial verificável para reaproveitar passivo mineiro; métricas reais de remoção e custo dependem da implantação."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-d788c1a8caa4d070",
+      "image": "https://blacksky.com/wp-content/uploads/2026/12/BlackSky_Gen-3_Myanmar_16Dec2026-1024x576.png",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "BlackSky — sexta unidade Gen-3 entrega primeira imagem",
+      "source_meta": {
+        "domain": "blacksky.com"
+      },
+      "summary": "A BlackSky informou que seu sexto satélite Gen-3 coletou e processou a primeira imagem em até 36 horas após o lançamento e entrou em operação geradora de receita. A nova unidade adiciona capacidade de imagem de 35 cm à constelação. O comunicado identifica uma imagem de Yangon capturada em 16 de dezembro às 02:47 UTC.\n\nA empresa afirma que a unidade amplia oportunidades de revisita e aquisição sob demanda, mas não informa neste comunicado nova cadência quantificada por região, preço ou contrato setorial específico. A operação comercial é da plataforma BlackSky, não implantação anunciada nos projetos cadastrados.",
+      "tags": [
+        "blacksky",
+        "satelites",
+        "alta-resolucao",
+        "35cm",
+        "sensoriamento-remoto",
+        "monitoramento",
+        "capacidade",
+        "operacao-comercial"
+      ],
+      "title": "BlackSky põe sexto satélite Gen-3 em operação comercial",
+      "url": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
+      "why_it_matters": "Mais capacidade de imagem muito alta resolução pode reforçar monitoramento de ativos e mudanças; cobertura, custo e licença precisam ser avaliados por caso."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-a5a67943af6a73cf",
+      "image": "https://hitachikenki.scene7.com/is/image/hitachikenki/26-12-17",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Hitachi Construction Machinery — incorporação da DeepX",
+      "source_meta": {
+        "domain": "www.hitachicm.com"
+      },
+      "summary": "A Hitachi Construction Machinery anunciou que a DeepX, desenvolvedora de sistemas de autonomia com IA para escavadeiras, tratores e compactadores, tornou-se sua subsidiária consolidada após aquisição concluída em 2 de dezembro. A combinação une controle e segurança das máquinas e ambiente de testes da Hitachi ao software de percepção, decisão e operação da DeepX.\n\nA DeepX já havia implantado suas soluções em locais de obra, segundo a Hitachi. A companhia pretende acelerar demonstrações e uso em construção e mineração e explorar soluções abertas a máquinas de fabricantes distintos. O anúncio não informa uma nova frota mineira autônoma em operação nem resultados quantitativos da integração.",
+      "tags": [
+        "hitachi",
+        "deepx",
+        "mineracao",
+        "equipamentos-autonomos",
+        "ia-fisica",
+        "robotica",
+        "aquisicao",
+        "parceria"
+      ],
+      "title": "Hitachi integra DeepX para desenvolver máquinas autônomas",
+      "url": "https://www.hitachicm.com/global/en/news/press-releases/2026/26-12-17/",
+      "why_it_matters": "Aproxima automação de equipamentos pesados de rede comercial e engenharia de um grande fabricante; efeito em minas ainda depende de testes e implantação."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-b60ed74231ed8129",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "USGS EROS — Annual NLCD para o Havaí",
+      "source_meta": {
+        "domain": "www.usgs.gov"
+      },
+      "summary": "O USGS expandiu o Annual National Land Cover Database para o Havaí com séries anuais de 2000 a 2025. O pacote reúne seis rasters de 30 m: classes de cobertura, mudança anual, confiança, superfície impermeável fracionária, descrição de impermeabilização e dia da mudança espectral. Também foram publicados dados de referência e validação, com interpretação de 1.000 parcelas de 30 m para os anos de 1999 a 2025.\n\nDados e serviços estão disponíveis por EarthExplorer, MRLC, ScienceBase, serviços web e S3. A cobertura nova é apenas do Havaí; não fornece mapa operacional para o Brasil nem valida diretamente modelos brasileiros.",
+      "tags": [
+        "usgs",
+        "landsat",
+        "nlcd",
+        "cobertura-da-terra",
+        "mudanca-de-uso",
+        "validacao",
+        "sensoriamento-remoto",
+        "dados-abertos",
+        "release"
+      ],
+      "title": "USGS amplia base anual de cobertura da terra para o Havaí",
+      "url": "https://www.usgs.gov/centers/eros/news/annual-nlcd-reveals-how-hawaiis-landscape-changing",
+      "why_it_matters": "Referência metodológica aberta para séries longas, incerteza e validação de mudança de cobertura; adaptação a projetos brasileiros exige dados e avaliação próprios."
+    },
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-18T07:34:00-03:00",
+      "edition_date": "2026-12-18",
+      "id": "radar-62c2c1876bda3762",
+      "published": "2026-12-17 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "LibertyStream/Mercuria — contrato de compra de carbonato de lítio",
+      "source_meta": {
+        "domain": "libertystream.com"
+      },
+      "summary": "LibertyStream e Mercuria firmaram contrato plurianual de compra de carbonato de lítio produzido a partir de salmoura de campos petrolíferos. O prazo inicial vai de 2027 a 2030, com volume de compra obrigatória condicionado às cláusulas contratuais e opções adicionais que podem levar o total anunciado a 50.500 toneladas de equivalente de carbonato de lítio.\n\nA LibertyStream já produz no demonstrador Freedom Launchpad, no Texas, mas sua primeira instalação comercial Freedom 1 ainda é planejada. As entregas dependem de desenvolver e comissionar capacidade suficiente; volume contratado não equivale a produção atual. O projeto pretende usar extração direta de lítio e infraestrutura existente de água de campos de óleo e gás.",
+      "tags": [
+        "oleo-e-gas",
+        "agua-produzida",
+        "litio",
+        "extracao-direta",
+        "minerais-criticos",
+        "libertystream",
+        "mercuria",
+        "offtake",
+        "parceria"
+      ],
+      "title": "LibertyStream e Mercuria contratam lítio de água produzida em campo petrolífero",
+      "url": "https://libertystream.com/wp-content/uploads/2026/12/2026-12-17-LibertyStream-Mercuria-Offtake-Agreement.pdf",
+      "why_it_matters": "Contrato de demanda cria rota comercial para valorizar água produzida; escala e economia da extração ainda precisam de comprovação na planta comercial."
+    },
     {
       "confidence": "alta",
       "edition_at": "2026-12-17T07:36:00-03:00",
@@ -1117,212 +1327,6 @@
       "title": "MCP Go SDK corrige regressão em argumentos numéricos de ferramentas",
       "url": "https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.9.1",
       "why_it_matters": "Evita falhas de chamadas de ferramentas em servidores MCP Go com parâmetros numéricos gerados por agentes. Projetos relacionados são candidatos a teste, não usuários anunciados."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-03ca4b746f60414a",
-      "image": "https://opengraph.githubassets.com/3d021634f4ce7775d050717559e65cb1fa8d3a563abc9e113a28a3d4dc4d0e2f/anthropics/claude-code/releases/tag/v2.1.339",
-      "published": "2026-12-07 21:23 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Anthropic — release Claude Code v2.1.339",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "A Anthropic adicionou Remote Control, `/background` e `/fork` ao Code Mode, além de saída ao vivo de comandos em sessões Remote Control. A versão alerta usuários de conexões diretas ou via gateway sobre o fim futuro da verificação de segurança embutida do modo automático, quando não houver substituta no servidor. Para extensões Mods, `$.model.complete` e `$.model.stream` passam a aceitar mensagens, ferramentas e opção `from` para continuar uma conversa a partir de prefixo em cache.\n\nO release corrige exclusão indevida de worktrees com trabalho salvo ou em execução, execuções recorrentes perdidas ou duplicadas após retomada, divisão incorreta de argumentos com aspas em comandos de prompt MCP e imagens ausentes em resultados de ferramentas MCP que falharam. Avisos sobre mudança futura de segurança não significam que a verificação já foi removida.",
-      "tags": [
-        "anthropic",
-        "claude-code",
-        "agentes-ia",
-        "mcp",
-        "code-mode",
-        "agendamento",
-        "worktrees",
-        "seguranca",
-        "release"
-      ],
-      "title": "Claude Code 2.1.339 amplia Code Mode e corrige agendamentos e MCP",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "why_it_matters": "Equipes que automatizam agentes devem testar agendamentos, servidores MCP e fluxos em worktrees antes de atualizar. Projetos relacionados são oportunidades de aplicação, não implantações anunciadas."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-90b22aae35fccec0",
-      "image": "https://dataspace.copernicus.eu/sites/default/files/styles/opengraph/public/media/images/2023-03/og_share.png?itok=zjtW85Fb",
-      "published": "2026-12-07 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Copernicus Data Space — novas versões de umidade superficial e índice hídrico do solo",
-      "source_meta": {
-        "domain": "dataspace.copernicus.eu"
-      },
-      "summary": "O Copernicus Land Monitoring Service lançou Surface Soil Moisture (SSM) v2 e Soil Water Index (SWI) 1 km v3 com cobertura global, antes limitada à Europa. Ambos oferecem resolução aproximada de 1 km e série histórica reprocessada desde janeiro de 2015, com dados diários disponibilizados em até 24 horas após as aquisições. O SSM estima umidade nos centímetros superficiais a partir do radar Sentinel-1; o SWI combina essa informação com observações ASCAT para estimar condições em camadas progressivamente mais profundas.\n\nA atualização inclui melhorias de processamento para regiões secas e efeitos da vegetação, além de estimativas de incerteza e indicadores de qualidade por pixel. Os produtos são gratuitos e abertos no portal Copernicus; resolução de 1 km limita inferências em talhões pequenos ou heterogêneos.",
-      "tags": [
-        "copernicus",
-        "sentinel-1",
-        "ascat",
-        "umidade-do-solo",
-        "agricultura",
-        "irrigacao",
-        "seca",
-        "dados-abertos",
-        "lancamento"
-      ],
-      "title": "Copernicus amplia dados de umidade do solo para cobertura global",
-      "url": "https://dataspace.copernicus.eu/news/2026-12-7-surface-roots-copernicus-expands-soil-moisture-monitoring-worldwide",
-      "why_it_matters": "Nova série global para avaliar seca, irrigação e estresse hídrico em culturas. Projetos cadastrados são oportunidades de teste, não usuários anunciados."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-7379637ce7471e73",
-      "published": "2026-12-08 01:00 ET (06:00 UTC), dentro da janela móvel de 24 horas.",
-      "source": "EarthDaily Analytics — implantação da Production Intelligence na Ucrânia",
-      "source_meta": {
-        "domain": "www.globenewswire.com"
-      },
-      "summary": "A EarthDaily anunciou que sua Production Intelligence passou a fornecer ao Ministério de Política Agrária e Alimentação da Ucrânia estimativas independentes de área cultivada, produtividade e produção. A cobertura declarada inclui trigo de inverno, cevada de inverno e primavera, colza, milho e girassol em 24 oblasts e na Crimeia. O sistema combina imagens de satélite, meteorologia, identificação de culturas por IA, modelagem de rendimento e revisão por analistas, inclusive em áreas onde levantamentos de campo são inviáveis.\n\nSegundo a empresa, a classificação de culturas em 2026 concordou com 92% de 1.115 verificações de campo em 20 oblasts; mapas de 2023–2025 alcançaram o mesmo índice em 3.688 verificações. O projeto tem apoio do programa francês FASEP. Maior frequência de monitoramento com a constelação própria é expectativa para 2027, não capacidade já comprovada nessa implantação.",
-      "tags": [
-        "earthdaily",
-        "ucrania",
-        "graos",
-        "agricultura",
-        "sensoriamento-remoto",
-        "ia",
-        "estimativa-de-safra",
-        "validacao-de-campo",
-        "implantacao"
-      ],
-      "title": "EarthDaily implanta estimativas de culturas e safra em escala nacional na Ucrânia",
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3416913/0/en/earthdaily-deploys-satellite-based-production-intelligence-at-national-scale-in-ukraine.html",
-      "why_it_matters": "Caso operacional de integração entre observação da Terra, IA e validação de campo para planejamento de grãos e logística agrícola. Aplicação em projetos brasileiros é inferência técnica."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-649de7ac34651927",
-      "published": "2026-12-07 13:36 ET (18:36 UTC, conforme [distribuição do comunicado pela empresa](https://www.prnewswire.com/news/boardwalk-pipeline-partners%2C-lp/)); dentro da janela móvel de 24 horas.",
-      "source": "Boardwalk Pipelines — decisão de investimento no Borealis e chamada de capacidade",
-      "source_meta": {
-        "domain": "bwpipelines.com"
-      },
-      "summary": "A Boardwalk Pipelines tomou a decisão final de investimento para a fase inicial Market Leg do projeto Borealis, da Texas Gas Transmission. A empresa informa contratos de 20 anos com vários carregadores para mais de 400 milhões de pés cúbicos por dia de capacidade firme. A fase conectaria o hub de Lebanon, Ohio, a mercados do Meio-Oeste e Sudeste dos EUA por novos trechos paralelos a dutos existentes, melhorias de compressão e pontos de entrega.\n\nA entrada em serviço é meta para 1º de dezembro de 2029 e depende de aprovações regulatórias. A capacidade potencial de 1,75 bilhão de pés cúbicos por dia corresponde a expansão sujeita à demanda. Em separado, a Boardwalk abriu chamada vinculante para a expansão de armazenamento Midland, que poderia adicionar até 300 mil MMBtu/d de retirada, com meta de operação em 2030; essa expansão não está aprovada como capacidade já disponível.",
-      "tags": [
-        "boardwalk",
-        "oleo-e-gas",
-        "gas-natural",
-        "gasodutos",
-        "armazenamento",
-        "capacidade",
-        "investimento",
-        "parceria"
-      ],
-      "title": "Boardwalk aprova primeira fase do gasoduto Borealis com contratos de longo prazo",
-      "url": "https://bwpipelines.com/press/boardwalk-reaches-final-investment-decision-and-announces-open-seasons-on-borealis-and-midland-storage-projects-to-expand-energy-access-across-midwest-and-southeast",
-      "why_it_matters": "Investimento contratado em transporte de gás fornece caso de planejamento de corredor, capacidade e armazenamento. Relação com dutos cadastrados é analogia setorial, não participação no projeto."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-d36bac5fbfe41f9b",
-      "published": "2026-12-07 17:52 ET (22:52 UTC), dentro da janela móvel de 24 horas.",
-      "source": "Lindian Resources — primeira produção de concentrado de monazita",
-      "source_meta": {
-        "domain": "www.prnewswire.com"
-      },
-      "summary": "A Lindian Resources informou ter produzido o primeiro concentrado de monazita da planta de beneficiamento do projeto de terras raras Kangankunde, no Malawi, em 7 de dezembro. O minério passou pelo circuito completo de britagem, moagem, separação gravítica e separação magnética. Trata-se de marco de produção inicial, não de operação estabilizada na capacidade nominal.\n\nA empresa diz que a produção da primeira fase está alocada entre parceiros de compra e sua unidade de processamento SARECO, no Cazaquistão. O primeiro embarque comercial é planejado para janeiro de 2027; receita e aumento da produção permanecem expectativas, sem resultado realizado no anúncio.",
-      "tags": [
-        "lindian",
-        "mineracao",
-        "terras-raras",
-        "monazita",
-        "beneficiamento",
-        "malawi",
-        "producao-inicial",
-        "implantacao"
-      ],
-      "title": "Lindian produz primeiro concentrado de monazita no projeto Kangankunde",
-      "url": "https://www.prnewswire.com/news-releases/lindian-becomes-a-rare-earths-producer-with-first-monazite-concentrate-delivered-on-schedule-at-kangankunde-302959683.html",
-      "why_it_matters": "Início verificável de beneficiamento de terras raras fora da China, relevante para acompanhar cadeias minerais. Não há vínculo direto anunciado com projetos cadastrados."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-07T07:34:00-03:00",
-      "edition_date": "2026-12-07",
-      "id": "radar-5948930ec93d1f95",
-      "image": "https://opengraph.githubassets.com/a37b3debee4a03f6c698cf8b075f96ac105607afe798e0ed95b02cc3f834057f/modelcontextprotocol/registry/releases/tag/v1.8.23",
-      "published": "versões exibidas no GitHub em 2026-12-06 14:31 e 11:41, respectivamente (fuso não informado na página; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Model Context Protocol — Registry v1.8.23",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "As versões 1.8.22 e 1.8.23 do Registry MCP reforçam validação de servidores publicados. A 1.8.22 rejeita `.` e `..` como identificador de pacote ou versão e unifica validação de submissões. A 1.8.23 passa a exigir, em cada versão publicada ou edição completa, ao menos um pacote, endpoint remoto ou site HTTPS com instruções de instalação; apenas link para repositório não basta. O endpoint de validação informa ausência dessa opção.\n\nA varredura diária também passa a identificar versões PyPI fixadas sem arquivos de distribuição disponíveis. Casos confirmados vão para relatório de revisão ou correção; não há exclusão automática descrita. Listagens antigas continuam legíveis.",
-      "tags": [
-        "mcp",
-        "registry",
-        "agentes-ia",
-        "publicacao-de-servidores",
-        "pypi",
-        "validacao",
-        "seguranca",
-        "release"
-      ],
-      "title": "Registry MCP exige opção de instalação e sinaliza pacotes PyPI indisponíveis",
-      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.23",
-      "why_it_matters": "Quem publica servidores MCP para agentes precisa revisar metadados de instalação e versões de pacotes. As checagens ajudam a evitar entradas que não podem ser instaladas, sem substituir auditoria de segurança dos servidores."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-07T07:34:00-03:00",
-      "edition_date": "2026-12-07",
-      "id": "radar-c7201b4d1ad0d917",
-      "image": "https://www.tgs.com/hubfs/IFEATU%20Nigeria.png",
-      "published": "2026-12-07 01:00 ET (06:00 UTC, conforme [registro da distribuição do comunicado](https://www.globenewswire.com/news-release/2026/12/07/3416023/0/en/tgs-announces-ifeatu-multi-client-3d-survey-offshore-nigeria.html)); dentro da janela móvel de 24 horas.",
-      "source": "TGS — levantamento Ifeatu MC3D",
-      "source_meta": {
-        "domain": "www.tgs.com"
-      },
-      "summary": "A TGS anunciou o levantamento sísmico 3D multicliente Ifeatu, de aproximadamente 4.426 km² no noroeste offshore da Nigéria, em colaboração com a SeaSeis Geophysical e a Nigerian Upstream Petroleum Regulatory Commission. A embarcação Ramform Atlas iniciou a aquisição em novembro, usando 12 cabos sísmicos de sensores duplos com cerca de 10 km cada, além de configuração de três fontes. O programa agrega dados gravimétricos e magnéticos para apoiar a interpretação da subsuperfície e decisões de exploração.\n\nA TGS prevê um produto preliminar de migração pré-empilhamento em tempo (PSTM) cerca de oito semanas após receber os dados finais de campo e o conjunto processado em profundidade (PSDM) cerca de dez meses depois. São prazos planejados, não produtos entregues ou resultados de exploração medidos.",
-      "tags": [
-        "tgs",
-        "oleo-e-gas",
-        "sismica-3d",
-        "geofisica",
-        "nigeria",
-        "aquisicao-de-dados",
-        "exploracao",
-        "lancamento"
-      ],
-      "title": "TGS anuncia levantamento sísmico 3D multicliente offshore da Nigéria",
-      "url": "https://www.tgs.com/press-releases/tgs-announces-ifeatu-multi-client-3d-survey-offshore-nigeria",
-      "why_it_matters": "Nova base geofísica regional para avaliação de áreas de óleo e gás e planejamento exploratório. Ainda não há relação direta anunciada com os projetos cadastrados."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-07T07:34:00-03:00",
-      "edition_date": "2026-12-07",
-      "id": "radar-a741e7626ca72152",
-      "published": "2026-12-06 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Transnet Port Terminals — declaração de força maior após incidente cibernético (PDF)",
-      "source_meta": {
-        "domain": "www.transnet.net"
-      },
-      "summary": "A Transnet Port Terminals (TPT), da África do Sul, declarou força maior após detectar software malicioso e isolar preventivamente um de seus sistemas operacionais de terminais, o NAVIS. Segundo a empresa, o incidente afetou operações de cinco terminais de contêineres; o Durban Gateway Terminal, operado de modo independente, não foi afetado porque usa sistemas próprios. A TPT informou que a ameaça foi contida, iniciou a recuperação com especialistas externos e prioriza contêineres refrigerados.\n\nA companhia afirma que suas avaliações até o comunicado indicavam ausência de comprometimento de dados. Não forneceu prazo de restabelecimento nem quantificou volumes de carga ou atrasos; medidas de continuidade de negócios estavam em uso.",
-      "tags": [
-        "transnet",
-        "logistica",
-        "portos",
-        "ciberseguranca",
-        "continuidade-operacional",
-        "gestao-de-terminais",
-        "incidente"
-      ],
-      "title": "Transnet isola sistema de terminais após incidente cibernético",
-      "url": "https://www.transnet.net/getFile.ashx?id=36220",
-      "why_it_matters": "Mostra dependência operacional de um sistema de gestão de terminais e risco de interrupção logística após incidente cibernético. A relação com logística florestal é inferência para avaliação de resiliência, não impacto anunciado em projeto cadastrado."
     }
   ],
   "methodology": {
