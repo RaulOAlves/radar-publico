@@ -1,5 +1,5 @@
 {
-  "edition_count": 84,
+  "edition_count": 85,
   "files": {
     "v1/radar/editions/2026-08-16.json": "67cf8294c2caee5f733ce8804e1ff3040040886d24590ec9c8d1f1985b0eb097",
     "v1/radar/editions/2026-08-17.json": "05b50fd29c469f3b3c9777d97895770eec06669aae0ed3813813ed9227d641cd",
@@ -85,13 +85,14 @@
     "v1/radar/editions/2026-12-16.json": "ad057ba3e2ce85021db8e15313a1ad3eb770eb139444ea43f1e9696a75882151",
     "v1/radar/editions/2026-12-17.json": "6c75d3ea29e72c5027c477b7281076ec11ba3ce8f73d652785fe5ef1de107afd",
     "v1/radar/editions/2026-12-18.json": "b6320971fe34eb445a9d6d2b46e14173b7bea3b8bd569241b84bce6a90993b39",
-    "v1/radar/feed.xml": "3acc1df8f5458a4cbf346fed95446436824b36a5d86988b4795f2cafddbaf107",
-    "v1/radar/kindle.json": "19ed309f28d6c7dd1def7d856f5facbf75534c27732f7fcbc0640a982f2d52a3",
-    "v1/radar/latest.json": "b6320971fe34eb445a9d6d2b46e14173b7bea3b8bd569241b84bce6a90993b39",
+    "v1/radar/editions/2026-12-21.json": "108e2b823c2f2c18d8b75fef1c1afaba73293c930e1ee3a23a65e46e742ef633",
+    "v1/radar/feed.xml": "3267ea18635c72b5b3eceb400ce8eff23012a5d59f05c2ed975b09fa261001b4",
+    "v1/radar/kindle.json": "d3176fc3a8026e9ecba1a781182c810120ee59d56324bf9faf525aba214fa02c",
+    "v1/radar/latest.json": "108e2b823c2f2c18d8b75fef1c1afaba73293c930e1ee3a23a65e46e742ef633",
     "v1/radar/quarantine.json": "0343639fac1511a32a4c9a92c7655a6e9f9ad3a600fc6f30b5bdad6806160a97",
-    "v1/radar/radar-canonico.json": "5aa01f5e50a625bbbdbf572212a02d61acfc5532cf4cc1fce18c38e20e183298"
+    "v1/radar/radar-canonico.json": "de4bbad4fa99869f17bdec7c0dc03c47525ebab7b7e21da3c66508a60feb9b46"
   },
-  "item_count": 250,
+  "item_count": 251,
   "quarantine_count": 0,
   "schema_version": "1.0"
 }

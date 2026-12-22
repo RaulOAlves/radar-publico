@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-18 07:34 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-21 22:54 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,18 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-21 22:54 BRT — Claude Opus e Sonnet 5.6 chegam ao Claude Code com novos padrões de uso
+
+- Fonte: [Anthropic — lançamento de Opus e Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) e [Anthropic — release Claude Code v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)
+- Publicado: 2026-12-21; release do Claude Code às 19:35, sem fuso exibido no GitHub (inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Anthropic lançou Opus 5.6 e Sonnet 5.6 para Claude Platform e provedores de nuvem, mantendo preços por milhão de tokens de entrada/saída em US$ 4/20 e US$ 2/10, respectivamente. A empresa relata ganhos em programação, visão e raciocínio espacial em avaliações próprias; esses resultados não demonstram desempenho em dados geoespaciais dos projetos. No Claude Code 2.1.354, os modelos passam a ser padrão na maioria dos planos e provedores. Em Enterprise, a habilitação depende do administrador; em Vertex e Bedrock, a mudança de padrão pode falhar sem quota ou perfil disponível.
+
+  Para Opus 5.6 na Claude Platform self-service, a política anunciada prevê retenção de dados por 30 dias, ressalvadas exceções; Zero Data Retention exige qualificação ou contratação específica. O release também adiciona `sandbox.filesystem.ask` e corrige um caso em que subagente retomado em worktree podia editar o checkout principal. Não se trata de implantação já validada nos projetos listados.
+- Por que importa: Antes de migrar agentes GIS e automações, é preciso testar qualidade e custo no fluxo próprio, conferir quota e modelo efetivo e revisar requisitos de retenção e isolamento de arquivos.
+- Tags: #anthropic #claude-code #opus-5-6 #sonnet-5-6 #agentes-ia #modelos #preco #retencao-de-dados #sandbox #release
+- Relações: [[NAVIS / GeoFramework]], [[Vale — GeoIA SAB.IA]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
 
 ### 2026-12-18 07:34 BRT — Claude Code 2.1.352 reforça regras de ferramentas MCP e recuperação de sessões
 
