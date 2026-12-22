@@ -1,8 +1,33 @@
 {
-  "edition_date": "2026-12-21",
-  "edition_id": "radar-2026-12-21T22:54:00-03:00",
-  "generated_at": "2026-12-21T22:54:00-03:00",
+  "edition_date": "2026-12-22",
+  "edition_id": "radar-2026-12-22T07:34:00-03:00",
+  "generated_at": "2026-12-22T07:34:00-03:00",
   "items": [
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-22T07:34:00-03:00",
+      "edition_date": "2026-12-22",
+      "id": "radar-3c24ddde0fa771fa",
+      "published": "2026-12-21 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Almonty Industries — comunicado arquivado na SEC",
+      "source_meta": {
+        "domain": "www.sec.gov"
+      },
+      "summary": "A Almonty informou que a planta de processamento da mina Sangdong, na Coreia do Sul, concluiu o comissionamento e operou 24 horas por dia durante sete dias consecutivos até 18 de dezembro. O concentrado alcançou cerca de 58% de WO₃, ante meta de 60%. A Metso, que forneceu engenharia e equipamentos para os circuitos de britagem e moagem, assumiu responsabilidade pelo processamento sob garantias de desempenho e seguirá apoiando a otimização.\n\nSegundo a empresa, a vazão atual equivale a aproximadamente 55% do parâmetro de projeto; a meta é chegar a 90 toneladas por hora. A expansão Fase II, planejada para 2027 e capacidade de até 1,2 milhão de toneladas de minério por ano, ainda depende do desempenho da Fase I e das condições de mercado. Operação contínua por sete dias não comprova que capacidade plena ou recuperação-alvo foram atingidas.",
+      "tags": [
+        "mineracao",
+        "tungstenio",
+        "processamento-mineral",
+        "comissionamento",
+        "operacao-continua",
+        "metso",
+        "capacidade",
+        "implantacao"
+      ],
+      "title": "Sangdong conclui comissionamento da planta de tungstênio e inicia operação contínua",
+      "url": "https://www.sec.gov/Archives/edgar/data/1670061/000149315226057558/ex99-1.htm",
+      "why_it_matters": "Marco operacional verificável para acompanhar ramp-up de processamento mineral e desempenho de fornecedor; ganhos de escala ainda exigem medição sustentada."
+    },
     {
       "confidence": "alta",
       "edition_at": "2026-12-21T22:54:00-03:00",
@@ -1303,32 +1328,6 @@
       "title": "Agents SDK Python libera herança opcional do ambiente do executor",
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
       "why_it_matters": "Afeta desenho de sandbox e gestão de segredos em automações com agentes. Uso em projetos GIS é oportunidade técnica, não implantação anunciada."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-f435aa5c58c2393e",
-      "image": "https://opengraph.githubassets.com/4de2e078ed9672738d6e71ffc3f8e69af676a5fc09f241791ef414a2c20f1e51/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.339",
-      "published": "2026-12-07 21:23 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "Anthropic — Claude Agent SDK TypeScript v0.3.339",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "O SDK TypeScript da Anthropic adicionou a opção `askWhenAutoModeCannotCheck`. Quando a verificação de segurança do modo automático não está disponível, a opção encaminha a ação para `canUseTool` em vez de recusá-la automaticamente. A documentação do release orienta habilitá-la apenas quando uma pessoa responderá à solicitação.\n\nA versão também preserva texto parcialmente transmitido quando a conexão é interrompida sem retomada, marcando a mensagem como `aborted: true`. O release declara paridade com Claude Code 2.1.339, mas esta mudança de API afeta especificamente aplicações construídas sobre o SDK.",
-      "tags": [
-        "anthropic",
-        "claude-agent-sdk",
-        "typescript",
-        "agentes-ia",
-        "modo-automatico",
-        "aprovacao-humana",
-        "seguranca",
-        "release"
-      ],
-      "title": "SDK TypeScript da Anthropic muda fallback de segurança do modo automático",
-      "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.339",
-      "why_it_matters": "Integrações que ativarem o fallback precisam garantir aprovação humana real; sem isso, muda-se o comportamento de recusa sem controle equivalente. Relação com projetos é inferência técnica."
     }
   ],
   "methodology": {
@@ -1338,7 +1337,7 @@
   "metrics": {
     "high_confidence": 50,
     "signals": 50,
-    "sources": 25
+    "sources": 26
   },
   "schema_version": "1.0",
   "scope": "ultimas_50_publicacoes",

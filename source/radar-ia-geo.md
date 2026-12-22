@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-21 22:54 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-22 07:34 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,18 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-22 07:34 BRT — Sangdong conclui comissionamento da planta de tungstênio e inicia operação contínua
+
+- Fonte: [Almonty Industries — comunicado arquivado na SEC](https://www.sec.gov/Archives/edgar/data/1670061/000149315226057558/ex99-1.htm)
+- Publicado: 2026-12-21 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Almonty informou que a planta de processamento da mina Sangdong, na Coreia do Sul, concluiu o comissionamento e operou 24 horas por dia durante sete dias consecutivos até 18 de dezembro. O concentrado alcançou cerca de 58% de WO₃, ante meta de 60%. A Metso, que forneceu engenharia e equipamentos para os circuitos de britagem e moagem, assumiu responsabilidade pelo processamento sob garantias de desempenho e seguirá apoiando a otimização.
+
+  Segundo a empresa, a vazão atual equivale a aproximadamente 55% do parâmetro de projeto; a meta é chegar a 90 toneladas por hora. A expansão Fase II, planejada para 2027 e capacidade de até 1,2 milhão de toneladas de minério por ano, ainda depende do desempenho da Fase I e das condições de mercado. Operação contínua por sete dias não comprova que capacidade plena ou recuperação-alvo foram atingidas.
+- Por que importa: Marco operacional verificável para acompanhar ramp-up de processamento mineral e desempenho de fornecedor; ganhos de escala ainda exigem medição sustentada.
+- Tags: #mineracao #tungstenio #processamento-mineral #comissionamento #operacao-continua #metso #capacidade #implantacao
+- Relações: nenhuma
+- Confiança: alta
 
 ### 2026-12-21 22:54 BRT — Claude Opus e Sonnet 5.6 chegam ao Claude Code com novos padrões de uso
 

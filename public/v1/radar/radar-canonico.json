@@ -2,6 +2,31 @@
   "items": [
     {
       "confidence": "alta",
+      "edition_at": "2026-12-22T07:34:00-03:00",
+      "edition_date": "2026-12-22",
+      "id": "radar-3c24ddde0fa771fa",
+      "published": "2026-12-21 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Almonty Industries — comunicado arquivado na SEC",
+      "source_meta": {
+        "domain": "www.sec.gov"
+      },
+      "summary": "A Almonty informou que a planta de processamento da mina Sangdong, na Coreia do Sul, concluiu o comissionamento e operou 24 horas por dia durante sete dias consecutivos até 18 de dezembro. O concentrado alcançou cerca de 58% de WO₃, ante meta de 60%. A Metso, que forneceu engenharia e equipamentos para os circuitos de britagem e moagem, assumiu responsabilidade pelo processamento sob garantias de desempenho e seguirá apoiando a otimização.\n\nSegundo a empresa, a vazão atual equivale a aproximadamente 55% do parâmetro de projeto; a meta é chegar a 90 toneladas por hora. A expansão Fase II, planejada para 2027 e capacidade de até 1,2 milhão de toneladas de minério por ano, ainda depende do desempenho da Fase I e das condições de mercado. Operação contínua por sete dias não comprova que capacidade plena ou recuperação-alvo foram atingidas.",
+      "tags": [
+        "mineracao",
+        "tungstenio",
+        "processamento-mineral",
+        "comissionamento",
+        "operacao-continua",
+        "metso",
+        "capacidade",
+        "implantacao"
+      ],
+      "title": "Sangdong conclui comissionamento da planta de tungstênio e inicia operação contínua",
+      "url": "https://www.sec.gov/Archives/edgar/data/1670061/000149315226057558/ex99-1.htm",
+      "why_it_matters": "Marco operacional verificável para acompanhar ramp-up de processamento mineral e desempenho de fornecedor; ganhos de escala ainda exigem medição sustentada."
+    },
+    {
+      "confidence": "alta",
       "edition_at": "2026-12-21T22:54:00-03:00",
       "edition_date": "2026-12-21",
       "id": "radar-5685e97eef09b169",
