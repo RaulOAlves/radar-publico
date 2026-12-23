@@ -1,8 +1,114 @@
 {
-  "edition_date": "2026-12-22",
-  "edition_id": "radar-2026-12-22T07:34:00-03:00",
-  "generated_at": "2026-12-22T07:34:00-03:00",
+  "edition_date": "2026-12-23",
+  "edition_id": "radar-2026-12-23T07:34:00-03:00",
+  "generated_at": "2026-12-23T07:34:00-03:00",
   "items": [
+    {
+      "confidence": "alta",
+      "edition_at": "2026-12-23T07:34:00-03:00",
+      "edition_date": "2026-12-23",
+      "id": "radar-e3e6b7a6d6598b9e",
+      "image": "https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg",
+      "published": "2026-12-22 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Anthropic — resultados e atualização do OSS Scanner",
+      "source_meta": {
+        "domain": "www.anthropic.com"
+      },
+      "summary": "A Anthropic atualizou o OSS Scanner, serviço gratuito e opt-in que analisa repositórios de código aberto em busca de falhas e propõe correções. Mantenedores podem receber achados como GitHub Security Advisories privados, definir instruções para relatórios e patches e filtrar notificações por severidade. O scanner também começou a alertar projetos inscritos sobre riscos relevantes em dependências; a empresa informa que esses alertas ainda são pontuais.\n\nSegundo dados da própria Anthropic, 594 projetos se inscreveram e mantenedores corrigiram 21.337 problemas relatados pelo serviço até meados de dezembro. Em amostra de 100 achados classificados como críticos ou altos, revisores externos consideraram 99 elegíveis para o processo de divulgação coordenada da empresa. Os resultados não medem todos os projetos de código aberto e podem refletir adesão seletiva; patches sugeridos ainda exigem revisão humana.",
+      "tags": [
+        "anthropic",
+        "seguranca",
+        "codigo-aberto",
+        "agentes-ia",
+        "vulnerabilidades",
+        "dependencias",
+        "github-security-advisories",
+        "release"
+      ],
+      "title": "Anthropic amplia OSS Scanner com avisos privados e triagem de dependências",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "why_it_matters": "Controles de aviso privado, severidade e dependências tornam a triagem automatizada mais utilizável em repositórios GIS e de agentes, sem dispensar validação de segurança antes do merge."
+    },
+    {
+      "confidence": "média",
+      "edition_at": "2026-12-23T07:34:00-03:00",
+      "edition_date": "2026-12-23",
+      "id": "radar-e648fc3c7fe24039",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22039-featured-image-1121x630.png",
+      "published": "2026-12-22 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "AWS — migração de avaliadores para Amazon Bedrock AgentCore",
+      "source_meta": {
+        "domain": "aws.amazon.com"
+      },
+      "summary": "A AWS disponibilizou uma skill de código aberto para levar avaliadores customizados já usados em testes locais para o Amazon Bedrock AgentCore Evaluations. O fluxo classifica o tipo de avaliador, gera adaptadores e infraestrutura quando necessários e compara as pontuações após a migração com o baseline original. Suporta avaliadores escritos diretamente ou com Strands Evals, Phoenix, DeepEval e RAGAS; avaliações de tráfego em produção requerem rastros OpenTelemetry ou OpenInference.\n\nEm benchmark interno de 47 tarefas e 89 métricas, a AWS relata ganho absoluto de 45 a 53 pontos percentuais na taxa de migração concluída em uma sessão frente a agentes sem a skill. São resultados internos, não validação independente nem garantia de equivalência para avaliadores dos projetos listados.",
+      "tags": [
+        "aws",
+        "bedrock-agentcore",
+        "agentes-ia",
+        "avaliacao",
+        "observabilidade",
+        "opentelemetry",
+        "skill",
+        "codigo-aberto",
+        "release"
+      ],
+      "title": "AWS publica skill para migrar avaliadores de agentes ao AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+      "why_it_matters": "Preservar rubricas próprias e comparar escores reduz risco de mudar silenciosamente critérios de qualidade ao operacionalizar agentes; a adoção depende de usar AgentCore e validar cada métrica."
+    },
+    {
+      "confidence": "média",
+      "edition_at": "2026-12-23T07:34:00-03:00",
+      "edition_date": "2026-12-23",
+      "id": "radar-6dc5ffee9a97aed2",
+      "image": "https://fr8technologies.com/press/freight-technologies-launches-freight-agentic-factory-and-fo.webp",
+      "published": "2026-12-22 09:00 ET (11:00 BRT); dentro da janela móvel de 24 horas.",
+      "source": "Freight Technologies — lançamento da Freight Agentic Factory",
+      "source_meta": {
+        "domain": "fr8technologies.com"
+      },
+      "summary": "A Freight Technologies anunciou a Freight Agentic Factory, serviço de criação e manutenção de agentes de IA sob medida para operações logísticas, disponível a clientes na América do Norte. A empresa cita fluxos como cotação, negociação com transportadoras, entrada de pedidos, conciliação de faturas, rastreamento de remessas e monitoramento de cadeia fria. Os agentes são planejados para integração com ERP, TMS, CRM, e-mail e ferramentas de mensagens dos clientes.\n\nSegundo a empresa, cada cliente pode escolher o modelo de IA, definir níveis de autonomia e manter a propriedade do código e da configuração dos agentes. O painel proposto inclui permissões por função e trilha de auditoria. A Freight Technologies afirma já usar agentes em parte da própria operação; o comunicado não apresenta cliente externo identificado, métricas de desempenho ou implantação em operações brasileiras. A subsidiária criada na Espanha representa plano de expansão, não disponibilidade atual na Europa.",
+      "tags": [
+        "logistica",
+        "agentes-de-ia",
+        "automacao",
+        "tms",
+        "erp",
+        "rastreabilidade",
+        "cadeia-fria",
+        "lancamento"
+      ],
+      "title": "Freight Technologies lança serviço de agentes de IA para logística",
+      "url": "https://fr8technologies.com/en/press/freight-technologies-launches-freight-agentic-factory-and-forms-spanish-subsidiary-ahead-of-planned-expansion-into-europe",
+      "why_it_matters": "Oferta concreta de agentes integrados a sistemas de transporte, com controles de autonomia e rastreabilidade. É referência para avaliar automação logística nos projetos, mas resultados operacionais externos ainda precisam de comprovação."
+    },
+    {
+      "confidence": "média",
+      "edition_at": "2026-12-23T07:34:00-03:00",
+      "edition_date": "2026-12-23",
+      "id": "radar-ad5922930fe392ba",
+      "image": "https://www.embrapa.br/documents/d/portal/20261222_zoneamento_greening_diaphorina_credito_francisco_laranjeira_abstract",
+      "published": "2026-12-22 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).",
+      "source": "Embrapa — zoneamento de risco do vetor do greening",
+      "source_meta": {
+        "domain": "www.embrapa.br"
+      },
+      "summary": "A Embrapa e o Fundecitrus divulgaram nova versão do zoneamento de risco de ocorrência do psilídeo *Diaphorina citri*, vetor da bactéria associada ao greening. O mapa cobre 2.223 municípios do Cinturão Citrícola Expandido, em GO, MS, MG, PR, SP e DF. O modelo usa aprendizado de máquina supervisionado, com dez anos de dados de ocorrência do inseto, clima e paisagem agrícola. Antes da ampliação, foi desenvolvido e testado com dados de 255 municípios do cinturão tradicional.\n\nA classificação usa a proporção simulada de armadilhas com captura do inseto e quatro níveis de risco. A Embrapa informa que o recurso é gratuito, mas orienta interessados a contatar a equipe para conhecer o sistema; o anúncio não fornece avaliação independente do desempenho preditivo para todos os novos municípios. Risco baixo não dispensa monitoramento e manejo em campo.",
+      "tags": [
+        "agronegocio",
+        "citricultura",
+        "greening",
+        "psilideo",
+        "geoia",
+        "aprendizado-de-maquina",
+        "zoneamento",
+        "fitossanidade",
+        "release"
+      ],
+      "title": "Embrapa amplia zoneamento de risco do psilídeo para 2.223 municípios",
+      "url": "https://www.embrapa.br/busca-de-noticias/-/noticia/151606330/zoneamento-auxilia-citricultores-a-planejar-o-plantio-e-manejar-o-inseto-transmissor-do-greening",
+      "why_it_matters": "Exemplo operacional de zoneamento agrícola com GeoIA para orientar plantio e vigilância fitossanitária em escala regional. Transferência da metodologia a outras culturas exige validação própria."
+    },
     {
       "confidence": "alta",
       "edition_at": "2026-12-22T07:34:00-03:00",
@@ -1220,114 +1326,6 @@
       "title": "Claude Code 2.1.340 reforça políticas de gateway e corrige ferramentas MCP lentas",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
       "why_it_matters": "Controles empresariais podem impedir agentes de operar sem política carregada; correções de MCP aumentam confiabilidade de integrações. Projetos relacionados são candidatos a teste, não implantações anunciadas."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-09T07:28:00-03:00",
-      "edition_date": "2026-12-09",
-      "id": "radar-12825387c56c3c15",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&h=682&fit=clip",
-      "published": "2026-12-09 (horário/fuso não informados na página oficial; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "NASA Earth Observatory — Hunting for Hidden Fires in the Amazon",
-      "source_meta": {
-        "domain": "science.nasa.gov"
-      },
-      "summary": "Pesquisadores da NASA e da Universidade de Maryland reexaminaram dados de infravermelho médio do VIIRS para localizar sinais térmicos abaixo dos limiares conservadores dos algoritmos usuais. Na temporada de queimadas de 2026 no oeste do Pará, apontaram dezenas de milhares de focos *candidatos* menores ou menos quentes, inclusive sob copa, fumaça e nuvens. Análise em Uruará sugere que o total real de pontos quentes pode chegar ao dobro do indicado pela detecção automática convencional; não se trata de contagem confirmada de incêndios individuais.\n\nA equipe também usa imagens Harmonized Landsat Sentinel-2 (HLS), de maior resolução espacial e menor frequência temporal, para localizar focos pequenos e contextualizar a passagem do fogo de pastagens para florestas. As localizações candidatas estão sendo compartilhadas com o MapBiomas. A fonte não anuncia a inclusão global desses dados experimentais no FIRMS; informa que detecções Landsat nele ainda se limitam à América do Norte.",
-      "tags": [
-        "nasa",
-        "amazonia",
-        "para",
-        "incendios-florestais",
-        "viirs",
-        "landsat",
-        "sentinel-2",
-        "hls",
-        "mapbiomas",
-        "sensoriamento-remoto",
-        "monitoramento"
-      ],
-      "title": "NASA identifica focos candidatos de incêndios sob a copa no oeste do Pará",
-      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-      "why_it_matters": "Mostra limite operacional de alertas térmicos padrão em floresta tropical e caminho concreto para triagem complementar de fogo. Uso nos projetos relacionados é inferência, não adoção anunciada."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-09T07:28:00-03:00",
-      "edition_date": "2026-12-09",
-      "id": "radar-b5611521b9ab31f5",
-      "published": "2026-12-08 11:02 ET (16:02 UTC, conforme [comunicado distribuído pela empresa](https://www.prnewswire.com/news-releases/lytx-intelligence-suite-debuts-with-custom-detection-builder-letting-fleets-create-their-own-video-ai-detections-302960191.html)); dentro da janela móvel de 24 horas.",
-      "source": "Lytx — Intelligence Suite e Custom Detection Builder",
-      "source_meta": {
-        "domain": "www.lytx.com"
-      },
-      "summary": "A Lytx anunciou a Intelligence Suite para gestão de frotas. O Custom Detection Builder permite definir, em linguagem natural, perguntas binárias sobre o vídeo de câmeras embarcadas, associá-las a eventos como ignição e geofencing, escolher câmera, testar em um veículo e receber notificações. A empresa também apresentou um agente que recomenda prioridades de treinamento de motoristas, um assistente para consultas operacionais e um servidor MCP para conectar ferramentas de IA aos dados da frota.\n\nA fonte descreve capacidades anunciadas, sem métricas independentes de precisão ou redução de acidentes para essas funções. A triagem proposta mantém revisão humana das recomendações de coaching; a nota não comprova implantação nos projetos cadastrados.",
-      "tags": [
-        "lytx",
-        "logistica",
-        "frotas",
-        "visao-computacional",
-        "video-ia",
-        "agentes-ia",
-        "mcp",
-        "geofencing",
-        "seguranca-operacional",
-        "lancamento"
-      ],
-      "title": "Lytx lança detecções de vídeo configuráveis por linguagem natural para frotas",
-      "url": "https://www.lytx.com/news-events/press-release/2026/lytx-intelligence-suite",
-      "why_it_matters": "Abre padrão de detecções visuais específicas por operação e integração de telemetria com agentes. Pode orientar avaliação em logística florestal e rodoviária; aplicação local é inferência."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-09T07:28:00-03:00",
-      "edition_date": "2026-12-09",
-      "id": "radar-e0541c653f0adac9",
-      "published": "2026-12-08 08:15 ET (13:15 UTC, conforme [distribuição do comunicado pela empresa](https://www.globenewswire.com/news-release/2026/12/08/3417190/0/en/weatherford-to-acquire-inflowcontrol-adding-highly-differentiated-capital-light-production-enhancement-technology.html)); dentro da janela móvel de 24 horas.",
-      "source": "Weatherford — acordo definitivo de aquisição da InflowControl",
-      "source_meta": {
-        "domain": "www.weatherford.com"
-      },
-      "summary": "A Weatherford anunciou acordo definitivo para adquirir a norueguesa InflowControl. Suas válvulas autônomas AICV são instaladas ao longo da seção produtora do poço e restringem água ou gás indesejados por zona, sem linhas de controle, energia externa ou intervenção, enquanto outras zonas continuam produzindo. Segundo as empresas, a tecnologia já foi implantada em poços novos e projetos de adaptação em mais de 20 países.\n\nA transação ainda depende de condições de fechamento e aprovações; a previsão é concluí-la no primeiro trimestre de 2027. Os benefícios econômicos e a expansão global citados no comunicado são expectativas, não resultados da aquisição já realizados. Termos financeiros não foram divulgados.",
-      "tags": [
-        "weatherford",
-        "inflowcontrol",
-        "oleo-e-gas",
-        "pocos",
-        "controle-de-fluxo",
-        "valvulas-autonomas",
-        "aquisicao",
-        "tecnologia-operacional"
-      ],
-      "title": "Weatherford firma acordo para adquirir tecnologia de controle autônomo de fluxo em poços",
-      "url": "https://www.weatherford.com/investor-relations/investor-news-and-events/news/news-article/?ItemID=19036",
-      "why_it_matters": "Sinal de escala potencial para controle autônomo de água e gás em poços maduros. Relevante ao setor de óleo e gás, sem vínculo direto anunciado com projetos cadastrados."
-    },
-    {
-      "confidence": "alta",
-      "edition_at": "2026-12-08T07:33:00-03:00",
-      "edition_date": "2026-12-08",
-      "id": "radar-bbbe8319271c7511",
-      "image": "https://opengraph.githubassets.com/b5139c509a75d56ec9d660197a1607b4b7798bcf042cf6c9902f2d07cfcb7d76/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
-      "published": "2026-12-07 19:05 (hora exibida no GitHub, sem fuso informado; inclusão na janela exata de 24 horas não confirmada).",
-      "source": "OpenAI — Agents SDK Python v1.0.0-alpha.5",
-      "source_meta": {
-        "domain": "github.com"
-      },
-      "summary": "A versão prévia 1.0.0-alpha.5 do OpenAI Agents SDK Python acrescenta `Sandbox(inherit_env=\"all\")` para que comandos e hooks executados pelo agente recebam variáveis de ambiente do processo executor, como `DOCKER_HOST`. O padrão continua `\"core\"`, que restringe essa herança; servidores MCP stdio têm configuração de ambiente separada.\n\nA própria OpenAI alerta que o modo `\"all\"` só deve ser usado se comandos controlados pelo modelo puderem ler credenciais de ferramentas do executor. A opção precisa ser reaplicada ao restaurar uma sessão. Outras capacidades listadas como destaques do v1 alpha — saídas tipadas, subagentes, guardrails e retomada de aprovações — não são apresentadas como mudanças exclusivas deste alpha.",
-      "tags": [
-        "openai",
-        "agents-sdk",
-        "agentes-ia",
-        "python",
-        "sandbox",
-        "variaveis-de-ambiente",
-        "credenciais",
-        "seguranca",
-        "pre-release"
-      ],
-      "title": "Agents SDK Python libera herança opcional do ambiente do executor",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
-      "why_it_matters": "Afeta desenho de sandbox e gestão de segredos em automações com agentes. Uso em projetos GIS é oportunidade técnica, não implantação anunciada."
     }
   ],
   "methodology": {
@@ -1335,9 +1333,9 @@
     "version": "1"
   },
   "metrics": {
-    "high_confidence": 50,
+    "high_confidence": 47,
     "signals": 50,
-    "sources": 26
+    "sources": 25
   },
   "schema_version": "1.0",
   "scope": "ultimas_50_publicacoes",

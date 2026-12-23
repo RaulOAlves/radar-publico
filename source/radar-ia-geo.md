@@ -1,6 +1,6 @@
 # Radar IA, GeoIA e Setores
 
-> Base relacional de notícias para projetos. Atualizado: 2026-12-22 07:34 (BRT).
+> Base relacional de notícias para projetos. Atualizado: 2026-12-23 07:34 (BRT).
 
 ## Critério de sinal
 
@@ -9,6 +9,54 @@
 - Relevância: primeiro `ArcGIS`, automação geoespacial, agentes, Claude Code e Codex; depois impacto nos setores-alvo.
 
 ## Registros
+
+### 2026-12-23 07:34 BRT — Anthropic amplia OSS Scanner com avisos privados e triagem de dependências
+
+- Fonte: [Anthropic — resultados e atualização do OSS Scanner](https://www.anthropic.com/research/oss-scanner-dec-2026)
+- Publicado: 2026-12-22 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Anthropic atualizou o OSS Scanner, serviço gratuito e opt-in que analisa repositórios de código aberto em busca de falhas e propõe correções. Mantenedores podem receber achados como GitHub Security Advisories privados, definir instruções para relatórios e patches e filtrar notificações por severidade. O scanner também começou a alertar projetos inscritos sobre riscos relevantes em dependências; a empresa informa que esses alertas ainda são pontuais.
+
+  Segundo dados da própria Anthropic, 594 projetos se inscreveram e mantenedores corrigiram 21.337 problemas relatados pelo serviço até meados de dezembro. Em amostra de 100 achados classificados como críticos ou altos, revisores externos consideraram 99 elegíveis para o processo de divulgação coordenada da empresa. Os resultados não medem todos os projetos de código aberto e podem refletir adesão seletiva; patches sugeridos ainda exigem revisão humana.
+- Por que importa: Controles de aviso privado, severidade e dependências tornam a triagem automatizada mais utilizável em repositórios GIS e de agentes, sem dispensar validação de segurança antes do merge.
+- Tags: #anthropic #seguranca #codigo-aberto #agentes-ia #vulnerabilidades #dependencias #github-security-advisories #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: alta
+
+### 2026-12-23 07:34 BRT — AWS publica skill para migrar avaliadores de agentes ao AgentCore
+
+- Fonte: [AWS — migração de avaliadores para Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/) e [código da skill no repositório oficial](https://github.com/aws/agent-toolkit-for-aws/blob/main/skills/specialized-skills/migrating-evaluators-to-agentcore/SKILL.md)
+- Publicado: 2026-12-22 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A AWS disponibilizou uma skill de código aberto para levar avaliadores customizados já usados em testes locais para o Amazon Bedrock AgentCore Evaluations. O fluxo classifica o tipo de avaliador, gera adaptadores e infraestrutura quando necessários e compara as pontuações após a migração com o baseline original. Suporta avaliadores escritos diretamente ou com Strands Evals, Phoenix, DeepEval e RAGAS; avaliações de tráfego em produção requerem rastros OpenTelemetry ou OpenInference.
+
+  Em benchmark interno de 47 tarefas e 89 métricas, a AWS relata ganho absoluto de 45 a 53 pontos percentuais na taxa de migração concluída em uma sessão frente a agentes sem a skill. São resultados internos, não validação independente nem garantia de equivalência para avaliadores dos projetos listados.
+- Por que importa: Preservar rubricas próprias e comparar escores reduz risco de mudar silenciosamente critérios de qualidade ao operacionalizar agentes; a adoção depende de usar AgentCore e validar cada métrica.
+- Tags: #aws #bedrock-agentcore #agentes-ia #avaliacao #observabilidade #opentelemetry #skill #codigo-aberto #release
+- Relações: [[NAVIS / GeoFramework]], [[Petrobras — Segundo cérebro]]
+- Confiança: média
+
+### 2026-12-23 07:34 BRT — Freight Technologies lança serviço de agentes de IA para logística
+
+- Fonte: [Freight Technologies — lançamento da Freight Agentic Factory](https://fr8technologies.com/en/press/freight-technologies-launches-freight-agentic-factory-and-forms-spanish-subsidiary-ahead-of-planned-expansion-into-europe)
+- Publicado: 2026-12-22 09:00 ET (11:00 BRT); dentro da janela móvel de 24 horas.
+- Resumo: A Freight Technologies anunciou a Freight Agentic Factory, serviço de criação e manutenção de agentes de IA sob medida para operações logísticas, disponível a clientes na América do Norte. A empresa cita fluxos como cotação, negociação com transportadoras, entrada de pedidos, conciliação de faturas, rastreamento de remessas e monitoramento de cadeia fria. Os agentes são planejados para integração com ERP, TMS, CRM, e-mail e ferramentas de mensagens dos clientes.
+
+  Segundo a empresa, cada cliente pode escolher o modelo de IA, definir níveis de autonomia e manter a propriedade do código e da configuração dos agentes. O painel proposto inclui permissões por função e trilha de auditoria. A Freight Technologies afirma já usar agentes em parte da própria operação; o comunicado não apresenta cliente externo identificado, métricas de desempenho ou implantação em operações brasileiras. A subsidiária criada na Espanha representa plano de expansão, não disponibilidade atual na Europa.
+- Por que importa: Oferta concreta de agentes integrados a sistemas de transporte, com controles de autonomia e rastreabilidade. É referência para avaliar automação logística nos projetos, mas resultados operacionais externos ainda precisam de comprovação.
+- Tags: #logistica #agentes-de-ia #automacao #tms #erp #rastreabilidade #cadeia-fria #lancamento
+- Relações: [[Suzano — Rotas e logística]], [[Bracell — GeoIA Estradas]]
+- Confiança: média
+
+### 2026-12-23 07:34 BRT — Embrapa amplia zoneamento de risco do psilídeo para 2.223 municípios
+
+- Fonte: [Embrapa — zoneamento de risco do vetor do greening](https://www.embrapa.br/busca-de-noticias/-/noticia/151606330/zoneamento-auxilia-citricultores-a-planejar-o-plantio-e-manejar-o-inseto-transmissor-do-greening)
+- Publicado: 2026-12-22 (horário/fuso não informados; inclusão na janela exata de 24 horas não confirmada).
+- Resumo: A Embrapa e o Fundecitrus divulgaram nova versão do zoneamento de risco de ocorrência do psilídeo *Diaphorina citri*, vetor da bactéria associada ao greening. O mapa cobre 2.223 municípios do Cinturão Citrícola Expandido, em GO, MS, MG, PR, SP e DF. O modelo usa aprendizado de máquina supervisionado, com dez anos de dados de ocorrência do inseto, clima e paisagem agrícola. Antes da ampliação, foi desenvolvido e testado com dados de 255 municípios do cinturão tradicional.
+
+  A classificação usa a proporção simulada de armadilhas com captura do inseto e quatro níveis de risco. A Embrapa informa que o recurso é gratuito, mas orienta interessados a contatar a equipe para conhecer o sistema; o anúncio não fornece avaliação independente do desempenho preditivo para todos os novos municípios. Risco baixo não dispensa monitoramento e manejo em campo.
+- Por que importa: Exemplo operacional de zoneamento agrícola com GeoIA para orientar plantio e vigilância fitossanitária em escala regional. Transferência da metodologia a outras culturas exige validação própria.
+- Tags: #agronegocio #citricultura #greening #psilideo #geoia #aprendizado-de-maquina #zoneamento #fitossanidade #release
+- Relações: nenhuma
+- Confiança: média
 
 ### 2026-12-22 07:34 BRT — Sangdong conclui comissionamento da planta de tungstênio e inicia operação contínua
 
